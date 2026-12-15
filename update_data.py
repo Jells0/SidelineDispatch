@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Sideline Dispatch auto-updater.
+
+Runs on a schedule (GitHub Actions, every 30 min). It:
+  1. pulls headlines from sports RSS feeds -> data/headlines.json
+     (headline + source + link only; full articles are never copied)
+  2. pulls scoreboards for each league     -> data/scores.json
+
+Standard library only, so there is nothing to install.
+Edit FEEDS below to add or remove sources.
+"""
+import json, re, sys, html
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.request import Request, urlopen
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+UA = "Mozilla/5.0 (compatible; SidelineDispatchBot/1.0; +https://sidelinedispatch.com/about.html)"
+
+# league id -> list of (source name, RSS url)
+FEEDS = {
+    "nfl": [("ESPN", "https://www.espn.com/espn/rss/nfl/news"),
+            ("CBS Sports", "https://www.cbssports.com/rss/headlines/nfl/"),
+            ("Yahoo Sports", "https://sports.yahoo.com/nfl/rss.xml")],
+    "nba": [("ESPN", "https://www.espn.com/espn/rss/nba/news"),
+            ("CBS Sports", "https://www.cbssports.com/rss/headlines/nba/"),
+            ("Yahoo Sports", "https://sports.yahoo.com/nba/rss.xml")],
+    "mlb": [("ESPN", "https://www.espn.com/espn/rss/mlb/news"),
+            ("CBS Sports", "https://www.cbssports.com/rss/headlines/mlb/"),
+            ("Yahoo Sports", "https://sports.yahoo.com/mlb/rss.xml")],
+    "nhl": [("ESPN", "https://www.espn.com/espn/rss/nhl/news"),
+            ("CBS Sports", "https://www.cbssports.com/rss/headlines/nhl/"),
+            ("Yahoo Sports", "https://sports.yahoo.com/nhl/rss.xml")],
+    "ncaaf": [("ESPN", "https://www.espn.com/espn/rss/ncf/news"),
+              ("CBS Sports", "https://www.cbssports.com/rss/headlines/college-football/"),
+              ("Yahoo Sports", "https://sports.yahoo.com/college-football/rss.xml")],
+    "epl": [("ESPN", "https://www.espn.com/espn/rss/soccer/news"),
+            ("CBS Sports", "https://www.cbssports.com/rss/headlines/soccer/"),
+            ("Yahoo Sports", "https://sports.yahoo.com/soccer/rss.xml")],
+}
+SCOREBOARDS = {
+    "nfl": "football/nfl", "nba": "basketball/nba", "mlb": "baseball/mlb",
+    "nhl": "hockey/nhl", "ncaaf": "football/college-football", "epl": "soccer/eng.1",
+}
+PER_LEAGUE = 60
+MAX_AGE_DAYS = 4
+
+
+def get(url, timeout=20):
+    with urlopen(Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
+        return r.read()
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d.astimezone(timezone.utc)
+
+
+def clean(text):
+    text = html.unescape(re.sub(r"<[^>]+>", "", text or ""))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_feed(xml_bytes, league, source):
+    """Return headline dicts from RSS 2.0 or Atom bytes."""
+    root = ET.fromstring(xml_bytes)
+    out = []
+    for it in root.iter():
+        tag = it.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        f = {c.tag.split("}")[-1]: c for c in it}
+        title = clean(f["title"].text if "title" in f else "")
+        link = ""
+        if "link" in f:
+            link = (f["link"].text or f["link"].get("href") or "").strip()
+        if not link and "guid" in f and (f["guid"].text or "").startswith("http"):
+            link = f["guid"].text.strip()
+        date = None
+        for k in ("pubDate", "published", "updated", "date"):
+            if k in f:
+                date = parse_date(f[k].text)
+                if date:
+                    break
+        if title and link.startswith("http"):
+            out.append({"title": title, "link": link, "source": source, "league": league,
+                        "published": (date or datetime.now(timezone.utc)).isoformat(timespec="seconds")})
+    return out
+
+
+def norm_title(t):
+    return re.sub(r"[^a-z0-9 ]", "", t.lower())[:80]
+
+
+def update_headlines():
+    now = datetime.now(timezone.utc)
+    old = {}
+    try:
+        old = json.loads((DATA / "headlines.json").read_text())
+    except Exception:
+        pass
+    items, seen_links, seen_titles = [], set(), set()
+    ok = 0
+    for league, feeds in FEEDS.items():
+        league_items = []
+        for source, url in feeds:
+            try:
+                got = parse_feed(get(url), league, source)
+                league_items += got
+                ok += 1
+                print(f"  ok   {league:6} {source:13} {len(got)} items")
+            except Exception as e:
+                print(f"  FAIL {league:6} {source:13} {e.__class__.__name__}: {e}", file=sys.stderr)
+        league_items.sort(key=lambda h: h["published"], reverse=True)
+        kept = 0
+        for h in league_items:
+            nt = norm_title(h["title"])
+            age = (now - parse_date(h["published"])).days
+            if h["link"] in seen_links or nt in seen_titles or age > MAX_AGE_DAYS:
+                continue
+            seen_links.add(h["link"]); seen_titles.add(nt)
+            items.append(h); kept += 1
+            if kept >= PER_LEAGUE:
+                break
+    if ok == 0 and old.get("items"):
+        print("All feeds failed; keeping previous headlines.", file=sys.stderr)
+        return
+    items.sort(key=lambda h: h["published"], reverse=True)
+    (DATA / "headlines.json").write_text(json.dumps(
+        {"updated": now.isoformat(timespec="seconds"), "items": items}, indent=1))
+    print(f"headlines.json: {len(items)} headlines")
+
+
+def norm_game(league, ev):
+    comp = (ev.get("competitions") or [{}])[0]
+    cs = comp.get("competitors") or []
+    def team(side):
+        c = next((x for x in cs if x.get("homeAway") == side), None)
+        if not c:
+            return {"abbr": "TBD", "score": ""}
+        t = c.get("team", {})
+        return {"abbr": t.get("abbreviation"), "name": t.get("shortDisplayName") or t.get("displayName"),
+                "score": c.get("score", ""), "winner": bool(c.get("winner"))}
+    st = (ev.get("status") or {}).get("type") or {}
+    return {"id": ev.get("id"), "league": league, "state": st.get("state", "pre"),
+            "detail": st.get("shortDetail", ""), "date": ev.get("date"),
+            "home": team("home"), "away": team("away")}
+
+
+def update_scores():
+    games, ok = [], 0
+    for league, path in SCOREBOARDS.items():
+        try:
+            d = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"))
+            games += [norm_game(league, ev) for ev in d.get("events", [])]
+            ok += 1
+        except Exception as e:
+            print(f"  FAIL scores {league}: {e}", file=sys.stderr)
+    if ok == 0:
+        print("All scoreboards failed; keeping previous scores.", file=sys.stderr)
+        return
+    (DATA / "scores.json").write_text(json.dumps(
+        {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "games": games}, indent=1))
+    print(f"scores.json: {len(games)} games")
+
+
+if __name__ == "__main__":
+    DATA.mkdir(exist_ok=True)
+    update_headlines()
+    update_scores()

@@ -1,0 +1,76 @@
+:root{
+  --ink:#0f1720; --ink2:#4b5563; --line:#e5e7eb; --bg:#f6f7f9; --card:#fff;
+  --red:#d7263d; --navy:#0b1f3a; --live:#16a34a;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.4}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.muted{color:var(--ink2)}
+
+/* header */
+.site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10}
+.header-row{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{background:var(--red);font-weight:800;border-radius:6px;padding:5px 7px;font-size:15px;letter-spacing:.5px}
+.logo-text{font-size:22px;font-weight:400;letter-spacing:-.3px}
+.logo-text b{font-weight:800;margin-left:3px}
+.updated{font-size:12px;opacity:.75}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-bottom:3px solid transparent;opacity:.8}
+.tabs a.active{border-color:var(--red);opacity:1}
+
+/* score ticker */
+.ticker-wrap{background:#fff;border-bottom:1px solid var(--line)}
+.ticker{display:flex;gap:10px;overflow-x:auto;padding:10px 0;scrollbar-width:thin}
+.game{flex:0 0 auto;min-width:150px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;background:#fff}
+.game .st{font-size:11px;color:var(--ink2);font-weight:600;text-transform:uppercase;margin-bottom:3px;display:flex;justify-content:space-between;gap:8px}
+.game .st .lg{color:var(--red)}
+.game.live .st{color:var(--live)}
+.game .row{display:flex;justify-content:space-between;gap:12px}
+.game .row.win{font-weight:700}
+.empty{color:var(--ink2);font-size:14px;padding:6px 0}
+
+/* layout */
+.layout{display:grid;grid-template-columns:1fr 320px;gap:24px;padding-top:8px;padding-bottom:40px}
+.feed h1{font-size:22px;margin:12px 0}
+.headlines{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.headlines li{padding:14px 16px;border-bottom:1px solid var(--line)}
+.headlines li:last-child{border-bottom:0}
+.headlines a.title{text-decoration:none;font-size:17px;font-weight:650;line-height:1.3}
+.headlines a.title:hover{color:var(--red)}
+.meta{margin-top:5px;font-size:12.5px;color:var(--ink2);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.badge{background:var(--navy);color:#fff;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:4px;letter-spacing:.3px}
+.headlines li.ad-row{padding:10px 16px;background:#fafafa}
+
+.sidebar{display:flex;flex-direction:column;gap:16px;padding-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card h2{font-size:15px;margin:0 0 8px}
+.card .game{min-width:0;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 0}
+.card .game:last-child{border-bottom:0}
+.sticky{position:sticky;top:120px}
+
+/* ad slots */
+.ad-slot{display:flex;align-items:center;justify-content:center;color:#9ca3af;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.ad-slot:not(.live){background:repeating-linear-gradient(45deg,#f1f2f4,#f1f2f4 8px,#eceef1 8px,#eceef1 16px);border:1px dashed #d1d5db;border-radius:8px}
+.ad-leaderboard{min-height:90px;margin:14px 0 6px}
+.ad-box{min-height:250px}
+.ad-infeed{min-height:100px}
+.ad-slot.live{background:none;border:0;display:block}
+
+/* footer */
+.site-footer{background:var(--navy);color:#cbd5e1;font-size:13.5px;padding:24px 0}
+.site-footer .muted{color:#94a3b8}
+
+/* simple content pages */
+.page{max-width:760px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 28px;margin:24px auto 48px}
+.page h1{margin-top:0}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{order:2}
+  .sticky{position:static}
+  .logo-text{font-size:19px}
+  .updated{display:none}
+}

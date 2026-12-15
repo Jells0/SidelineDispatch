@@ -1,0 +1,155 @@
+(function () {
+  const CFG = window.SITE_CONFIG;
+  const LG = Object.fromEntries(CFG.leagues.map(l => [l.id, l]));
+  const state = { tab: "all", headlines: [], games: [], headlinesUpdated: null };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function ago(iso) {
+    if (!iso) return "";
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 1) return "just now";
+    if (m < 60) return m + " min ago";
+    const h = Math.round(m / 60);
+    if (h < 24) return h + (h === 1 ? " hr ago" : " hrs ago");
+    const d = Math.round(h / 24);
+    return d + (d === 1 ? " day ago" : " days ago");
+  }
+
+  // ---------- ads ----------
+  let adsLoaded = false;
+  function loadAdScript() {
+    if (adsLoaded || !CFG.adsenseClient) return;
+    adsLoaded = true;
+    const s = document.createElement("script");
+    s.async = true;
+    s.crossOrigin = "anonymous";
+    s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + CFG.adsenseClient;
+    document.head.appendChild(s);
+  }
+  function fillAd(el) {
+    if (el.dataset.filled) return;
+    el.dataset.filled = "1";
+    const slot = CFG.adSlots[el.dataset.adSlot] || "";
+    if (CFG.adsenseClient && slot) {
+      loadAdScript();
+      el.classList.add("live");
+      el.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(CFG.adsenseClient)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    } else {
+      el.textContent = "Advertisement";
+    }
+  }
+  const fillAllAds = () => document.querySelectorAll(".ad-slot").forEach(fillAd);
+
+  // ---------- tabs ----------
+  function renderTabs() {
+    const tabs = [{ id: "all", name: "Top Stories" }, ...CFG.leagues];
+    $("tabs").innerHTML = tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("");
+  }
+
+  // ---------- headlines ----------
+  function renderHeadlines() {
+    const list = state.headlines.filter(h => state.tab === "all" || h.league === state.tab).slice(0, 60);
+    $("feed-title").textContent = state.tab === "all" ? "Latest headlines" : `Latest ${LG[state.tab].name} headlines`;
+    if (!list.length) { $("headlines").innerHTML = `<li class="empty">No headlines yet. Check back shortly.</li>`; return; }
+    const out = [];
+    list.forEach((h, i) => {
+      out.push(`<li>
+        <a class="title" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a>
+        <div class="meta"><span class="badge">${esc((LG[h.league] || {}).name || h.league)}</span><span>${esc(h.source)}</span><span>·</span><span>${ago(h.published)}</span></div>
+      </li>`);
+      if ((i + 1) % CFG.infeedEvery === 0 && i < list.length - 1)
+        out.push(`<li class="ad-row"><div class="ad-slot ad-infeed" data-ad-slot="infeed"></div></li>`);
+    });
+    $("headlines").innerHTML = out.join("");
+    fillAllAds();
+  }
+
+  // ---------- scores ----------
+  const ORDER = { in: 0, pre: 1, post: 2 };
+  function gameHTML(g) {
+    const lg = (LG[g.league] || {}).name || g.league;
+    const detail = g.state === "pre"
+      ? new Date(g.date).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" })
+      : g.detail;
+    const row = t => `<div class="row ${t.winner ? "win" : ""}"><span>${esc(t.abbr || t.name)}</span><span>${g.state === "pre" ? "" : esc(t.score)}</span></div>`;
+    return `<div class="game ${g.state === "in" ? "live" : ""}">
+      <div class="st"><span class="lg">${esc(lg)}</span><span>${g.state === "in" ? "● " : ""}${esc(detail)}</span></div>
+      ${row(g.away)}${row(g.home)}</div>`;
+  }
+  function renderScores() {
+    const games = state.games
+      .filter(g => state.tab === "all" || g.league === state.tab)
+      .sort((a, b) => ORDER[a.state] - ORDER[b.state] || new Date(a.date) - new Date(b.date));
+    $("ticker").innerHTML = games.length ? games.slice(0, 40).map(gameHTML).join("") : `<div class="empty">No games scheduled right now.</div>`;
+    const side = games.filter(g => g.state !== "post").slice(0, 10);
+    $("games-title").textContent = side.some(g => g.state === "in") ? "Live & upcoming" : "Upcoming games";
+    $("games-list").innerHTML = side.length ? side.map(gameHTML).join("") : `<div class="empty">Nothing live or upcoming.</div>`;
+  }
+
+  // ESPN public scoreboard → simple game objects (same shape as data/scores.json)
+  function normEspn(league, data) {
+    return (data.events || []).map(ev => {
+      const comp = (ev.competitions || [])[0] || {};
+      const c = comp.competitors || [];
+      const team = x => x ? { abbr: x.team?.abbreviation, name: x.team?.shortDisplayName || x.team?.displayName, score: x.score ?? "", winner: !!x.winner } : { abbr: "TBD", score: "" };
+      const st = ev.status?.type || {};
+      return { id: ev.id, league, state: st.state || "pre", detail: st.shortDetail || "", date: ev.date,
+               home: team(c.find(t => t.homeAway === "home")), away: team(c.find(t => t.homeAway === "away")) };
+    });
+  }
+  async function fetchLiveScores() {
+    const results = await Promise.allSettled(CFG.leagues.map(l =>
+      fetch(`https://site.api.espn.com/apis/site/v2/sports/${l.espn}/scoreboard`).then(r => r.ok ? r.json() : Promise.reject()).then(d => normEspn(l.id, d))));
+    const ok = results.filter(r => r.status === "fulfilled");
+    if (!ok.length) return false;
+    // keep cached games for any league whose live fetch failed
+    const liveLeagues = new Set();
+    const games = [];
+    results.forEach((r, i) => { if (r.status === "fulfilled") { liveLeagues.add(CFG.leagues[i].id); games.push(...r.value); } });
+    state.games = games.concat(state.games.filter(g => !liveLeagues.has(g.league)));
+    return true;
+  }
+
+  // ---------- data loading ----------
+  async function loadJSON(path) {
+    const r = await fetch(path + "?t=" + Date.now());
+    if (!r.ok) throw new Error(path);
+    return r.json();
+  }
+  async function loadHeadlines() {
+    try {
+      const d = await loadJSON("data/headlines.json");
+      state.headlines = d.items || [];
+      state.headlinesUpdated = d.updated;
+      $("updated").textContent = d.updated ? "Updated " + ago(d.updated) : "";
+    } catch (e) {}
+    renderHeadlines();
+  }
+  async function loadScores() {
+    if (!state.games.length) { try { state.games = (await loadJSON("data/scores.json")).games || []; } catch (e) {} }
+    if (CFG.liveScores) await fetchLiveScores().catch(() => {});
+    renderScores();
+  }
+
+  function route() {
+    const id = location.hash.slice(1);
+    state.tab = LG[id] ? id : "all";
+    renderTabs(); renderHeadlines(); renderScores();
+    window.scrollTo({ top: 0 });
+  }
+
+  $("year").textContent = new Date().getFullYear();
+  window.addEventListener("hashchange", route);
+  state.tab = LG[location.hash.slice(1)] ? location.hash.slice(1) : "all";
+  renderTabs();
+  fillAllAds();
+  loadHeadlines();
+  loadScores();
+  setInterval(loadHeadlines, 5 * 60 * 1000);              // new headlines every 5 min
+  setInterval(() => {                                       // scores: every 30s while games are live, else every 5 min
+    const live = state.games.some(g => g.state === "in");
+    if (live || Date.now() % (5 * 60 * 1000) < 30000) loadScores();
+  }, 30000);
+})();
