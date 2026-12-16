@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Review clips — Sideline Dispatch</title>
-<link rel="stylesheet" href="styles.css">
+<title>Admin — Sideline Dispatch</title>
+<link rel="stylesheet" href="styles.css?v=6">
 <style>
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
   .item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -24,10 +24,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
-<header class="site-header"><div class="wrap header-row">
-  <a class="logo" href="./"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>
-  <span class="updated">Clip review</span>
-</div></header>
+<header class="site-header" id="site-header"></header>
 <main class="wrap" style="padding:20px 16px 60px">
   <div id="app"></div>
 </main>
@@ -84,9 +81,36 @@
       (p.length ? '<div class="grid">' + p.map(c => card(c)).join("") + "</div>" : '<p class="muted">Nothing waiting. 🎉</p>') +
       "<h2>Reported live clips (" + flagged.length + ")</h2>" +
       (flagged.length ? '<div class="grid">' + flagged.map(c => card(c, counts[c.id])).join("") + "</div>" : '<p class="muted">No reports.</p>') +
+      '<h2>Reported takes</h2><div id="takes-mod"><p class="muted">Loading…</p></div>' +
       '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p>';
     document.getElementById("out").onclick = async () => { await sb.auth.signOut(); signInForm(); };
+    loadTakeReports();
   }
+
+  async function loadTakeReports() {
+    const box = document.getElementById("takes-mod");
+    const reps = await sb.from("take_reports").select("take_id").then(r => r.data || [], () => []);
+    const counts = {};
+    reps.forEach(r => counts[r.take_id] = (counts[r.take_id] || 0) + 1);
+    const ids = Object.keys(counts);
+    if (!ids.length) { box.innerHTML = '<p class="muted">No reported takes.</p>'; return; }
+    const takes = await sb.from("takes").select("id,author,body,hidden,created_at").in("id", ids).then(r => r.data || [], () => []);
+    box.innerHTML = takes.sort((a, b) => counts[b.id] - counts[a.id]).map(t =>
+      '<div class="item" style="margin-bottom:10px" id="t-' + t.id + '"><div class="body"><b>@' + esc(t.author) + '</b> · <span class="flag">⚑ ' + counts[t.id] + '</span>' +
+      (t.hidden ? ' · <b>Hidden</b>' : '') + '<div style="margin:6px 0;white-space:pre-wrap">' + esc(t.body) + '</div><div class="actions">' +
+      '<button class="approve" data-tk="restore" data-id="' + t.id + '">Keep</button><button class="reject" data-tk="delete" data-id="' + t.id + '">Delete</button></div></div></div>').join("");
+  }
+
+  app.addEventListener("click", async e => {
+    const b = e.target.closest("button[data-tk]");
+    if (!b) return;
+    b.disabled = true;
+    const id = Number(b.dataset.id);
+    const res = b.dataset.tk === "delete" ? await sb.from("takes").delete().eq("id", id)
+      : await sb.from("takes").update({ hidden: false }).eq("id", id).then(r => r.error ? r : sb.from("take_reports").delete().eq("take_id", id));
+    if (res.error) { b.disabled = false; return alert(res.error.message); }
+    document.getElementById("t-" + id).remove();
+  });
 
   app.addEventListener("click", async e => {
     const b = e.target.closest("button[data-a]");
@@ -107,5 +131,6 @@
   load();
 })();
 </script>
+<script src="shell.js?v=6"></script>
 </body>
 </html>

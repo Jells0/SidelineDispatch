@@ -8,20 +8,12 @@
 <meta property="og:title" content="Sideline Dispatch">
 <meta property="og:description" content="Live scores and the day's sports headlines, all in one place.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23d7263d'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>SD</text></svg>">
-<link rel="stylesheet" href="styles.css">
-<script src="config.js"></script>
+<link rel="stylesheet" href="styles.css?v=6">
+<script src="config.js?v=6"></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="logo" href="./">
-      <span class="logo-mark">SD</span>
-      <span class="logo-text">Sideline<b>Dispatch</b></span>
-    </a>
-    <span class="updated" id="updated"></span>
-  </div>
-  <nav class="wrap tabs" id="tabs" aria-label="Leagues"></nav>
-</header>
+<header class="site-header" id="site-header"></header>
+<nav class="chips" id="tabs" aria-label="Leagues"></nav>
 
 <section class="ticker-wrap" aria-label="Scores">
   <div class="wrap"><div class="ticker" id="ticker"></div></div>
@@ -31,7 +23,8 @@
 
 <main class="wrap layout">
   <section class="feed">
-    <h1 id="feed-title">Latest headlines</h1>
+    <div class="feed-head"><h1 id="feed-title">Latest headlines</h1><span class="muted" id="updated" style="font-size:13px"></span></div>
+    <div class="searchbar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search headlines: team, player, topic…" aria-label="Search headlines"></div>
     <ol class="headlines" id="headlines"></ol>
   </section>
   <aside class="sidebar">
@@ -47,10 +40,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <p><b>Sideline Dispatch</b> collects headlines from around the sports world and links to the original reporting. All stories belong to their publishers.</p>
-    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="about.html#contact">Contact</a></p>
+    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Community Rules</a> · <a href="about.html#contact">Contact</a></p>
     <p class="muted">© <span id="year"></span> Sideline Dispatch</p>
   </div>
 </footer>
-<script src="app.js"></script>
+<script src="shell.js?v=6" data-page="news"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

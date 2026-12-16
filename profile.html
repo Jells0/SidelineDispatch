@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Profile — Sideline Dispatch</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css?v=6">
+<style>
+  body{background:#eef1f5}
+  .pf{max-width:640px;margin:0 auto;padding:14px 12px 40px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px}
+  .head{padding:20px}
+  .top{display:flex;align-items:center;gap:16px}
+  .who h1{margin:0;font-size:22px}
+  .who .muted{font-size:14px}
+  .bio{margin:12px 0 6px;font-size:15.5px;line-height:1.45;white-space:pre-wrap}
+  .facts{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--ink2)}
+  .stats{display:flex;gap:22px;margin:14px 0 4px;font-size:14.5px}
+  .stats b{font-size:17px;color:var(--ink)}
+  .btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .b{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;color:var(--ink)}
+  .b.red{background:var(--red);border-color:var(--red);color:#fff}
+  .b.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+  .tabs2{display:flex;border-top:1px solid var(--line)}
+  .tabs2 button{flex:1;border:0;background:none;padding:13px 0;font:inherit;font-weight:700;color:var(--ink2);cursor:pointer;border-bottom:3px solid transparent}
+  .tabs2 button.on{color:var(--ink);border-color:var(--red)}
+  .list{margin-top:12px}
+  .take{padding:14px;border-bottom:1px solid var(--line)}
+  .take:last-child{border-bottom:0}
+  .take .meta{font-size:13.5px;color:var(--ink2);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .take .body{font-size:15.5px;line-height:1.45;margin:5px 0;white-space:pre-wrap;word-wrap:break-word}
+  .take .stats-row{font-size:13.5px;color:var(--ink2);display:flex;gap:12px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px}
+  .grid a,.grid div.cell{position:relative;aspect-ratio:9/16;background:#111;display:block;overflow:hidden;border-radius:4px}
+  .grid img,.grid video{width:100%;height:100%;object-fit:cover}
+  .grid .tag{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px}
+  .empty{padding:28px 16px;text-align:center;color:var(--ink2)}
+  .auth{padding:24px;max-width:420px;margin:20px auto}
+  .auth h1{margin:0 0 4px;font-size:24px}
+  .auth label{display:block;font-size:13px;font-weight:700;margin:14px 0 5px}
+  .auth input,.modal input,.modal textarea{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:10px;font:inherit}
+  .auth .b{width:100%;margin-top:18px;padding:12px}
+  .msg{font-size:14px;margin-top:10px}.msg.err{color:#b91c1c}.msg.ok{color:#15803d}
+  .switch{font-size:14px;margin-top:14px;text-align:center}
+  .switch button{border:0;background:none;color:var(--red);font:inherit;font-weight:700;cursor:pointer}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:70;padding:16px}
+  .modal[hidden]{display:none}
+  .modal .sheet{background:#fff;border-radius:14px;padding:20px;width:100%;max-width:420px}
+  .modal label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+  .modal textarea{min-height:80px;resize:vertical}
+</style>
+<script src="config.js?v=6"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="pf" id="app"><div class="empty">Loading…</div></main>
+<div class="modal" id="edit" hidden>
+  <form class="sheet" id="edit-form">
+    <h2 style="margin:0">Edit profile</h2>
+    <label for="e-bio">Bio</label><textarea id="e-bio" maxlength="160" placeholder="Die-hard fan since..."></textarea>
+    <label for="e-team">Favorite team</label><input id="e-team" maxlength="40" placeholder="e.g. Spurs">
+    <div class="btns"><button class="b red" type="submit">Save</button><button class="b" type="button" id="e-cancel">Cancel</button></div>
+    <div class="msg" id="e-msg"></div>
+  </form>
+</div>
+<script src="shell.js?v=6" data-page="profile"></script>
+<script src="profile.js?v=6"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Sideline Dispatch: shared site menu.
+   Desktop: top bar with section links. Phones: slim top bar + app-style bottom tab bar.
+   Include on every page: <script src="shell.js" data-page="clips"></script>
+   (pages in a subfolder add data-root="../") */
+(function () {
+  const me = document.currentScript;
+  const root = me.dataset.root || "";
+  const page = me.dataset.page || "";
+
+  const icon = d => '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + "</svg>";
+  const I = {
+    clips: icon('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/>'),
+    news: icon('<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v9a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12.5h7M7 16h4"/>'),
+    playbook: icon('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M9 7h7"/>'),
+    community: icon('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4.5"/>'),
+    profile: icon('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'),
+    search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')
+  };
+  const items = [
+    ["clips", "Clips", root + "./"],
+    ["news", "News", root + "news.html"],
+    ["playbook", "Playbook", root + "playbook.html"],
+    ["community", "Community", root + "community.html"],
+  ];
+
+  // who's signed in? (read from the saved session, no network call needed)
+  let username = null;
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (/^sb-.*-auth-token$/.test(k)) {
+        const s = JSON.parse(localStorage.getItem(k));
+        const u = s && (s.user || (s.currentSession && s.currentSession.user));
+        if (u) username = (u.user_metadata && u.user_metadata.username) || "fan";
+      }
+    }
+    const saved = localStorage.getItem("sd_username");
+    if (username && saved) username = saved;
+  } catch (e) {}
+  const initial = username ? username[0].toUpperCase() : "";
+  const acct = username
+    ? '<a class="acct" href="' + root + 'profile.html" title="Your profile"><span class="avatar sm" style="background:' + color(username) + '">' + initial + "</span><span class=\"acct-name\">@" + esc(username) + "</span></a>"
+    : '<a class="acct signin" href="' + root + 'profile.html">Sign in</a>';
+
+  const header = document.getElementById("site-header");
+  if (header) {
+    header.innerHTML =
+      '<div class="wrap header-row">' +
+      '<a class="logo" href="' + root + './" aria-label="Sideline Dispatch home"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>' +
+      '<nav class="main-nav" aria-label="Sections">' +
+      items.map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" + I[k] + "<span>" + label + "</span></a>").join("") +
+      "</nav>" + '<a class="search-btn' + (page === "search" ? " active" : "") + '" href="' + root + 'search.html" aria-label="Search">' + I.search + "</a>" + acct + "</div>";
+  }
+
+  const bar = document.createElement("nav");
+  bar.className = "bottom-bar";
+  bar.setAttribute("aria-label", "Sections");
+  bar.innerHTML = items.concat([["profile", username ? "Profile" : "Sign in", root + "profile.html"]])
+    .map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" +
+      (k === "profile" && username ? '<span class="avatar xs" style="background:' + color(username) + '">' + initial + "</span>" : I[k]) +
+      "<span>" + label + "</span></a>").join("");
+  document.body.appendChild(bar);
+  document.body.classList.add("has-shell");
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+  function color(name) {
+    let h = 0; for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) % 360;
+    return "hsl(" + h + ",55%,42%)";
+  }
+  window.SD_avatarColor = color;
+})();

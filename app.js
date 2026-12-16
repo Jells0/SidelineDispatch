@@ -45,19 +45,21 @@
   // ---------- tabs ----------
   function renderTabs() {
     const tabs = [{ id: "all", name: "Top Stories" }, ...CFG.leagues];
-    $("tabs").innerHTML = `<a href="./">▶ Clips</a>` +
-      tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("");
+    $("tabs").innerHTML = tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("");
   }
 
   // ---------- headlines ----------
   function renderHeadlines() {
-    const list = state.headlines.filter(h => state.tab === "all" || h.league === state.tab).slice(0, 60);
-    $("feed-title").textContent = state.tab === "all" ? "Latest headlines" : `Latest ${LG[state.tab].name} headlines`;
-    if (!list.length) { $("headlines").innerHTML = `<li class="empty">No headlines yet. Check back shortly.</li>`; return; }
+    const words = (state.q || "").toLowerCase().split(/\s+/).filter(Boolean);
+    const list = state.headlines.filter(h => (state.tab === "all" || h.league === state.tab) &&
+      words.every(w => (h.title + " " + h.source + " " + ((LG[h.league] || {}).name || "")).toLowerCase().includes(w))).slice(0, words.length ? 100 : 60);
+    $("feed-title").textContent = words.length ? `Results for “${state.q.trim()}”` : state.tab === "all" ? "Latest headlines" : `Latest ${LG[state.tab].name} headlines`;
+    if (!list.length) { $("headlines").innerHTML = `<li class="empty">${words.length ? "No headlines match that search." : "No headlines yet. Check back shortly."}</li>`; return; }
+    const hl = t => { let s = esc(t); words.forEach(w => { s = s.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return s; };
     const out = [];
     list.forEach((h, i) => {
       out.push(`<li>
-        <a class="title" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a>
+        <a class="title" href="${esc(h.link)}" target="_blank" rel="noopener">${hl(h.title)}</a>
         <div class="meta"><span class="badge">${esc((LG[h.league] || {}).name || h.league)}</span><span>${esc(h.source)}</span><span>·</span><span>${ago(h.published)}</span></div>
       </li>`);
       if ((i + 1) % CFG.infeedEvery === 0 && i < list.length - 1)
@@ -142,6 +144,9 @@
   }
 
   $("year").textContent = new Date().getFullYear();
+  const qs = new URLSearchParams(location.search).get("q");
+  if (qs) { state.q = qs; $("q").value = qs; }
+  $("q").addEventListener("input", e => { state.q = e.target.value; renderHeadlines(); });
   window.addEventListener("hashchange", route);
   state.tab = LG[location.hash.slice(1)] ? location.hash.slice(1) : "all";
   renderTabs();

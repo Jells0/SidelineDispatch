@@ -5,10 +5,6 @@
   const LG = Object.fromEntries(CFG.leagues.map(l => [l.id, l.name]));
   const MAX_MB = 50, MAX_SECONDS = 90, AD_EVERY = 6;
 
-  // nav: Clips (this page, the homepage) first, then the news sections
-  $("tabs").innerHTML = '<a href="./" class="active">▶ Clips</a><a href="news.html">Top Stories</a>' +
-    CFG.leagues.map(l => '<a href="news.html#' + l.id + '">' + esc(l.name) + "</a>").join("");
-
   const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
     ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
   let user = null, muted = true;
@@ -31,7 +27,7 @@
   function reelHTML(c) {
     return '<section class="reel" data-key="c:' + esc(c.id) + '"><div class="reel-inner">' +
       '<video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
-      '<div class="info"><div class="who">@' + esc(c.author) +
+      '<div class="info"><div class="who"><a href="profile.html?u=' + esc(c.author) + '" style="color:#fff;text-decoration:none">@' + esc(c.author) + "</a>" +
       (c.league && LG[c.league] ? ' <span class="badge">' + esc(LG[c.league]) + "</span>" : "") + "</div>" +
       (c.caption ? '<div class="cap">' + esc(c.caption) + "</div>" : "") + "</div>" +
       '<div class="side">' + voteButtons("c:" + c.id) +
@@ -162,6 +158,9 @@
     hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel });
     const items = rank(fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
       .concat(hl.map(h => ({ key: "y:" + h.id, ts: h.published, render: () => ytReel(h) }))));
+    const want = decodeURIComponent(location.hash.slice(1));   // a clip opened from search or a shared link plays first
+    const at = items.findIndex(it => it.key === want);
+    if (at > 0) items.unshift(items.splice(at, 1)[0]);
     if (!items.length) {
       $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>No clips yet</h2><p>Be the first. Tap <b>+ Post a clip</b> to share something you filmed at a game.</p></div></section>';
       return;
@@ -283,9 +282,12 @@
   document.querySelectorAll("[data-close]").forEach(b => b.onclick = closeAll);
   document.querySelectorAll(".modal").forEach(m => m.addEventListener("click", e => { if (e.target === m) closeAll(); }));
 
+  let myName = null;
   function setUser(u) {
     user = u;
-    $("who").textContent = u ? "Signed in as @" + (u.user_metadata?.username || "fan") : "";
+    if (u && !myName) sb.from("profiles").select("username").eq("user_id", u.id).maybeSingle().then(r => {
+      if (r.data) { myName = r.data.username; try { localStorage.setItem("sd_username", myName); } catch (e) {} }
+    });
   }
   if (sb) {
     sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
@@ -368,7 +370,7 @@
       user_id: user.id, path,
       caption: $("u-cap").value.trim().slice(0, 150),
       league: $("u-league").value || null,
-      author: user.user_metadata?.username || "fan"
+      author: myName || user.user_metadata?.username || "fan"
     });
     if (ins.error) return fail("Couldn't save your clip: " + ins.error.message);
     $("up-form").reset();

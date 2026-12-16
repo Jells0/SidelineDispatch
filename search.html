@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Search — Sideline Dispatch</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css?v=6">
+<style>
+  body{background:#eef1f5}
+  .sr{max-width:720px;margin:0 auto;padding:16px 12px 40px}
+  .sr .searchbar{padding:0 16px;margin-bottom:10px}
+  .sr .searchbar input{font-size:17px;padding:13px 0}
+  .filters{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;scrollbar-width:none}
+  .filters button{border:0;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap}
+  .filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .group{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+  .group h2{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink2);margin:0;padding:12px 14px 6px}
+  .row{display:flex;gap:12px;align-items:center;padding:10px 14px;text-decoration:none;color:inherit;border-top:1px solid #f1f5f9}
+  .row:hover{background:#f8fafc}
+  .row .thumb{width:44px;height:64px;border-radius:6px;object-fit:cover;background:#111;flex:0 0 auto}
+  .row .t{font-weight:650;line-height:1.3}
+  .row .s{font-size:13px;color:var(--ink2);margin-top:2px}
+  .hint{color:var(--ink2);text-align:center;padding:30px 10px}
+  .chiprow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+  .chiprow a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600;font-size:14px;color:var(--ink)}
+</style>
+<script src="config.js?v=6"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="sr">
+  <div class="searchbar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search teams, players, clips, fans…" aria-label="Search" autofocus></div>
+  <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="news">News</button><button data-f="clips">Clips</button><button data-f="takes">Takes</button><button data-f="people">People</button><button data-f="guides">Guides</button></div>
+  <div id="results"></div>
+</main>
+<script src="shell.js?v=6" data-page="search"></script>
+<script>
+(function () {
+  const CFG = window.SITE_CONFIG, $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const color = n => (window.SD_avatarColor ? window.SD_avatarColor(n) : "#475569");
+  const LG = Object.fromEntries(CFG.leagues.map(l => [l.id, l.name]));
+  const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase) ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
+  let filter = "all", timer = null, seq = 0;
+  const load = p => fetch(p + "?t=" + Math.floor(Date.now() / 60000)).then(r => r.json()).catch(() => null);
+  const data = Promise.all([load("data/headlines.json"), load("data/highlights.json"), load("data/guides.json")]);
+  const POPULAR = ["NBA", "NHL", "Premier League", "UFC", "Spurs", "Lakers", "Chiefs", "Golf", "Boxing", "WWE"];
+
+  function match(text, words) { const t = text.toLowerCase(); return words.every(w => t.includes(w)); }
+  function hint() {
+    $("results").innerHTML = '<div class="hint">Search news, clips, takes, fans and guides.<div class="chiprow">' +
+      POPULAR.map(p => '<a href="?q=' + encodeURIComponent(p) + '">' + esc(p) + "</a>").join("") + "</div></div>";
+  }
+
+  async function run(q) {
+    const mySeq = ++seq;
+    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname);
+    if (!words.length) return hint();
+    const [news, hl, guides] = await data;
+    const want = f => filter === "all" || filter === f;
+    const groups = [];
+    if (want("clips")) {
+      const r = ((hl && hl.items) || []).filter(h => match(h.title + " " + h.channel + " " + (LG[h.league] || h.league), words)).slice(0, filter === "all" ? 6 : 40);
+      if (r.length) groups.push(["Clips", r.map(h => '<a class="row" href="./#y:' + esc(h.id) + '"><img class="thumb" src="https://i.ytimg.com/vi/' + esc(h.id) + '/hqdefault.jpg" alt="" loading="lazy"><div><div class="t">' + esc(h.title) + '</div><div class="s">' + esc(h.channel) + " · Official clip</div></div></a>")]);
+    }
+    if (want("news")) {
+      const r = ((news && news.items) || []).filter(h => match(h.title + " " + h.source + " " + (LG[h.league] || ""), words)).slice(0, filter === "all" ? 6 : 50);
+      if (r.length) groups.push(["News", r.map(h => '<a class="row" href="' + esc(h.link) + '" target="_blank" rel="noopener"><div><div class="t">' + esc(h.title) + '</div><div class="s">' + esc(LG[h.league] || h.league) + " · " + esc(h.source) + "</div></div></a>")]);
+    }
+    if (want("guides")) {
+      const r = (guides || []).filter(g => match(g.title + " " + g.description + " " + g.sport, words)).slice(0, 10);
+      if (r.length) groups.push(["Guides", r.map(g => '<a class="row" href="posts/' + esc(g.slug) + '.html"><div><div class="t">' + esc(g.title) + '</div><div class="s">' + esc(g.sport) + " · Playbook</div></div></a>")]);
+    }
+    if (sb && (want("takes") || want("people"))) {
+      const like = "%" + words.join("%").replace(/[%_,()]/g, "") + "%";
+      const [takes, people] = await Promise.all([
+        want("takes") ? sb.from("takes").select("id,author,body,sport,created_at").is("parent_id", null).ilike("body", like).order("created_at", { ascending: false }).limit(filter === "all" ? 5 : 30).then(r => r.data || [], () => []) : [],
+        want("people") ? sb.from("profiles").select("username,bio,fav_team").ilike("username", "%" + words[0].replace(/[^a-z0-9_]/g, "") + "%").limit(filter === "all" ? 5 : 30).then(r => r.data || [], () => []) : []
+      ]);
+      if (mySeq !== seq) return;
+      if (people.length) groups.push(["People", people.map(p => '<a class="row" href="profile.html?u=' + esc(p.username) + '"><span class="avatar" style="background:' + color(p.username) + '">' + esc(p.username[0].toUpperCase()) + '</span><div><div class="t">@' + esc(p.username) + '</div><div class="s">' + esc(p.fav_team || p.bio || "Sideline Dispatch fan") + "</div></div></a>")]);
+      if (takes.length) groups.push(["Takes", takes.map(t => '<a class="row" href="community.html#take-' + t.id + '"><span class="avatar sm" style="background:' + color(t.author) + '">' + esc(t.author[0].toUpperCase()) + '</span><div><div class="t" style="font-weight:500">' + esc(t.body) + '</div><div class="s">@' + esc(t.author) + (t.sport ? " · " + esc(t.sport) : "") + "</div></div></a>")]);
+    }
+    if (mySeq !== seq) return;
+    $("results").innerHTML = groups.length ? groups.map(([name, rows]) => '<section class="group"><h2>' + name + "</h2>" + rows.join("") + "</section>").join("")
+      : '<div class="hint">No results for “' + esc(q) + '”. Try a team, player or sport.</div>';
+  }
+
+  $("q").addEventListener("input", e => { clearTimeout(timer); timer = setTimeout(() => run(e.target.value.trim()), 220); });
+  $("filters").onclick = e => { const b = e.target.closest("button"); if (!b) return; filter = b.dataset.f; document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("on", x === b)); run($("q").value.trim()); };
+  const q0 = new URLSearchParams(location.search).get("q") || "";
+  $("q").value = q0; run(q0);
+})();
+</script>
+</body>
+</html>
