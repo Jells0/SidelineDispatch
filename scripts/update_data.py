@@ -355,6 +355,8 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
 KEEP_DAYS = 30        # clips stay in the feed this long after they're posted
+CLASSICS_MAX = 150    # ...except "classics": the most-liked clips stay for good
+CLASSIC_MIN_LIKES = 3
 MAX_CLIPS = 1200      # most clips kept in the feed at once
 # Clips feed is men's sports only: skip highlights whose titles point to women's sports
 WOMENS = re.compile(r"\bwomen'?s?\b|\bwomens\b|\bwnba\b|\bnwsl\b|\bwsl\b|\blpga\b|\bwta\b|\buswnt\b|"
@@ -431,6 +433,22 @@ def parse_yt_feed(xml_bytes, league, channel, known, blocked):
     return out
 
 
+def vote_totals():
+    """Likes/dislikes per clip from the site database (public totals only)."""
+    try:
+        cfg = (ROOT / "config.js").read_text()
+        url = re.search(r'supabaseUrl:\s*"([^"]+)"', cfg).group(1)
+        key = re.search(r'supabaseAnonKey:\s*"([^"]+)"', cfg).group(1)
+        req = Request(url + "/rest/v1/rpc/vote_totals", data=b"{}", method="POST",
+                      headers={"apikey": key, "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": UA})
+        with urlopen(req, timeout=20) as r:
+            rows = json.loads(r.read())
+        return {row["item"]: (int(row.get("likes") or 0), int(row.get("dislikes") or 0)) for row in rows}
+    except Exception as e:
+        print(f"  vote totals unavailable: {e}", file=sys.stderr)
+        return {}
+
+
 def update_highlights():
     known, blocked = {}, set()
     try:
@@ -454,10 +472,19 @@ def update_highlights():
     # keep earlier clips too (until they're KEEP_DAYS old), so the feed keeps growing
     fresh = {h["id"] for h in items}
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat(timespec="seconds")
-    items += [h for h in known.values() if h["id"] not in fresh and h["id"] not in blocked
-              and h.get("short") and h.get("published", "") >= cutoff and not WOMENS.search(h.get("title", ""))]
+    keep = lambda h: h["id"] not in fresh and h["id"] not in blocked and h.get("short") and not WOMENS.search(h.get("title", ""))
+    items += [h for h in known.values() if keep(h) and h.get("published", "") >= cutoff]
+    # classics: older clips fans liked the most stay in the feed for good
+    votes = vote_totals()
+    def liked(h):
+        v = votes.get("y:" + h["id"], (0, 0))
+        return v[0] >= CLASSIC_MIN_LIKES and v[0] >= 2 * v[1]
+    old_pool = [h for h in known.values() if keep(h) and h.get("published", "") < cutoff and (h.get("classic") or liked(h))]
+    old_pool.sort(key=lambda h: votes.get("y:" + h["id"], (0, 0))[0], reverse=True)
+    classics = [dict(h, classic=True) for h in old_pool[:CLASSICS_MAX]]
     items.sort(key=lambda h: h["published"], reverse=True)
-    items = items[:MAX_CLIPS]
+    items = items[:MAX_CLIPS] + classics
+    print(f"classics kept: {len(classics)}")
     (DATA / "highlights.json").write_text(json.dumps(
         {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items,
          "skipped": sorted(blocked)[-2000:]}, indent=1))
