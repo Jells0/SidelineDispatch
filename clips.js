@@ -5,10 +5,9 @@
   const LG = Object.fromEntries(CFG.leagues.map(l => [l.id, l.name]));
   const MAX_MB = 50, MAX_SECONDS = 90, AD_EVERY = 6;
 
-  // nav: same league tabs as the homepage, plus Clips (active)
-  $("tabs").innerHTML = '<a href="./">Top Stories</a>' +
-    CFG.leagues.map(l => '<a href="./#' + l.id + '">' + esc(l.name) + "</a>").join("") +
-    '<a href="clips.html" class="active">▶ Clips</a>';
+  // nav: Clips (this page, the homepage) first, then the news sections
+  $("tabs").innerHTML = '<a href="./" class="active">▶ Clips</a><a href="news.html">Top Stories</a>' +
+    CFG.leagues.map(l => '<a href="news.html#' + l.id + '">' + esc(l.name) + "</a>").join("");
 
   const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
     ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
@@ -21,26 +20,134 @@
   // official league highlights (YouTube embeds, refreshed by the 30-minute updater)
   function ytReel(h) {
     const id = esc(h.id);
-    return '<section class="reel" data-yt="' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
+    return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
       '<div class="yt-holder"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"></div>' +
       '<div class="info"><div class="who">' + esc(h.channel) + ' <span class="badge">Official</span></div>' +
       '<div class="cap">' + esc(h.title) + '</div>' +
       '<a class="yt-link" href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>' +
-      "</div></section>";
+      '<div class="side">' + voteButtons("y:" + h.id) + "</div></div></section>";
   }
 
   function reelHTML(c) {
-    return '<section class="reel"><div class="reel-inner">' +
+    return '<section class="reel" data-key="c:' + esc(c.id) + '"><div class="reel-inner">' +
       '<video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
       '<div class="info"><div class="who">@' + esc(c.author) +
       (c.league && LG[c.league] ? ' <span class="badge">' + esc(LG[c.league]) + "</span>" : "") + "</div>" +
       (c.caption ? '<div class="cap">' + esc(c.caption) + "</div>" : "") + "</div>" +
-      '<div class="side">' +
+      '<div class="side">' + voteButtons("c:" + c.id) +
       '<button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
       '<button class="icon-btn" data-report="' + esc(c.id) + '" title="Report this clip">⚑</button>' +
       "</div></div></section>";
   }
   const adReel = () => '<section class="reel reel-ad"><div class="reel-inner"><div class="ad-slot" data-ad-slot="infeed"></div></div></section>';
+
+  // ---------- likes, dislikes and the "For You" ranking ----------
+  // Every visitor's likes/dislikes are remembered on their device; signed-in votes are also saved to
+  // their account (so their feed follows them) and count toward each clip's public like total.
+  const store = {
+    get(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  let myVotes = store.get("sd_votes", {});   // key -> 1 | -1
+  let seen = store.get("sd_seen", {});       // key -> timestamp first watched
+  let totals = {};                           // key -> { likes, dislikes }
+  const meta = {};                           // key -> { league, src }
+
+  function voteButtons(key) {
+    const k = esc(key), t = totals[key] || { likes: 0, dislikes: 0 }, v = myVotes[key] || 0;
+    return '<button class="icon-btn vote' + (v === 1 ? " on" : "") + '" data-vote="1" data-key="' + k + '" title="Like">♥<small>' + fmt(t.likes) + "</small></button>" +
+      '<button class="icon-btn vote' + (v === -1 ? " on" : "") + '" data-vote="-1" data-key="' + k + '" title="Show me less like this">👎</button>';
+  }
+  const fmt = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n || "");
+
+  // how much this viewer likes a league / channel / poster, from -1 to 1
+  function affinity() {
+    const sums = {};
+    Object.entries(myVotes).forEach(([key, v]) => {
+      const m = meta[key]; if (!m) return;
+      ["L:" + m.league, "S:" + m.src].forEach(f => { const s = sums[f] || (sums[f] = [0, 0]); s[0] += v; s[1]++; });
+    });
+    const out = {};
+    Object.entries(sums).forEach(([f, [sum, n]]) => out[f] = sum / (n + 2));
+    return out;
+  }
+
+  function rank(items) {
+    const aff = affinity(), now = Date.now();
+    return items
+      .filter(it => myVotes[it.key] !== -1)                                     // never show what they disliked
+      .filter(it => { const t = totals[it.key]; return !t || !(t.dislikes >= 5 && t.dislikes > 2 * t.likes); })
+      .map(it => {
+        const t = totals[it.key] || { likes: 0, dislikes: 0 }, net = t.likes - t.dislikes;
+        const hours = Math.max(0, (now - new Date(it.ts)) / 36e5);
+        const m = meta[it.key];
+        const score =
+          1 / (1 + hours / 24) +                                                // fresher is better
+          (net >= 0 ? 0.5 * Math.log1p(net) : -0.7 * Math.log1p(-net)) +        // crowd favourites rise
+          1.2 * (aff["L:" + m.league] || 0) +                                   // sports they like
+          0.8 * (aff["S:" + m.src] || 0) +                                      // channels/posters they like
+          (seen[it.key] ? -0.6 : 0) +                                           // already watched sinks
+          Math.random() * 0.15;                                                 // a little variety
+        return { it, score };
+      })
+      .sort((a, b) => b.score - a.score)
+      .map(x => x.it);
+  }
+
+  async function loadVotes() {
+    if (!sb) return;
+    const r = await sb.rpc("vote_totals").then(x => x, () => ({}));
+    (r.data || []).forEach(row => totals[row.item] = { likes: Number(row.likes), dislikes: Number(row.dislikes) });
+    if (user) {
+      const mine = await sb.from("votes").select("item,value").then(x => x.data || [], () => []);
+      mine.forEach(row => myVotes[row.item] = row.value);
+      store.set("sd_votes", myVotes);
+    }
+  }
+
+  let hinted = false;
+  async function castVote(btn) {
+    const key = btn.dataset.key, val = Number(btn.dataset.vote);
+    const prev = myVotes[key] || 0, next = prev === val ? 0 : val;
+    const t = totals[key] || (totals[key] = { likes: 0, dislikes: 0 });
+    if (user) {   // only signed-in votes change the public totals
+      if (prev === 1) t.likes--; if (prev === -1) t.dislikes--;
+      if (next === 1) t.likes++; if (next === -1) t.dislikes++;
+    }
+    if (next) myVotes[key] = next; else delete myVotes[key];
+    store.set("sd_votes", myVotes);
+    const sec = btn.closest(".reel");
+    sec.querySelector(".side").innerHTML = voteButtons(key) +
+      (sec.querySelector("video") ? '<button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
+        '<button class="icon-btn" data-report="' + esc(key.slice(2)) + '" title="Report this clip">⚑</button>' : "");
+    if (next === -1) {    // "show me less": slide to the next clip
+      sec.classList.add("gone");
+      const nxt = sec.nextElementSibling;
+      setTimeout(() => { sec.remove(); if (nxt) nxt.scrollIntoView({ behavior: "smooth" }); }, 250);
+    }
+    if (user && sb) {
+      if (next) await sb.from("votes").upsert({ user_id: user.id, item: key, value: next });
+      else await sb.from("votes").delete().eq("user_id", user.id).eq("item", key);
+    } else if (!hinted) {
+      hinted = true;
+      toast("Saved on this device. Sign in to keep your feed on every device.");
+    }
+  }
+
+  function toast(text) {
+    const t = document.createElement("div");
+    t.className = "toast"; t.textContent = text;
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 3500);
+  }
+
+  function markSeen(key) {
+    if (seen[key]) return;
+    seen[key] = Date.now();
+    const keys = Object.keys(seen);
+    if (keys.length > 3000) keys.sort((a, b) => seen[a] - seen[b]).slice(0, 1000).forEach(k => delete seen[k]);
+    store.set("sd_seen", seen);
+  }
 
   async function loadFeed() {
     const [fan, hl] = await Promise.all([
@@ -49,19 +156,33 @@
         .then(r => r.data || [], () => []) : Promise.resolve([]),
       fetch("data/highlights.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).then(d => d.items || [], () => [])
     ]);
-    const items = fan.map(c => ({ c, ts: c.created_at, html: reelHTML(c) }))
-      .concat(hl.map(h => ({ c: h, ts: h.published, html: ytReel(h) })))
-      .sort((a, b) => new Date(b.ts) - new Date(a.ts));
+    if (sb && !user) { const { data } = await sb.auth.getSession(); if (data.session) user = data.session.user; }
+    await loadVotes();
+    fan.forEach(c => meta["c:" + c.id] = { league: c.league || "other", src: "@" + c.author });
+    hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel });
+    const items = rank(fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
+      .concat(hl.map(h => ({ key: "y:" + h.id, ts: h.published, render: () => ytReel(h) }))));
     if (!items.length) {
       $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>No clips yet</h2><p>Be the first. Tap <b>+ Post a clip</b> to share something you filmed at a game.</p></div></section>';
       return;
     }
     const out = [];
-    items.forEach((it, i) => { out.push(it.html); if ((i + 1) % AD_EVERY === 0) out.push(adReel()); });
+    items.forEach((it, i) => { out.push(it.render()); if ((i + 1) % AD_EVERY === 0) out.push(adReel()); });
     $("feed").innerHTML = out.join("");
     fillAds();
     watchVideos();
     watchYouTube();
+    watchSeen();
+  }
+
+  function watchSeen() {
+    const timers = new Map();
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      const key = e.target.dataset.key;
+      if (e.isIntersecting) timers.set(key, setTimeout(() => markSeen(key), 3000));   // watched 3+ seconds
+      else clearTimeout(timers.get(key));
+    }), { root: $("feed"), threshold: 0.6 });
+    document.querySelectorAll(".reel[data-key]").forEach(s => io.observe(s));
   }
 
   function watchYouTube() {
@@ -98,6 +219,7 @@
 
   $("feed").addEventListener("click", async e => {
     const t = e.target;
+    if (t.closest("[data-vote]")) { castVote(t.closest("[data-vote]")); return; }
     if (t.matches("video")) {
       if (t.paused) { t.play(); t.parentElement.classList.remove("paused"); }
       else { t.pause(); t.parentElement.classList.add("paused"); }
@@ -146,7 +268,10 @@
   }
   if (sb) {
     sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
-    sb.auth.onAuthStateChange((_e, session) => setUser(session?.user || null));
+    sb.auth.onAuthStateChange((ev, session) => {
+      setUser(session?.user || null);
+      if (ev === "SIGNED_IN" && session) loadVotes();
+    });
   }
 
   function setMode(up) {
