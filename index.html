@@ -107,6 +107,30 @@
   .intro-guides{display:flex;flex-direction:column;gap:6px;font-size:14px}
   .intro-guides a{color:#93c5fd}
   .intro-legal{margin-top:18px!important;font-size:13px}.intro-legal a{color:#cbd5e1}
+
+  /* phones: full-screen TikTok/Reels style. Video fills the screen; header, sport tabs and caption float over it
+     and slide away while a clip plays. Tap to pause and they come back. */
+  @media (max-width:860px){
+    .site-header{position:fixed;left:0;right:0;top:0;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,0))!important;transition:opacity .25s,transform .25s}
+    .clip-chips{position:fixed;left:0;right:0;top:var(--top-h);z-index:9;background:transparent;transition:opacity .25s,transform .25s}
+    .reels{position:fixed;top:0;left:0;right:0;bottom:calc(var(--bot-h) + env(safe-area-inset-bottom));height:auto}
+    .reel{--rh:calc(100dvh - var(--bot-h) - env(safe-area-inset-bottom));--bar:0px}
+    .reel-inner{width:100%}
+    .stage{border-radius:0}
+    .bar{position:absolute;left:0;right:0;bottom:0;height:auto;padding:48px 76px 16px 14px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.7));z-index:4;align-items:flex-end;pointer-events:none;transition:background .25s}
+    .bar a,.bar button{pointer-events:auto}
+    .reel .info{transition:opacity .25s}
+    .reel .cap{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+    .reel .side{position:absolute;right:8px;bottom:18px;flex-direction:column;gap:16px}
+    .reel .side .icon-btn{background:rgba(0,0,0,.35);width:46px;height:46px}
+    .vtools{top:calc(var(--top-h) + var(--chips-h) + 8px)}
+    .reel.intro .intro-card{padding-top:calc(var(--top-h) + var(--chips-h) + 14px)}
+    .reel-ad .reel-inner,.reel-empty{padding-top:calc(var(--top-h) + var(--chips-h))}
+    body.immersive .site-header,body.immersive .clip-chips{opacity:0;transform:translateY(-10px);pointer-events:none}
+    body.immersive .reel .info{opacity:0}
+    body.immersive .bar{background:transparent}
+    body.immersive .vtools{top:14px}
+  }
 </style>
 <script src="config.js?v=9"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -184,6 +208,6 @@
 
 <script src="shell.js?v=9" data-page="clips"></script>
 <script src="share.js?v=7"></script>
-<script src="clips.js?v=17"></script>
+<script src="clips.js?v=18"></script>
 </body>
 </html>

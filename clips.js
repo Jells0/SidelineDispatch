@@ -420,6 +420,18 @@
     else n.classList.remove("active");
   }), { root: $("feed"), threshold: 0.6 });
 
+  // full-screen mode: hide the header, sport tabs and caption while the current clip is playing
+  function chrome() {
+    const a = document.querySelector("#feed > .reel.active");
+    let playing = false;
+    if (a && a.dataset.yt) playing = !a.classList.contains("held");
+    else if (a) { const v = a.querySelector("video"); playing = !!v && !v.parentElement.classList.contains("paused"); }
+    document.body.classList.toggle("immersive", playing && !document.querySelector(".modal:not([hidden]), .sp-wrap"));
+  }
+  let chromeQ = 0;
+  new MutationObserver(() => { if (!chromeQ) chromeQ = requestAnimationFrame(() => { chromeQ = 0; chrome(); }); })
+    .observe($("feed"), { subtree: true, attributes: true, attributeFilter: ["class"] });
+
   function observeReel(node) {
     if (!node.classList || !node.classList.contains("reel")) return;
     if (!node.dataset.yt && !node.querySelector("video") && !node.querySelector(".reel-empty")) stillIO.observe(node);
