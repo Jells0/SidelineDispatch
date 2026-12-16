@@ -321,6 +321,21 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     ("nfl", "Atlanta Falcons", "UCzjCfV3LHyarKbdb-2ScGZg"),
     ("nfl", "Houston Texans", "UCa_FcpOBe8G6VAR18RYS-aA"),
     ("ncaaf", "ESPN College Football", "UCzRWWsFjqHk1an4OnVPsl9g"),
+    ("nhl", "Columbus Blue Jackets", "UCxdPjcb73fJilPpcRxgzi3A"),
+    ("nhl", "Winnipeg Jets", "UCRaSe1OUiCAsgFJy8tWAPBw"),
+    ("nhl", "Utah Mammoth", "UCT0uj5F-RnIAqkp0XLSMaqg"),
+    ("nba", "Toronto Raptors", "UCYBFE432C2AmNRDGEXE4uVg"),
+    ("nba", "Orlando Magic", "UCxHFH-yfbhUrsWY4prPx3oQ"),
+    ("nba", "Washington Wizards", "UChvzoBPvORuNGtHTMzjUsIQ"),
+    ("nba", "Denver Nuggets", "UCl8hzdP5wVlhuzNG3WCJa1w"),
+    ("nba", "NBA on ESPN", "UCVSSpcmZD2PwPBqb8yKQKBA"),
+    ("nfl", "Baltimore Ravens", "UCbpj2JAUMb8G_oQQFPeGrhg"),
+    ("nfl", "New York Giants", "UCk2FqoG8dN5EAz5WU3A0D7A"),
+    ("nfl", "Detroit Lions", "UCv5J06V-ESk5_1uriG65f3w"),
+    ("nfl", "Carolina Panthers", "UC6vl4XAyO5mZLczhFC8MgpA"),
+    ("nfl", "New Orleans Saints", "UCwuddf1JrodMlc5fYpVlrQA"),
+    ("nfl", "Los Angeles Rams", "UCyJ6yZdVUkBvt2vl4R03jcA"),
+    ("ncaab", "CBS Sports College Basketball", "UCeFb_xyBgOekQPZYC7Ijilw"),
     # Blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
