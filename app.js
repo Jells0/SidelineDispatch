@@ -45,8 +45,8 @@
   // ---------- tabs ----------
   function renderTabs() {
     const tabs = [{ id: "all", name: "Top Stories" }, ...CFG.leagues];
-    $("tabs").innerHTML = tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("") +
-      `<a href="clips.html">▶ Clips</a>`;
+    $("tabs").innerHTML = `<a href="./">▶ Clips</a>` +
+      tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("");
   }
 
   // ---------- headlines ----------
