@@ -336,6 +336,15 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     ("nfl", "New Orleans Saints", "UCwuddf1JrodMlc5fYpVlrQA"),
     ("nfl", "Los Angeles Rams", "UCyJ6yZdVUkBvt2vl4R03jcA"),
     ("ncaab", "CBS Sports College Basketball", "UCeFb_xyBgOekQPZYC7Ijilw"),
+    ("nhl", "Boston Bruins", "UCeNx7hBcFlZ4OXkd-18hJ-g"),
+    ("nhl", "Minnesota Wild", "UCQRr7SxnnndFYuuRUtOIEnA"),
+    ("nhl", "Carolina Hurricanes", "UCsjx7L3gOJJYxmaEMiwxvVQ"),
+    ("nba", "Memphis Grizzlies", "UCCK5EpWKYrAmILfaZThCV-Q"),
+    ("mlb", "San Francisco Giants", "UCpXMHgjrpnynDSV5mXpqImw"),
+    ("mlb", "Athletics", "UCeiRABiGBQTzpuEYohN_I1Q"),
+    ("mlb", "Arizona Diamondbacks", "UCxeK534L7DDIwPFv_o9CZjw"),
+    ("mlb", "MLB on FOX", "UCqZpfPdpFoEP-CQgVZuoHNQ"),
+    ("nfl", "NFL Films", "UCY3NEq2LYrmdoGkevo9BH5A"),
     # Blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
