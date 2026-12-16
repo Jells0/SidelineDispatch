@@ -84,6 +84,12 @@
       (k === "post" ? '<span class="plus">+</span>' : I[k]) + "<span>" + label + "</span></a>").join("");
   document.body.appendChild(bar);
   document.body.classList.add("has-shell");
+  // every page links to About / Privacy / Terms / Contact (pages without their own footer get a small one)
+  if (!document.querySelector(".site-footer") && !["clips", "messages"].includes(page)) {
+    const ft = document.createElement("footer"); ft.className = "site-footer";
+    ft.innerHTML = '<div class="wrap"><p><a href="' + root + 'about.html">About</a> · <a href="' + root + 'privacy.html">Privacy Policy</a> · <a href="' + root + 'terms.html">Terms &amp; Community Rules</a> · <a href="' + root + 'about.html#contact">Contact</a> · <a href="#feedback">Feedback</a></p><p class="muted">© ' + new Date().getFullYear() + ' Sideline Dispatch</p></div>';
+    const bb = document.querySelector(".bottom-bar"); document.body.insertBefore(ft, bb || null);
+  }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
   function color(name) {
