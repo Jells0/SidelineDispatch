@@ -333,7 +333,7 @@
       f.dataset.ready = "1";
       try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
       if (sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
-      else prime(f);
+      else warm(f);
     });
     holder.appendChild(f);
     return f;
@@ -350,12 +350,16 @@
     muted = true;   // this clip couldn't start with sound; the next touch turns it back on
     document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔇");
   }
-  // Pre-buffer the next clip: start it silently off-screen for a split second, then rewind and hold it at the
-  // first frame. When you swipe to it, it's already loaded and starts instantly instead of buffering.
-  function prime(f) {
-    if (f._primed || f._priming) return;
-    f._priming = true; ytCmd(f, "mute"); ytCmd(f, "playVideo");
+  // Nearby clips play silently and hidden behind their thumbnail. YouTube flashes a pause icon every time a
+  // player is started or stopped, so on screen we never start or stop it: swiping to a clip just rewinds it,
+  // turns the sound on and shows it; swiping away hides and mutes it. No icon ever appears.
+  function warm(f) { ytCmd(f, "mute"); ytCmd(f, "playVideo"); }
+  function showYt(sec, f, at) {
+    clearTimeout(f._reveal);
+    ytCmd(f, "seekTo", [at || 0, true]); ytCmd(f, muted ? "mute" : "unMute");
+    f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) f.classList.add("on"); }, 150);
   }
+  function hideYt(f) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; ytCmd(f, "mute"); }
   function ytUnload(sec) {
     const f = sec.querySelector(".yt-holder iframe"); if (f) f.remove();
   }
@@ -370,20 +374,17 @@
       if (e.isIntersecting) {
         sec.classList.add("active"); sec.classList.remove("held");
         const f = ytLoad(sec); f._paused = false;
-        if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
+        if (f._st === 1) showYt(sec, f, 0);   // already running hidden: rewind, sound on, show
+        else if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
-        // only if the clip truly hasn't started (e.g. the phone blocked sound): play it muted. Checking real playback,
-        // not whether it's visible yet, so this never fires by mistake and keeps flipping the sound back and forth.
-        sec._retry = setTimeout(() => { if (!f._playing && sec.classList.contains("active")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 2500);
+        // only if the clip truly hasn't started (e.g. the phone blocked sound): play it muted
+        sec._retry = setTimeout(() => { if (f._st !== 1 && sec.classList.contains("active")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 2500);
         sec._show = setTimeout(() => { if (!sec.classList.contains("held")) f.classList.add("on"); }, 3000);   // last resort: show the player itself
       } else {
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) {   // hide first, pause on the next frame, so the pause icon is never visible
-          f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; f._primed = true;
-          requestAnimationFrame(() => requestAnimationFrame(() => { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); }));
-        }
+        if (f) { hideYt(f); sec.classList.remove("held"); f._paused = false; }   // keeps running silently; never paused on screen
         if (!sec._near) ytUnload(sec);
       }
     });
@@ -399,12 +400,9 @@
     if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
-    if (state != null) f._playing = state === 1 && !!(sec && sec.classList.contains("active"));
-    if (state === 1 && f._priming && sec && !sec.classList.contains("active")) {   // buffered: hold at the start
-      f._priming = false; f._primed = true; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); return;
-    }
-    if (state === 1 && f._priming) f._priming = false;
-    if (state === 1 && sec && sec.classList.contains("active") && !f.classList.contains("on") && !f._reveal) {
+    if (state != null) f._st = state;
+    if (state === 1 && sec && !sec.classList.contains("active")) return;   // warming up off screen
+    if (state === 1 && sec && sec.classList.contains("active") && !sec.classList.contains("held") && !f.classList.contains("on") && !f._reveal) {
       // YouTube flashes its own play/pause icon for a moment when a clip starts; reveal the video just after it
       clearTimeout(sec._show); clearTimeout(sec._retry);
       f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) f.classList.add("on"); }, 550);
@@ -508,21 +506,23 @@
     }
     if ((t.matches("video") || t.closest(".tap-layer")) && wasSwipe(e)) return;
     if (t.matches("video")) {
+      // no icon: the picture just stops and starts
       if (t.paused) { t.play(); t.parentElement.classList.remove("paused"); }
       else { t.pause(); t.parentElement.classList.add("paused"); }
     } else if (t.closest(".tap-layer")) {   // tap the video: pause / play, like Reels
       if (window.__justOn) return;
       const sec = t.closest(".reel"), f = sec && sec.querySelector(".yt-holder iframe");
       if (!f) return;
+      // pause = the clip's still picture, silent; play = it carries on from the same spot. No icon either way.
       f._paused = !f._paused;
-      if (!f._paused) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; }
-      sec.classList.toggle("held", !!f._paused);   // hide the video first (shows the still picture + our play button)
-      requestAnimationFrame(() => requestAnimationFrame(() => ytCmd(f, f._paused ? "pauseVideo" : "playVideo")));
+      sec.classList.toggle("held", !!f._paused);
+      if (f._paused) { f._at = f._t || 0; hideYt(f); }
+      else showYt(sec, f, f._at || 0);
     } else if (t.closest("[data-sound]")) {
       if (window.__justOn) { window.__justOn = false; return; }
       muted = !muted; wantSound = !muted;
       document.querySelectorAll(".reel video").forEach(v => v.muted = muted);
-      document.querySelectorAll(".yt-holder iframe").forEach(f => ytCmd(f, muted ? "mute" : "unMute"));
+      const cur = document.querySelector("#feed > .reel.active .yt-holder iframe"); if (cur) ytCmd(cur, muted ? "mute" : "unMute");
       try { sessionStorage.setItem("sd_sound", muted ? "0" : "1"); } catch (x) {}
       document.querySelectorAll("[data-sound]").forEach(b => b.textContent = muted ? "🔇" : "🔊");
     } else if (t.closest("[data-report]")) {
