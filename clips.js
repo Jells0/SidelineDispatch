@@ -332,8 +332,8 @@
     f.addEventListener("load", () => {   // subscribe to player events (ready, playing, errors)
       f.dataset.ready = "1";
       try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
-      if (sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
-      else warm(f);
+      if (sec.classList.contains("active")) { warm(f); }
+      else if (isNext(sec)) warm(f);
     });
     holder.appendChild(f);
     return f;
@@ -354,6 +354,9 @@
   // player is started or stopped, so on screen we never start or stop it: swiping to a clip just rewinds it,
   // turns the sound on and shows it; swiping away hides and mutes it. No icon ever appears.
   function warm(f) { ytCmd(f, "mute"); ytCmd(f, "playVideo"); }
+  // only the clip right after the one on screen runs ahead (phones can't handle many videos at once)
+  function nextYt(sec) { let n = sec && sec.nextElementSibling; while (n && !n.classList.contains("reel")) n = n.nextElementSibling; return n && n.dataset.yt ? n : null; }
+  function isNext(sec) { const a = document.querySelector("#feed > .reel.active"); return !!a && nextYt(a) === sec; }
   function showYt(sec, f, at) {
     clearTimeout(f._reveal);
     ytCmd(f, "seekTo", [at || 0, true]); ytCmd(f, muted ? "mute" : "unMute");
@@ -375,7 +378,9 @@
         sec.classList.add("active"); sec.classList.remove("held");
         const f = ytLoad(sec); f._paused = false;
         if (f._st === 1) showYt(sec, f, 0);   // already running hidden: rewind, sound on, show
-        else if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
+        else if (f.dataset.ready) { warm(f); }
+        const nx = nextYt(sec), nf = nx && nx.querySelector(".yt-holder iframe");
+        if (nf && nf.dataset.ready && nf._st !== 1) warm(nf);
         clearTimeout(sec._show);
         // only if the clip truly hasn't started (e.g. the phone blocked sound): play it muted
         sec._retry = setTimeout(() => { if (f._st !== 1 && sec.classList.contains("active")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 2500);
@@ -384,7 +389,10 @@
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) { hideYt(f); sec.classList.remove("held"); f._paused = false; }   // keeps running silently; never paused on screen
+        if (f) {   // hidden first, so stopping it off screen shows nothing
+          hideYt(f); sec.classList.remove("held"); f._paused = false;
+          requestAnimationFrame(() => requestAnimationFrame(() => { if (!sec.classList.contains("active") && !isNext(sec)) ytCmd(f, "pauseVideo"); }));
+        }
         if (!sec._near) ytUnload(sec);
       }
     });
@@ -397,15 +405,17 @@
     const f = [...document.querySelectorAll(".yt-holder iframe")].find(x => x.contentWindow === e.source);
     if (!f) return;
     const sec = f.closest(".reel");
-    if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
+    if (d.event === "onReady" && sec && sec.classList.contains("active")) { warm(f); }
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
     if (state != null) f._st = state;
-    if (state === 1 && sec && !sec.classList.contains("active")) return;   // warming up off screen
+    if (state === 1 && sec && !sec.classList.contains("active")) { if (!isNext(sec)) ytCmd(f, "pauseVideo"); return; }   // off screen
     if (state === 1 && sec && sec.classList.contains("active") && !sec.classList.contains("held") && !f.classList.contains("on") && !f._reveal) {
       // YouTube flashes its own play/pause icon for a moment when a clip starts; reveal the video just after it
       clearTimeout(sec._show); clearTimeout(sec._retry);
-      f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) f.classList.add("on"); }, 550);
+      // a clip that had to start on screen: YouTube shows its pause icon for ~2s, so it runs silently behind
+      // the still picture until the icon is gone, then rewinds, turns the sound on and appears
+      f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) showYt(sec, f, 0); }, 2200);
     }
     // Shorts restart by themselves instead of ending, so also catch the moment one wraps back to the start
     const info = d.info && typeof d.info === "object" ? d.info : {};
