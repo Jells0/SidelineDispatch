@@ -299,11 +299,33 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     ("wwe", "WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg"),
     ("tennis", "ATP Tour", "UCY_5h5zaSwN7Or4kIJDYNXA"),
     ("pbr", "PBR", "UCG4XUaXP0uhE27acYsJ0Xlg"),
+    ("nhl", "Toronto Maple Leafs", "UCMrpTL3zZyNA5S1p9B3FhWg"),
+    ("nhl", "New York Rangers", "UCXlX2t7ziIJpZQWZcrHGnow"),
+    ("nhl", "Pittsburgh Penguins", "UCykaXC_7OKsseaCnnq1bF-A"),
+    ("nhl", "Washington Capitals", "UCAX21FrzWy76WBRtOX1LgbA"),
+    ("nhl", "Philadelphia Flyers", "UCr6jSk2_SLOmjCG-3GeIStw"),
+    ("nhl", "Edmonton Oilers", "UCyfbxrAcT9w7pHvDeYCtc0Q"),
+    ("nhl", "LA Kings", "UCP1bDIMe-hTC2nJprRJHtRg"),
+    ("nhl", "Florida Panthers", "UCSSc4wVk6telelb58RrLYdg"),
+    ("nhl", "New Jersey Devils", "UCTB0WLJJBDRFxtqPLndvw6g"),
+    ("nhl", "Dallas Stars", "UCxfgTxo6HUmnZkxHWFV5T-A"),
+    ("nhl", "St. Louis Blues", "UCtN4OcxSgiJhDMPXo5A5Gqg"),
+    ("nhl", "Buffalo Sabres", "UCygaJ2FHLv2HkmGua22dDYg"),
+    ("nhl", "Anaheim Ducks", "UCM7xcVV9BAWEOuiXi0_wqWw"),
+    ("nhl", "San Jose Sharks", "UCxQ6TOrK5RtG1Rt3GI02EJA"),
+    ("nba", "New York Knicks", "UC0hb8f0OXHEzDrJDUq-YVVw"),
+    ("nba", "LA Clippers", "UCoK6pw3iIVF9WAWnQd3hj-g"),
+    ("nfl", "Miami Dolphins", "UCHUSfEzpSRkUUsRkk_aJwDw"),
+    ("nfl", "New York Jets", "UCROj9vBjc4ZW3AL4cd_BjHg"),
+    ("nfl", "Philadelphia Eagles", "UCaogx6OHpsGg0zuGRKsjbtQ"),
+    ("nfl", "Atlanta Falcons", "UCzjCfV3LHyarKbdb-2ScGZg"),
+    ("nfl", "Houston Texans", "UCa_FcpOBe8G6VAR18RYS-aA"),
+    ("ncaaf", "ESPN College Football", "UCzRWWsFjqHk1an4OnVPsl9g"),
     # Blocked from other websites: UEFA, LaLiga, Formula 1
-    # Not included by choice: WNBA, NCAA (mixes in women's sports)
+    # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
 KEEP_DAYS = 30        # clips stay in the feed this long after they're posted
-MAX_CLIPS = 900       # most clips kept in the feed at once
+MAX_CLIPS = 1200      # most clips kept in the feed at once
 # Clips feed is men's sports only: skip highlights whose titles point to women's sports
 WOMENS = re.compile(r"\bwomen'?s?\b|\bwomens\b|\bwnba\b|\bnwsl\b|\bwsl\b|\blpga\b|\bwta\b|\buswnt\b|"
                     r"\blionesses\b|\bmatildas\b|\bgirls'?\b|\bladies\b|\bunrivaled\b|\bpwhl\b|\bwbb\b", re.I)
