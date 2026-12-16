@@ -357,7 +357,7 @@
   // the next clip loads ahead, plays for a moment silently, then waits paused at the start (no buffering later)
   function prime(f) { f._priming = true; ytCmd(f, "mute"); ytCmd(f, "playVideo"); }
   function startYt(sec, f) {
-    f._starting = true; f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0;
+    f._starting = true; f._startAt = 0; f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0;
     if (f._st === 1) ytCmd(f, "pauseVideo");
     ytCmd(f, "seekTo", [0, true]); ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo");
   }
@@ -366,6 +366,11 @@
   function isNext(sec) { const a = document.querySelector("#feed > .reel.active"); return !!a && nextYt(a) === sec; }
   function showYt(sec, f, at) {
     clearTimeout(f._reveal);
+    // never show a clip until YouTube's start icon has had time to disappear
+    const now = performance.now();
+    if (!f._startAt) f._startAt = now;
+    const wait = f._startAt + HIDE_MS - now;
+    if (wait > 0) { f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) showYt(sec, f, at); }, wait); return; }
     ytCmd(f, "seekTo", [at || 0, true]); ytCmd(f, muted ? "mute" : "unMute");
     f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) f.classList.add("on"); }, 150);
   }
@@ -419,7 +424,7 @@
     }
     if (state === 1 && f._starting && sec && sec.classList.contains("active")) {
       // started with sound behind the cover picture; keep it quiet until YouTube's icon is gone, then show it
-      f._starting = false; clearTimeout(sec._show); clearTimeout(sec._retry);
+      f._starting = false; f._startAt = performance.now(); clearTimeout(sec._show); clearTimeout(sec._retry);
       ytCmd(f, "mute");
       f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) showYt(sec, f, 0); }, HIDE_MS);
     }
