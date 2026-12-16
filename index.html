@@ -64,7 +64,14 @@
   .row-between{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:13px}
   .yt-holder{position:absolute;inset:0;background:#000}
   .yt-holder img,.yt-holder iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
-  .yt-holder iframe{position:absolute;inset:0;opacity:0;transition:opacity .15s}
+  .yt-holder{overflow:hidden}
+  .reel-inner:not(.wide) .yt-holder{container-type:size}
+  .yt-holder img{position:absolute;inset:0}
+  /* the player is sized exactly like the preview picture (fills the screen, 9:16), so nothing jumps when it starts */
+  .yt-holder iframe{position:absolute;left:50%;top:50%;width:max(100cqw, 100cqh * 9 / 16);height:max(100cqh, 100cqw * 16 / 9);transform:translate(-50%,-50%);opacity:0;transition:opacity .15s;pointer-events:none}
+  .wide .yt-holder iframe{width:100%;height:100%}
+  /* paused: show the still picture and a play button instead of YouTube's pause screen */
+  .reel.held .yt-holder iframe.on{opacity:0}
   .yt-holder iframe.on{opacity:1}
   .wide .yt-holder{top:50%;bottom:auto;transform:translateY(-50%);aspect-ratio:16/9;height:auto}
   .vote{flex-direction:column;font-size:17px;line-height:1}
@@ -208,6 +215,6 @@
 
 <script src="shell.js?v=9" data-page="clips"></script>
 <script src="share.js?v=7"></script>
-<script src="clips.js?v=18"></script>
+<script src="clips.js?v=19"></script>
 </body>
 </html>
