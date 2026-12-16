@@ -70,8 +70,8 @@ def page(prefix, title, desc, canonical, body, active):
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<link rel="stylesheet" href="{prefix}styles.css?v=7">
-<script src="{prefix}config.js?v=7"></script>
+<link rel="stylesheet" href="{prefix}styles.css?v=8">
+<script src="{prefix}config.js?v=8"></script>
 {STYLE}
 </head>
 <body>
@@ -80,10 +80,10 @@ def page(prefix, title, desc, canonical, body, active):
 <footer class="site-footer">
   <div class="wrap">
     <p><b>Sideline Dispatch</b>: clips, scores, headlines and guides for sports fans.</p>
-    <p><a href="{prefix}about.html">About</a> · <a href="{prefix}privacy.html">Privacy Policy</a> · <a href="{prefix}terms.html">Community Rules</a> · <a href="{prefix}about.html#contact">Contact</a></p>
+    <p><a href="{prefix}about.html">About</a> · <a href="{prefix}privacy.html">Privacy Policy</a> · <a href="{prefix}terms.html">Community Rules</a> · <a href="{prefix}about.html#contact">Contact</a> · <a href="{prefix}#feedback">Feedback</a></p>
   </div>
 </footer>
-<script src="{prefix}shell.js?v=7" data-root="{prefix}" data-page="{active}"></script>
+<script src="{prefix}shell.js?v=8" data-root="{prefix}" data-page="{active}"></script>
 {ADS_JS}
 </body>
 </html>
