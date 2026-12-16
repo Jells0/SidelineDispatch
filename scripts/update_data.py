@@ -10,7 +10,7 @@ Standard library only, so there is nothing to install.
 Edit FEEDS below to add or remove sources.
 """
 import json, re, sys, html
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -184,26 +184,54 @@ def update_scores():
 from urllib.request import build_opener, HTTPRedirectHandler
 from urllib.error import HTTPError
 
-YT_CHANNELS = {
-    "nba": ("NBA", "UCWJ2lWNubArHWmf3FIHbfcQ"),
-    # NFL is left out: the NFL blocks its YouTube videos from playing on other websites
-    "mlb": ("MLB", "UCoLrcjPV5PbUrUyXq5mjc_A"),
-    "nhl": ("NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
-    "epl": ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
-    "mls": ("MLS", "UCSZbXT5TLLW_i-5W8FZpFsg"),
-    "bundesliga": ("Bundesliga", "UC6UL29enLNe4mqwTfAyeNuw"),
-    "seriea": ("Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
-    "golf": ("PGA Tour", "UCKwGZZMrhNYKzucCtTPY2Nw"),
-    "nascar": ("NASCAR", "UCuN9hYw2RpoAW8rZ3VK3isA"),
-    "gleague": ("NBA G League", "UCpGimyrbwRtrcJ-CIiRDXbA"),
-    "ufc": ("UFC", "UCvgfXK4nTYKudb0rFR6noLA"),
-    "boxing": ("Top Rank Boxing", "UCbzRzJNHx7ZLlJML9BjZQVQ"),
-    "wwe": ("WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg"),
-    "tennis": ("ATP Tour", "UCY_5h5zaSwN7Or4kIJDYNXA"),
-    "pbr": ("PBR", "UCG4XUaXP0uhE27acYsJ0Xlg"),
-    # Also blocked from other websites: UEFA, LaLiga, Formula 1
+YT_CHANNELS = [   # (league, channel name, YouTube channel id)
+    ("nba", "NBA", "UCWJ2lWNubArHWmf3FIHbfcQ"),
+    # NFL: the league channel, TV partners and team channels (their Shorts play on other sites)
+    ("nfl", "NFL", "UCDVYQ4Zhbm3S2dlz7P1GBDg"),
+    ("nfl", "NFL Network", "UC_1H9v258pXiyLDaW0R5exw"),
+    ("nfl", "NFL on FOX", "UCvQrivswRDGK0lZ_AcUHp8g"),
+    ("nfl", "NFL on CBS", "UC7ZUfHFsuQcW7BkTHnXJtqw"),
+    ("nfl", "NFL on ESPN", "UCiio0ydw439X13KyZgMIcHw"),
+    ("nfl", "Kansas City Chiefs", "UC-hXefb6XBFSubWz6Ezf_lA"),
+    ("nfl", "Dallas Cowboys", "UCC0BPKJxAyxjQoRTYbpW0FQ"),
+    ("nfl", "Buffalo Bills", "UCcEvCxUe2Sm5W6MliEUv0vg"),
+    ("nfl", "Cincinnati Bengals", "UCnQUpSnJ39KsjZKbT0CprHQ"),
+    ("nfl", "Chicago Bears", "UCP0Cdc6moLMyDJiO0s-yhbQ"),
+    ("nfl", "Denver Broncos", "UCDGdBexlDZA8T7hnweWWyow"),
+    ("nfl", "Cleveland Browns", "UCQQQO7Kdo0cu9iEb19qOoYA"),
+    ("nfl", "Tampa Bay Buccaneers", "UC0Wwu7r1ybaaR09ANhudTzA"),
+    ("nfl", "Arizona Cardinals", "UCzNfiKcvNjLHljohEkO83Rg"),
+    ("nfl", "Los Angeles Chargers", "UCUyz_gEY_N-KBU4zjt2s-uQ"),
+    ("nfl", "Indianapolis Colts", "UCyYn26HPC4HIedifGnNbjBw"),
+    ("nfl", "Washington Commanders", "UC2a0ENbCZqIO5C1fWXGXZXA"),
+    ("nfl", "Jacksonville Jaguars", "UCsGacW6z0GedR-Wv45SBRZg"),
+    ("nfl", "New England Patriots", "UCMm_V8YjmnZRhToXIqDYDuw"),
+    ("nfl", "Las Vegas Raiders", "UC1es5fp8FEK1L0EgHjCvmtQ"),
+    ("nfl", "Seattle Seahawks", "UCzkFCRiMcOBeef8xcaqipmw"),
+    ("nfl", "Pittsburgh Steelers", "UChaRXjMDs4ppKfnTPE6Z89w"),
+    ("nfl", "Tennessee Titans", "UCHBsqVkFraWvtNd1w0Qx4_g"),
+    ("nfl", "Minnesota Vikings", "UCcsw_KrB_wg5lQ5nXWR_LFA"),
+    ("nfl", "San Francisco 49ers", "UCeIOarQkwmGhimim9cDUTng"),
+    ("nfl", "Green Bay Packers", "UCJtI-l6La0zniodFtSHYrBg"),
+    ("mlb", "MLB", "UCoLrcjPV5PbUrUyXq5mjc_A"),
+    ("nhl", "NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
+    ("epl", "Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
+    ("mls", "MLS", "UCSZbXT5TLLW_i-5W8FZpFsg"),
+    ("bundesliga", "Bundesliga", "UC6UL29enLNe4mqwTfAyeNuw"),
+    ("seriea", "Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
+    ("golf", "PGA Tour", "UCKwGZZMrhNYKzucCtTPY2Nw"),
+    ("nascar", "NASCAR", "UCuN9hYw2RpoAW8rZ3VK3isA"),
+    ("gleague", "NBA G League", "UCpGimyrbwRtrcJ-CIiRDXbA"),
+    ("ufc", "UFC", "UCvgfXK4nTYKudb0rFR6noLA"),
+    ("boxing", "Top Rank Boxing", "UCbzRzJNHx7ZLlJML9BjZQVQ"),
+    ("wwe", "WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg"),
+    ("tennis", "ATP Tour", "UCY_5h5zaSwN7Or4kIJDYNXA"),
+    ("pbr", "PBR", "UCG4XUaXP0uhE27acYsJ0Xlg"),
+    # Blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports)
-}
+]
+KEEP_DAYS = 30        # clips stay in the feed this long after they're posted
+MAX_CLIPS = 450       # most clips kept in the feed at once
 # Clips feed is men's sports only: skip highlights whose titles point to women's sports
 WOMENS = re.compile(r"\bwomen'?s?\b|\bwomens\b|\bwnba\b|\bnwsl\b|\bwsl\b|\blpga\b|\bwta\b|\buswnt\b|"
                     r"\blionesses\b|\bmatildas\b|\bgirls'?\b|\bladies\b|\bunrivaled\b|\bpwhl\b|\bwbb\b", re.I)
@@ -288,7 +316,7 @@ def update_highlights():
     except Exception:
         pass
     items, ok = [], 0
-    for league, (channel, cid) in YT_CHANNELS.items():
+    for league, channel, cid in YT_CHANNELS:
         try:
             got = parse_yt_feed(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid), league, channel, known, blocked)
             items += got
@@ -299,7 +327,13 @@ def update_highlights():
     if ok == 0 or not items:
         print("No highlights confirmed; keeping previous highlights.", file=sys.stderr)
         return
+    # keep earlier clips too (until they're KEEP_DAYS old), so the feed keeps growing
+    fresh = {h["id"] for h in items}
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat(timespec="seconds")
+    items += [h for h in known.values() if h["id"] not in fresh and h["id"] not in blocked
+              and h.get("short") and h.get("published", "") >= cutoff and not WOMENS.search(h.get("title", ""))]
     items.sort(key=lambda h: h["published"], reverse=True)
+    items = items[:MAX_CLIPS]
     (DATA / "highlights.json").write_text(json.dumps(
         {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items,
          "skipped": sorted(blocked)[-2000:]}, indent=1))
