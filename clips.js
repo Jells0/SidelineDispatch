@@ -16,7 +16,7 @@
     if (!wantSound || !muted) return;
     muted = false; window.__justOn = true; setTimeout(() => { window.__justOn = false; }, 400);
     document.querySelectorAll(".reel video").forEach(v => { v.muted = false; });
-    document.querySelectorAll(".yt-holder iframe").forEach(f => { ytCmd(f, "unMute"); ytCmd(f, "setVolume", [100]); });
+    const cur = document.querySelector("#feed > .reel.active .yt-holder iframe"); if (cur) ytCmd(cur, "unMute");
     document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔊");
     const hint = document.getElementById("sound-hint"); if (hint) hint.remove();
   }
@@ -372,13 +372,18 @@
         const f = ytLoad(sec); f._paused = false;
         if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
-        sec._retry = setTimeout(() => { if (!f.classList.contains("on")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 1600);
+        // only if the clip truly hasn't started (e.g. the phone blocked sound): play it muted. Checking real playback,
+        // not whether it's visible yet, so this never fires by mistake and keeps flipping the sound back and forth.
+        sec._retry = setTimeout(() => { if (!f._playing && sec.classList.contains("active")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 2500);
         sec._show = setTimeout(() => { if (!sec.classList.contains("held")) f.classList.add("on"); }, 3000);   // last resort: show the player itself
       } else {
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); f._primed = true; }
+        if (f) {   // hide first, pause on the next frame, so the pause icon is never visible
+          f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; f._primed = true;
+          requestAnimationFrame(() => requestAnimationFrame(() => { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); }));
+        }
         if (!sec._near) ytUnload(sec);
       }
     });
@@ -394,6 +399,7 @@
     if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
+    if (state != null) f._playing = state === 1 && !!(sec && sec.classList.contains("active"));
     if (state === 1 && f._priming && sec && !sec.classList.contains("active")) {   // buffered: hold at the start
       f._priming = false; f._primed = true; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); return;
     }
@@ -510,8 +516,8 @@
       if (!f) return;
       f._paused = !f._paused;
       if (!f._paused) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; }
-      ytCmd(f, f._paused ? "pauseVideo" : "playVideo");
-      sec.classList.toggle("held", !!f._paused);
+      sec.classList.toggle("held", !!f._paused);   // hide the video first (shows the still picture + our play button)
+      requestAnimationFrame(() => requestAnimationFrame(() => ytCmd(f, f._paused ? "pauseVideo" : "playVideo")));
     } else if (t.closest("[data-sound]")) {
       if (window.__justOn) { window.__justOn = false; return; }
       muted = !muted; wantSound = !muted;
