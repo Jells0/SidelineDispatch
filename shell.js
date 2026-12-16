@@ -101,9 +101,9 @@
   // ---------- "My sports": which sports show up in clips and news (everyone; saved to the account when signed in) ----------
   const SPORTS = [
     ["nfl", "NFL", ["nfl"]], ["ncaaf", "College Football", ["ncaaf"]], ["nba", "NBA", ["nba", "gleague"]], ["ncaab", "College Basketball", ["ncaab"]],
-    ["mlb", "MLB", ["mlb"]], ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "laliga", "bundesliga", "seriea", "ligue1", "ucl", "uel", "mls"]],
+    ["mlb", "MLB", ["mlb"]], ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "laliga", "bundesliga", "seriea", "ligue1", "ucl", "uel", "mls", "facup"]],
     ["fight", "UFC & Boxing", ["ufc", "boxing"]], ["wwe", "WWE", ["wwe"]], ["golf", "Golf", ["golf"]],
-    ["tennis", "Tennis", ["tennis"]], ["nascar", "NASCAR & F1", ["nascar", "f1"]], ["pbr", "Bull Riding", ["pbr"]]
+    ["tennis", "Tennis", ["tennis"]], ["nascar", "Racing", ["nascar", "f1", "racing"]], ["pbr", "Bull Riding", ["pbr"]]
   ];
   const readPicks = () => { try { const v = JSON.parse(localStorage.getItem("sd_sports")); return Array.isArray(v) && v.length ? v : null; } catch (e) { return null; } };
   const SDS = window.SD_sports = {
