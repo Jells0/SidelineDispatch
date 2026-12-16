@@ -70,24 +70,20 @@ def page(prefix, title, desc, canonical, body, active):
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<link rel="stylesheet" href="{prefix}styles.css">
-<script src="{prefix}config.js"></script>
+<link rel="stylesheet" href="{prefix}styles.css?v=7">
+<script src="{prefix}config.js?v=7"></script>
 {STYLE}
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="logo" href="{prefix}./"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>
-  </div>
-  <nav class="wrap tabs" aria-label="Sections">{nav(prefix, active)}</nav>
-</header>
+<header class="site-header" id="site-header"></header>
 {body}
 <footer class="site-footer">
   <div class="wrap">
     <p><b>Sideline Dispatch</b>: clips, scores, headlines and guides for sports fans.</p>
-    <p><a href="{prefix}about.html">About</a> · <a href="{prefix}privacy.html">Privacy Policy</a> · <a href="{prefix}terms.html">Clip Rules</a> · <a href="{prefix}about.html#contact">Contact</a></p>
+    <p><a href="{prefix}about.html">About</a> · <a href="{prefix}privacy.html">Privacy Policy</a> · <a href="{prefix}terms.html">Community Rules</a> · <a href="{prefix}about.html#contact">Contact</a></p>
   </div>
 </footer>
+<script src="{prefix}shell.js?v=7" data-root="{prefix}" data-page="{active}"></script>
 {ADS_JS}
 </body>
 </html>
@@ -132,7 +128,11 @@ def build():
         "Plain-English guides to sports rules, scoring and stats: hockey, soccer, tennis, UFC, golf, basketball and baseball.",
         f"{SITE}/playbook.html", index, "playbook"))
 
-    urls = ["", "news.html", "playbook.html", "about.html", "privacy.html", "terms.html"] + [f'posts/{p["slug"]}.html' for p in posts]
+    (ROOT / "data").mkdir(exist_ok=True)
+    (ROOT / "data" / "guides.json").write_text(json.dumps(
+        [{k: p[k] for k in ("slug", "title", "description", "sport")} for p in posts], indent=1))
+
+    urls = ["", "news.html", "playbook.html", "community.html", "groups.html", "about.html", "privacy.html", "terms.html"] + [f'posts/{p["slug"]}.html' for p in posts]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{SITE}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"Playbook: {len(posts)} articles built")
