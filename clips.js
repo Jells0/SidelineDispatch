@@ -485,6 +485,12 @@
     if (nxt) nxt.scrollIntoView();
   });
 
+  // a swipe must never count as a tap: ignore "clicks" that happen while or right after the feed moves
+  let downY = 0, downTop = 0, lastScroll = 0;
+  $("feed").addEventListener("pointerdown", e => { downY = e.clientY; downTop = $("feed").scrollTop; }, { passive: true });
+  $("feed").addEventListener("scroll", () => { lastScroll = Date.now(); }, { passive: true });
+  const wasSwipe = e => Math.abs(e.clientY - downY) > 8 || Math.abs($("feed").scrollTop - downTop) > 4 || Date.now() - lastScroll < 350;
+
   $("feed").addEventListener("click", async e => {
     const t = e.target;
     if (t.closest("[data-vote]")) { castVote(t.closest("[data-vote]")); return; }
@@ -494,6 +500,7 @@
       if (window.SD && SD.openShare) SD.openShare({ kind: key[0] === "y" ? "yt" : "clip", ref: key.slice(2), title: m.title || "" });
       return;
     }
+    if ((t.matches("video") || t.closest(".tap-layer")) && wasSwipe(e)) return;
     if (t.matches("video")) {
       if (t.paused) { t.play(); t.parentElement.classList.remove("paused"); }
       else { t.pause(); t.parentElement.classList.add("paused"); }
