@@ -123,7 +123,7 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .main-nav a,.bottom-bar a{position:relative}
 .nbadge{position:absolute;top:2px;left:calc(50% + 4px);min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--red);color:#fff;font-size:10.5px;font-weight:800;font-style:normal;display:flex;align-items:center;justify-content:center;line-height:1}
 .main-nav .nbadge{left:22px;top:1px}
-.bottom-bar .plus{display:flex;align-items:center;justify-content:center;width:44px;height:30px;border-radius:9px;background:#fff;color:var(--navy);font-size:24px;font-weight:700;line-height:1;box-shadow:-3px 0 0 #22d3ee,3px 0 0 var(--red)}
+.bottom-bar .plus{display:flex;align-items:center;justify-content:center;width:46px;height:32px;border-radius:7px;background:#1F7A3E;color:#fff;font-size:24px;font-weight:900;line-height:1;border-top:2px solid rgba(255,255,255,.6);border-bottom:2px solid rgba(255,255,255,.6);box-sizing:border-box}
 @media (max-width:1180px) and (min-width:861px){.main-nav a span{display:none}.main-nav a{padding:9px 11px}}
 @media (max-width:860px){.m-only{display:flex}.header-row .search-btn{margin-left:0}.header-row .news-btn{margin-left:auto}.header-row{gap:6px}}
 
