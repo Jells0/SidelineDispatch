@@ -351,6 +351,9 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     ("golf", "DP World Tour", "UCvZwbZt6YZQ4wj_7qyjPDZw"),
     ("golf", "PGA Tour Champions", "UCA7NPMCfXmvsGeosBkio52Q"),
     ("golf", "The Masters", "UCSZxaHGo1OEs06vQumIooug"),
+    ("facup", "The Emirates FA Cup", "UCChcWqwYXCEs657MQ00qVWA"),
+    ("racing", "MotoGP", "UC8pYaQzbBBXg9GIOHRvTmDQ"),
+    ("racing", "Monster Energy Supercross", "UCkaNo2FUEWips2z4BkOHl6Q"),
     # Blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
