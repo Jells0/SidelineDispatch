@@ -70,9 +70,10 @@ def page(prefix, title, desc, canonical, body, active):
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<link rel="stylesheet" href="{prefix}styles.css?v=8">
-<script src="{prefix}config.js?v=8"></script>
+<link rel="stylesheet" href="{prefix}styles.css?v=9">
+<script src="{prefix}config.js?v=9"></script>
 {STYLE}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1572815419846598" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site-header" id="site-header"></header>
@@ -83,7 +84,7 @@ def page(prefix, title, desc, canonical, body, active):
     <p><a href="{prefix}about.html">About</a> · <a href="{prefix}privacy.html">Privacy Policy</a> · <a href="{prefix}terms.html">Community Rules</a> · <a href="{prefix}about.html#contact">Contact</a> · <a href="{prefix}#feedback">Feedback</a></p>
   </div>
 </footer>
-<script src="{prefix}shell.js?v=8" data-root="{prefix}" data-page="{active}"></script>
+<script src="{prefix}shell.js?v=9" data-root="{prefix}" data-page="{active}"></script>
 {ADS_JS}
 </body>
 </html>
@@ -132,7 +133,7 @@ def build():
     (ROOT / "data" / "guides.json").write_text(json.dumps(
         [{k: p[k] for k in ("slug", "title", "description", "sport")} for p in posts], indent=1))
 
-    urls = ["", "news.html", "playbook.html", "community.html", "groups.html", "about.html", "privacy.html", "terms.html"] + [f'posts/{p["slug"]}.html' for p in posts]
+    urls = ["", "scores.html", "news.html", "playbook.html", "community.html", "groups.html", "about.html", "privacy.html", "terms.html"] + [f'posts/{p["slug"]}.html' for p in posts]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{SITE}/{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(f"Playbook: {len(posts)} articles built")
