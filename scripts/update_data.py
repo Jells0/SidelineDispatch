@@ -217,45 +217,71 @@ def is_short(video_id):
         return False
 
 
-def parse_yt_feed(xml_bytes, league, channel, known):
+def video_ok_in_us(video_id):
+    """True if the video plays in the US and may be embedded on other sites; None if YouTube didn't say."""
+    try:
+        page = get("https://www.youtube.com/watch?v=" + video_id + "&hl=en&gl=US", timeout=15).decode("utf-8", "ignore")
+    except Exception:
+        return None
+    status = re.search(r'"playabilityStatus":\{"status":"(\w+)"', page)
+    if not status:
+        return None
+    countries = re.search(r'"availableCountries":\[([^\]]*)\]', page)
+    in_us = not countries or '"US"' in countries.group(1)
+    embeddable = '"playableInEmbed":true' in page
+    return status.group(1) == "OK" and in_us and embeddable
+
+
+def parse_yt_feed(xml_bytes, league, channel, known, blocked):
     out = []
     for e in ET.fromstring(xml_bytes).findall("a:entry", YT_NS):
         vid = e.findtext("yt:videoId", namespaces=YT_NS)
         title = clean(e.findtext("a:title", namespaces=YT_NS))
         date = parse_date(e.findtext("a:published", namespaces=YT_NS))
-        if not vid or not title or not date or BLOCK.search(title):
+        if not vid or not title or not date or vid in blocked or BLOCK.search(title):
             continue
-        short = known[vid]["short"] if vid in known else is_short(vid)
+        if vid in known and known[vid].get("us_ok"):
+            short = known[vid]["short"]
+        else:
+            ok = video_ok_in_us(vid)
+            if ok is False:
+                blocked.add(vid)   # remembered so it isn't re-checked every run
+                continue
+            if ok is None:
+                continue           # couldn't confirm: leave it out this time, try again next run
+            short = is_short(vid)
         out.append({"id": vid, "title": title, "league": league, "channel": channel,
-                    "published": date.isoformat(timespec="seconds"), "short": short})
+                    "published": date.isoformat(timespec="seconds"), "short": short, "us_ok": True})
         if len(out) >= HIGHLIGHTS_PER_LEAGUE:
             break
     return out
 
 
 def update_highlights():
-    known = {}
+    known, blocked = {}, set()
     try:
-        known = {h["id"]: h for h in json.loads((DATA / "highlights.json").read_text()).get("items", [])}
+        old = json.loads((DATA / "highlights.json").read_text())
+        known = {h["id"]: h for h in old.get("items", [])}
+        blocked = set(old.get("blocked", []))
     except Exception:
         pass
     items, ok = [], 0
     for league, (channel, cid) in YT_CHANNELS.items():
         try:
-            got = parse_yt_feed(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid), league, channel, known)
+            got = parse_yt_feed(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid), league, channel, known, blocked)
             items += got
             ok += 1
-            print(f"  ok   highlights {league:6} {len(got)} videos")
+            print(f"  ok   highlights {league:10} {len(got)} videos")
         except Exception as e:
             print(f"  FAIL highlights {league}: {e}", file=sys.stderr)
-    if ok == 0:
-        print("All highlight feeds failed; keeping previous highlights.", file=sys.stderr)
+    if ok == 0 or not items:
+        print("No highlights confirmed; keeping previous highlights.", file=sys.stderr)
         return
     items.sort(key=lambda h: h["published"], reverse=True)
     (DATA / "highlights.json").write_text(json.dumps(
-        {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}, indent=1))
-    print(f"highlights.json: {len(items)} videos")
-
+        {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items,
+         "blocked": sorted(blocked)[-2000:]}, indent=1))
+    print(f"highlights.json: {len(items)} videos ({len(blocked)} skipped as unavailable in the US or not embeddable)")
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
