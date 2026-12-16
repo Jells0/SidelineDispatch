@@ -115,3 +115,12 @@ a{color:inherit}
 .searchbar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 14px;margin:0 0 12px;color:var(--ink2)}
 .searchbar input{flex:1;border:0;outline:none;font:inherit;font-size:15px;padding:11px 0;background:none;min-width:0}
 mark{background:#fef08a;color:inherit;border-radius:2px}
+
+/* v7: groups, messages, tab bar "+" */
+.m-only{display:none}
+.main-nav a,.bottom-bar a{position:relative}
+.nbadge{position:absolute;top:2px;left:calc(50% + 4px);min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--red);color:#fff;font-size:10.5px;font-weight:800;font-style:normal;display:flex;align-items:center;justify-content:center;line-height:1}
+.main-nav .nbadge{left:22px;top:1px}
+.bottom-bar .plus{display:flex;align-items:center;justify-content:center;width:44px;height:30px;border-radius:9px;background:#fff;color:var(--navy);font-size:24px;font-weight:700;line-height:1;box-shadow:-3px 0 0 #22d3ee,3px 0 0 var(--red)}
+@media (max-width:1180px) and (min-width:861px){.main-nav a span{display:none}.main-nav a{padding:9px 11px}}
+@media (max-width:860px){.m-only{display:flex}.header-row .search-btn{margin-left:0}.header-row .news-btn{margin-left:auto}.header-row{gap:6px}}

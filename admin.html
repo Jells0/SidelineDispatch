@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Admin — Sideline Dispatch</title>
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <style>
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
   .item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -82,10 +82,41 @@
       "<h2>Reported live clips (" + flagged.length + ")</h2>" +
       (flagged.length ? '<div class="grid">' + flagged.map(c => card(c, counts[c.id])).join("") + "</div>" : '<p class="muted">No reports.</p>') +
       '<h2>Reported takes</h2><div id="takes-mod"><p class="muted">Loading…</p></div>' +
+      '<h2>Reported group posts</h2><div id="gp-mod"><p class="muted">Loading…</p></div>' +
+      '<h2>Reported messages</h2><div id="msg-mod"><p class="muted">Loading…</p></div>' +
       '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p>';
     document.getElementById("out").onclick = async () => { await sb.auth.signOut(); signInForm(); };
-    loadTakeReports();
+    loadTakeReports(); loadGroupReports(); loadMsgReports();
   }
+
+  async function loadGroupReports() {
+    const box = document.getElementById("gp-mod");
+    const reps = await sb.from("group_post_reports").select("post_id").then(r => r.data || [], () => []);
+    const counts = {}; reps.forEach(r => counts[r.post_id] = (counts[r.post_id] || 0) + 1);
+    const ids = Object.keys(counts);
+    if (!ids.length) { box.innerHTML = '<p class="muted">No reported group posts.</p>'; return; }
+    const posts = await sb.from("group_posts").select("id,author,body,share_title,hidden").in("id", ids).then(r => r.data || [], () => []);
+    box.innerHTML = posts.map(t => '<div class="item" style="margin-bottom:10px" id="g-' + t.id + '"><div class="body"><b>@' + esc(t.author) + '</b> · <span class="flag">⚑ ' + counts[t.id] + '</span>' + (t.hidden ? " · <b>Hidden</b>" : "") +
+      '<div style="margin:6px 0;white-space:pre-wrap">' + esc(t.body || t.share_title || "") + '</div><div class="actions"><button class="approve" data-gp="keep" data-id="' + t.id + '">Keep</button><button class="reject" data-gp="delete" data-id="' + t.id + '">Delete</button></div></div></div>').join("");
+  }
+  async function loadMsgReports() {
+    const box = document.getElementById("msg-mod");
+    const reps = await sb.from("message_reports").select("message_id,body,sender,created_at").order("created_at", { ascending: false }).then(r => r.data || [], () => []);
+    const seen = {}; const list = reps.filter(r => !seen[r.message_id] && (seen[r.message_id] = 1));
+    if (!list.length) { box.innerHTML = '<p class="muted">No reported messages.</p>'; return; }
+    box.innerHTML = list.map(m => '<div class="item" style="margin-bottom:10px" id="m-' + m.message_id + '"><div class="body"><b>@' + esc(m.sender || "?") + '</b> · ' + new Date(m.created_at).toLocaleString() +
+      '<div style="margin:6px 0;white-space:pre-wrap">' + esc(m.body || "") + '</div><div class="actions"><button class="approve" data-ms="keep" data-id="' + m.message_id + '">Dismiss</button><button class="reject" data-ms="delete" data-id="' + m.message_id + '">Delete message</button></div></div></div>').join("");
+  }
+  app.addEventListener("click", async e => {
+    const b = e.target.closest("button[data-gp],button[data-ms]"); if (!b) return;
+    b.disabled = true; const id = Number(b.dataset.id); let res;
+    if (b.dataset.gp === "delete") res = await sb.from("group_posts").delete().eq("id", id);
+    else if (b.dataset.gp === "keep") res = await sb.from("group_posts").update({ hidden: false }).eq("id", id).then(r => r.error ? r : sb.from("group_post_reports").delete().eq("post_id", id));
+    else if (b.dataset.ms === "delete") res = await sb.from("messages").delete().eq("id", id);
+    else res = await sb.from("message_reports").delete().eq("message_id", id);
+    if (res.error) { b.disabled = false; return alert(res.error.message); }
+    document.getElementById((b.dataset.gp ? "g-" : "m-") + id).remove();
+  });
 
   async function loadTakeReports() {
     const box = document.getElementById("takes-mod");
@@ -131,6 +162,6 @@
   load();
 })();
 </script>
-<script src="shell.js?v=6"></script>
+<script src="shell.js?v=7"></script>
 </body>
 </html>

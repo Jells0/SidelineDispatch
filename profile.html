@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Profile — Sideline Dispatch</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <style>
   body{background:#eef1f5}
   .pf{max-width:640px;margin:0 auto;padding:14px 12px 40px}
@@ -50,7 +50,7 @@
   .modal label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
   .modal textarea{min-height:80px;resize:vertical}
 </style>
-<script src="config.js?v=6"></script>
+<script src="config.js?v=7"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -61,11 +61,13 @@
     <h2 style="margin:0">Edit profile</h2>
     <label for="e-bio">Bio</label><textarea id="e-bio" maxlength="160" placeholder="Die-hard fan since..."></textarea>
     <label for="e-team">Favorite team</label><input id="e-team" maxlength="40" placeholder="e.g. Spurs">
+    <label for="e-dm">Who can message you</label><select id="e-dm" style="width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:10px;font:inherit;background:#fff"><option value="following">People I follow</option><option value="everyone">Everyone</option><option value="nobody">No one</option></select>
     <div class="btns"><button class="b red" type="submit">Save</button><button class="b" type="button" id="e-cancel">Cancel</button></div>
     <div class="msg" id="e-msg"></div>
   </form>
 </div>
-<script src="shell.js?v=6" data-page="profile"></script>
-<script src="profile.js?v=6"></script>
+<script src="shell.js?v=7" data-page="profile"></script>
+<script src="share.js?v=7"></script>
+<script src="profile.js?v=7"></script>
 </body>
 </html>

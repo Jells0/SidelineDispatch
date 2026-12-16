@@ -14,6 +14,9 @@
     playbook: icon('<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5z"/><path d="M4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path d="M9 7h7"/>'),
     community: icon('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4.5"/>'),
     profile: icon('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'),
+    groups: icon('<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.6"/><path d="M3 20c.8-3.4 3.2-5.3 6-5.3s5.2 1.9 6 5.3"/><path d="M15.5 14.8c2.6-.3 4.6 1.3 5.5 4.2"/>'),
+    messages: icon('<path d="M4 5h16v11H9l-5 4z"/>'),
+    post: icon('<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/>'),
     search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')
   };
   const items = [
@@ -21,6 +24,16 @@
     ["news", "News", root + "news.html"],
     ["playbook", "Playbook", root + "playbook.html"],
     ["community", "Community", root + "community.html"],
+    ["groups", "Groups", root + "groups.html"],
+    ["messages", "Messages", root + "messages.html"],
+  ];
+  // phones: TikTok-style tab bar with a center "+" (News and Playbook sit in the top bar)
+  const tabs = [
+    ["clips", "Clips", root + "./"],
+    ["community", "Community", root + "community.html"],
+    ["post", "Post", root + "./#post"],
+    ["groups", "Groups", root + "groups.html"],
+    ["messages", "Inbox", root + "messages.html"],
   ];
 
   // who's signed in? (read from the saved session, no network call needed)
@@ -49,16 +62,17 @@
       '<a class="logo" href="' + root + './" aria-label="Sideline Dispatch home"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>' +
       '<nav class="main-nav" aria-label="Sections">' +
       items.map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" + I[k] + "<span>" + label + "</span></a>").join("") +
-      "</nav>" + '<a class="search-btn' + (page === "search" ? " active" : "") + '" href="' + root + 'search.html" aria-label="Search">' + I.search + "</a>" + acct + "</div>";
+      "</nav>" +
+      '<a class="search-btn m-only news-btn' + (page === "news" ? " active" : "") + '" href="' + root + 'news.html" aria-label="News">' + I.news + "</a>" +
+      '<a class="search-btn m-only' + (page === "playbook" ? " active" : "") + '" href="' + root + 'playbook.html" aria-label="Playbook">' + I.playbook + "</a>" +
+      '<a class="search-btn' + (page === "search" ? " active" : "") + '" href="' + root + 'search.html" aria-label="Search">' + I.search + "</a>" + acct + "</div>";
   }
 
   const bar = document.createElement("nav");
   bar.className = "bottom-bar";
   bar.setAttribute("aria-label", "Sections");
-  bar.innerHTML = items.concat([["profile", username ? "Profile" : "Sign in", root + "profile.html"]])
-    .map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" +
-      (k === "profile" && username ? '<span class="avatar xs" style="background:' + color(username) + '">' + initial + "</span>" : I[k]) +
-      "<span>" + label + "</span></a>").join("");
+  bar.innerHTML = tabs.map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + (k === "post" ? ' class="post-tab"' : "") + ">" +
+      (k === "post" ? '<span class="plus">+</span>' : I[k]) + "<span>" + label + "</span></a>").join("");
   document.body.appendChild(bar);
   document.body.classList.add("has-shell");
 
@@ -68,4 +82,20 @@
     return "hsl(" + h + ",55%,42%)";
   }
   window.SD_avatarColor = color;
+
+  // unread message badge (pages that load accounts only)
+  if (username) window.addEventListener("load", function () {
+    const C = window.SITE_CONFIG || {};
+    if (!window.supabase || !C.supabaseUrl || !C.supabaseAnonKey) return;
+    const client = (window.SD && window.SD.client && window.SD.client()) || window.SD_sb || (window.SD_sb = window.supabase.createClient(C.supabaseUrl, C.supabaseAnonKey));
+    const paint = n => document.querySelectorAll('a[href$="messages.html"]').forEach(a => {
+      let b = a.querySelector(".nbadge");
+      if (!n) { if (b) b.remove(); return; }
+      if (!b) { b = document.createElement("i"); b.className = "nbadge"; a.appendChild(b); }
+      b.textContent = n > 99 ? "99+" : n;
+    });
+    const check = () => client.rpc("unread_total").then(r => paint(r.data || 0), () => {});
+    window.SD_refreshUnread = check;
+    check(); setInterval(check, 45000);
+  });
 })();

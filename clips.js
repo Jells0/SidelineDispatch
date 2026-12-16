@@ -6,7 +6,7 @@
   const MAX_MB = 50, MAX_SECONDS = 90, AD_EVERY = 6;
 
   const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
-    ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
+    ? ((window.SD && SD.client()) || window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey)) : null;
   let user = null, muted = true;
   if (!sb) $("post-btn").hidden = true;
 
@@ -16,24 +16,28 @@
   // official league highlights (YouTube embeds, refreshed by the 30-minute updater)
   function ytReel(h) {
     const id = esc(h.id);
+    meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
     return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
-      '<div class="yt-holder"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"></div>' +
-      '<div class="info"><div class="who">' + esc(h.channel) + ' <span class="badge">Official</span></div>' +
-      '<div class="cap">' + esc(h.title) + '</div>' +
-      '<a class="yt-link" href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>' +
-      '<div class="side">' + voteButtons("y:" + h.id) + "</div></div></section>";
+      '<div class="stage"><div class="yt-holder"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"></div></div>' +
+      '<div class="bar"><div class="info"><div class="who">' + esc(h.channel) + ' <span class="verified" title="Official league channel">✓</span></div>' +
+      '<div class="cap">' + esc(h.title) + '</div></div>' +
+      '<div class="side">' + sideHTML("y:" + h.id) + "</div></div></div></section>";
   }
 
   function reelHTML(c) {
+    meta["c:" + c.id] = Object.assign(meta["c:" + c.id] || {}, { title: c.caption || "Clip by @" + c.author });
     return '<section class="reel" data-key="c:' + esc(c.id) + '"><div class="reel-inner">' +
-      '<video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
-      '<div class="info"><div class="who"><a href="profile.html?u=' + esc(c.author) + '" style="color:#fff;text-decoration:none">@' + esc(c.author) + "</a>" +
+      '<div class="stage"><video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
+      '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
+      '<button class="icon-btn" data-report="' + esc(c.id) + '" title="Report this clip">⚑</button></div></div>' +
+      '<div class="bar"><div class="info"><div class="who"><a href="profile.html?u=' + esc(c.author) + '">@' + esc(c.author) + "</a>" +
       (c.league && LG[c.league] ? ' <span class="badge">' + esc(LG[c.league]) + "</span>" : "") + "</div>" +
       (c.caption ? '<div class="cap">' + esc(c.caption) + "</div>" : "") + "</div>" +
-      '<div class="side">' + voteButtons("c:" + c.id) +
-      '<button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
-      '<button class="icon-btn" data-report="' + esc(c.id) + '" title="Report this clip">⚑</button>' +
-      "</div></div></section>";
+      '<div class="side">' + sideHTML("c:" + c.id) + "</div></div></div></section>";
+  }
+  // like / show-less / share
+  function sideHTML(key) {
+    return voteButtons(key) + '<button class="icon-btn" data-share title="Share">↗</button>';
   }
   const adReel = () => '<section class="reel reel-ad"><div class="reel-inner"><div class="ad-slot" data-ad-slot="infeed"></div></div></section>';
 
@@ -113,9 +117,7 @@
     if (next) myVotes[key] = next; else delete myVotes[key];
     store.set("sd_votes", myVotes);
     const sec = btn.closest(".reel");
-    sec.querySelector(".side").innerHTML = voteButtons(key) +
-      (sec.querySelector("video") ? '<button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
-        '<button class="icon-btn" data-report="' + esc(key.slice(2)) + '" title="Report this clip">⚑</button>' : "");
+    sec.querySelector(".side").innerHTML = sideHTML(key);
     if (next === -1) {    // "show me less": slide to the next clip
       sec.classList.add("gone");
       const nxt = sec.nextElementSibling;
@@ -154,8 +156,8 @@
     ]);
     if (sb && !user) { const { data } = await sb.auth.getSession(); if (data.session) user = data.session.user; }
     await loadVotes();
-    fan.forEach(c => meta["c:" + c.id] = { league: c.league || "other", src: "@" + c.author });
-    hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel });
+    fan.forEach(c => meta["c:" + c.id] = { league: c.league || "other", src: "@" + c.author, title: c.caption || "Clip by @" + c.author });
+    hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel, title: h.title });
     const items = rank(fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
       .concat(hl.map(h => ({ key: "y:" + h.id, ts: h.published, render: () => ytReel(h) }))));
     const want = decodeURIComponent(location.hash.slice(1));   // a clip opened from search or a shared link plays first
@@ -240,6 +242,11 @@
   $("feed").addEventListener("click", async e => {
     const t = e.target;
     if (t.closest("[data-vote]")) { castVote(t.closest("[data-vote]")); return; }
+    if (t.closest("[data-share]")) {
+      const key = t.closest(".reel").dataset.key, m = meta[key] || {};
+      if (window.SD && SD.openShare) SD.openShare({ kind: key[0] === "y" ? "yt" : "clip", ref: key.slice(2), title: m.title || "" });
+      return;
+    }
     if (t.matches("video")) {
       if (t.paused) { t.play(); t.parentElement.classList.remove("paused"); }
       else { t.pause(); t.parentElement.classList.add("paused"); }
@@ -311,6 +318,9 @@
   $("auth-switch").onclick = () => setMode(!signUpMode);
 
   $("post-btn").onclick = () => { if (user) open("up-modal"); else { setMode(false); open("auth-modal"); } };
+  // the "+" in the phone tab bar links here with #post
+  const openPost = () => { if (location.hash === "#post") { history.replaceState(null, "", location.pathname); if (sb) sb.auth.getSession().then(({ data }) => { setUser(data.session?.user || null); $("post-btn").onclick(); }); } };
+  window.addEventListener("hashchange", openPost); openPost();
 
   $("auth-form").onsubmit = async e => {
     e.preventDefault();

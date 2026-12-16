@@ -8,7 +8,7 @@
   const REACTS = [["fire", "🔥", "Fire take"], ["cap", "🧢", "Cap (disagree)"], ["laugh", "😂", "Funny"]];
 
   if (!CFG.supabaseUrl || !CFG.supabaseAnonKey || !window.supabase) { $("feed").innerHTML = '<div class="empty">Community is coming soon.</div>'; return; }
-  const sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  const sb = ((window.SD && SD.client()) || window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey));
   let user = null, sort = "hot", oldest = null, mine = {}, topic = null;
 
   function ago(iso) {
@@ -164,11 +164,12 @@
     document.querySelectorAll(".menu").forEach(m => m.remove());
     const own = user && art.dataset.owner === "1";
     const m = document.createElement("div"); m.className = "menu";
-    m.innerHTML = (own ? '<button data-do="delete">🗑 Delete</button>' : "") + '<button data-do="report">⚑ Report</button><button data-do="copy">🔗 Copy link</button>';
+    m.innerHTML = (own ? '<button data-do="delete">🗑 Delete</button>' : "") + '<button data-do="report">⚑ Report</button><button data-do="share">↗ Share</button><button data-do="copy">🔗 Copy link</button>';
     btn.parentElement.appendChild(m);
     m.onclick = async e => {
       const what = e.target.closest("button") && e.target.closest("button").dataset.do; m.remove();
       const id = +art.dataset.id;
+      if (what === "share") { const b = art.querySelector(".body"); return SD.openShare({ kind: "take", ref: id, title: (b ? b.textContent : "").slice(0, 200) }); }
       if (what === "copy") { try { await navigator.clipboard.writeText(location.origin + location.pathname + "#take-" + id); toast("Link copied"); } catch (x) {} }
       if (what === "report") {
         if (!user) return needSignIn();

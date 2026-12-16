@@ -5,7 +5,7 @@
   const params = new URLSearchParams(location.search);
   const next = params.get("next");
   if (!CFG.supabaseUrl || !CFG.supabaseAnonKey || !window.supabase) { app.innerHTML = '<div class="empty">Accounts are coming soon.</div>'; return; }
-  const sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  const sb = ((window.SD && SD.client()) || window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey));
   let me = null, myName = null;
 
   const ago = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000); if (m < 60) return Math.max(m, 1) + "m"; const h = Math.round(m / 60); if (h < 24) return h + "h"; const d = Math.round(h / 24); return d < 7 ? d + "d" : new Date(iso).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }); };
@@ -70,9 +70,10 @@
       (p.fav_team ? '<div class="facts"><span>🏟️ ' + esc(p.fav_team) + "</span></div>" : "") +
       '<div class="stats"><span><b>' + p.takes + '</b> takes</span><span><b id="fc">' + p.followers + "</b> followers</span><span><b>" + p.following + "</b> following</span><span><b>" + p.fires + "</b> 🔥</span></div>" +
       '<div class="btns">' +
-      (own ? '<button class="b" id="edit-btn">Edit profile</button><a class="b dark" href="./">Post a clip</a><a class="b" href="community.html">Post a take</a>' +
+      (own ? '<button class="b" id="edit-btn">Edit profile</button><a class="b" href="messages.html">Messages</a><a class="b" href="groups.html?tab=mine">Groups</a><a class="b dark" href="./">Post a clip</a><a class="b" href="community.html">Post a take</a>' +
         (isAdmin ? '<a class="b" href="admin.html">Admin</a>' : "") + '<button class="b" id="out">Sign out</button>'
-        : (me ? '<button class="b ' + (following ? "" : "red") + '" id="follow">' + (following ? "Following" : "Follow") + "</button>"
+        : (me ? '<button class="b ' + (following ? "" : "red") + '" id="follow">' + (following ? "Following" : "Follow") + "</button>" +
+                '<a class="b" href="messages.html?to=' + encodeURIComponent(p.username) + '">Message</a>' 
               : '<a class="b red" href="profile.html?next=' + encodeURIComponent("profile.html?u=" + p.username) + '">Sign in to follow</a>')) +
       "</div></div>" +
       '<nav class="tabs2"><button class="on" data-t="takes">Takes</button><button data-t="clips">Clips</button>' + (own ? '<button data-t="liked">Liked</button>' : "") + "</nav></section>" +
@@ -80,7 +81,12 @@
 
     if (own) {
       $("out").onclick = async () => { await sb.auth.signOut(); try { localStorage.removeItem("sd_username"); } catch (e) {} location.href = "./"; };
-      $("edit-btn").onclick = () => { $("e-bio").value = p.bio || ""; $("e-team").value = p.fav_team || ""; $("e-msg").textContent = ""; $("edit").hidden = false; };
+      $("edit-btn").onclick = async () => {
+        $("e-bio").value = p.bio || ""; $("e-team").value = p.fav_team || ""; $("e-msg").textContent = "";
+        const r = await sb.from("profiles").select("dm_policy").eq("user_id", me.id).maybeSingle();
+        $("e-dm").value = (r.data && r.data.dm_policy) || "following";
+        $("edit").hidden = false;
+      };
     }
     const fb = $("follow");
     if (fb) fb.onclick = async () => {
@@ -137,7 +143,7 @@
   $("e-cancel").onclick = () => $("edit").hidden = true;
   $("edit-form").onsubmit = async e => {
     e.preventDefault();
-    const { error } = await sb.from("profiles").update({ bio: $("e-bio").value.trim() || null, fav_team: $("e-team").value.trim() || null }).eq("user_id", me.id);
+    const { error } = await sb.from("profiles").update({ bio: $("e-bio").value.trim() || null, fav_team: $("e-team").value.trim() || null, dm_policy: $("e-dm").value }).eq("user_id", me.id);
     if (error) { $("e-msg").className = "msg err"; $("e-msg").textContent = error.message; return; }
     $("edit").hidden = true; showProfile(myName);
   };
