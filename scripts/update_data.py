@@ -182,6 +182,7 @@ def update_scores():
 
 # ---------- official league highlights (YouTube channel feeds) ----------
 from urllib.request import build_opener, HTTPRedirectHandler
+from urllib.error import HTTPError
 
 YT_CHANNELS = {
     "nba": ("NBA", "UCWJ2lWNubArHWmf3FIHbfcQ"),
@@ -194,7 +195,13 @@ YT_CHANNELS = {
     "seriea": ("Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
     "golf": ("PGA Tour", "UCKwGZZMrhNYKzucCtTPY2Nw"),
     "nascar": ("NASCAR", "UCuN9hYw2RpoAW8rZ3VK3isA"),
-    # Also blocked from other websites: UEFA, LaLiga
+    "gleague": ("NBA G League", "UCpGimyrbwRtrcJ-CIiRDXbA"),
+    "ufc": ("UFC", "UCvgfXK4nTYKudb0rFR6noLA"),
+    "boxing": ("Top Rank Boxing", "UCbzRzJNHx7ZLlJML9BjZQVQ"),
+    "wwe": ("WWE", "UCJ5v_MCY6GNUBTO8-D3XoAg"),
+    "tennis": ("ATP Tour", "UCY_5h5zaSwN7Or4kIJDYNXA"),
+    "pbr": ("PBR", "UCG4XUaXP0uhE27acYsJ0Xlg"),
+    # Also blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports)
 }
 # Clips feed is men's sports only: skip highlights whose titles point to women's sports
@@ -210,13 +217,16 @@ class _NoRedirect(HTTPRedirectHandler):
 
 
 def is_short(video_id):
-    """YouTube serves /shorts/ID directly for Shorts and redirects for normal videos."""
+    """YouTube serves /shorts/ID directly for Shorts and redirects normal videos.
+    True = Short, False = normal video, None = couldn't tell."""
     try:
         r = build_opener(_NoRedirect).open(
             Request("https://www.youtube.com/shorts/" + video_id, headers={"User-Agent": UA}), timeout=10)
         return r.status == 200
+    except HTTPError as e:
+        return False if e.code in (301, 302, 303, 307, 308) else None
     except Exception:
-        return False
+        return None
 
 
 def video_ok_in_us(video_id):
@@ -248,12 +258,20 @@ def parse_yt_feed(xml_bytes, league, channel, known, blocked):
         if vid in known and known[vid].get("us_ok"):
             short = known[vid]["short"]
         else:
+            # Clips only: keep YouTube Shorts (quick vertical clips), skip full games, shows and pressers
+            short = is_short(vid)
+            if short is None:
+                continue           # couldn't tell this time; try again next run
+            if not short:
+                blocked.add(vid)   # a long video: remembered so it isn't re-checked every run
+                continue
             ok = video_ok_in_us(vid)
             if ok is False:
-                blocked.add(vid)   # remembered so it isn't re-checked every run
+                blocked.add(vid)   # can't play in the US / on other sites
                 continue
             # ok is None: YouTube didn't say. Include it; the site skips any clip that won't play for a viewer.
-            short = is_short(vid)
+        if not short:
+            continue
         out.append({"id": vid, "title": title, "league": league, "channel": channel,
                     "published": date.isoformat(timespec="seconds"), "short": short, "us_ok": True})
         if len(out) >= HIGHLIGHTS_PER_LEAGUE:
@@ -285,7 +303,7 @@ def update_highlights():
     (DATA / "highlights.json").write_text(json.dumps(
         {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items,
          "skipped": sorted(blocked)[-2000:]}, indent=1))
-    print(f"highlights.json: {len(items)} videos ({len(blocked)} skipped as unavailable in the US or not embeddable)")
+    print(f"highlights.json: {len(items)} videos ({len(blocked)} skipped: long videos, or unavailable in the US / on other sites)")
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
