@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-16T01:15:08+00:00",
+ "updated": "2026-12-16T01:23:06+00:00",
  "items": [
+  {
+   "id": "gNi5IPitafg",
+   "title": "Broadcaster dodges FLYING PUCK! \ud83e\udee8",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-16T01:18:58+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "jIDNkJJQhx0",
+   "title": "D\u00e1niel Gazdag: Backyard Soccer with the Family | All Access: Countdown to Cup with New England",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-16T00:19:52+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "GA2dp2piHDI",
+   "title": "Special delivery Vancouver \ud83c\udfc6",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T23:32:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Rybb4RlxDT0",
+   "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T22:48:54+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "g1p3yJfA-UM",
+   "title": "The Spurs look to extend their win streak to 5 \ud83e\udd20",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T20:43:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "zKwADeNV4XE",
    "title": "Aleksander Barkov Can't Explain This FILTHY Goal! \ud83e\udd2f",
@@ -20,11 +65,506 @@
    "us_ok": true
   },
   {
+   "id": "t6lO7ZH6Me0",
+   "title": "Mic'd Up with the Eastern Conference Champs | All Access: Countdown to Cup | New England Revolution",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T19:56:27+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "oIXfW8fIaIg",
+   "title": "dude\u2019s a BEAST",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-15T19:00:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "-3cnAPdmuIw",
+   "title": "26 goals, 17 assists. Messi is unreal\ud83d\ude31",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T18:41:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qq4pHQGQZXo",
+   "title": "Best NHL Goals of Week 11",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T17:29:27+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "MrSnLE1V7SE",
+   "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T17:00:28+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "IyZDTYxlNEs",
+   "title": "Messi's HISTORIC MVP Three-Peat! | Best Goals + Assists of 2026",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T16:55:34+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "RncebEutDUg",
+   "title": "Ian Eagle \ud83e\udd1d Emmanuel Berbari on the same call for the Nets vs the same opponent",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T16:06:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "j_Tt07whiKo",
    "title": "You\u2019ve NEVER Seen A Goal Like This! \u21a9\ufe0f",
    "league": "epl",
    "channel": "Premier League",
    "published": "2026-12-15T16:01:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KCHgNYmXVqo",
+   "title": "NBA's TOP Performances of Week 8 | 2026-27 Season",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T15:13:57+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "dp8SB8hsf-Q",
+   "title": "Wait, my stick is gone!?!",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T15:00:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "4zK-bwkZaF0",
+   "title": "NAPOLI-MILAN 1-1 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T15:00:17+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "0ZVLPcTs3wc",
+   "title": "KDB \ud83e\udd1d MCTOMINAY",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T14:52:01+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "aR47k5QlYmQ",
+   "title": "Nottingham Forest has some SERIOUS ballers \ud83d\udc40\ud83c\udfc0",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-15T14:05:46+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "7O9W_ovcKiw",
+   "title": "BEST Outside of the Boot Goals in the Premier League!",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-15T14:00:18+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "vsR2YfizFaA",
+   "title": "\ud83c\udf1f ROOKIES vs. SOPHOMORES returns \ud83c\udf1f",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T13:38:57+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qwaau6tR0UI",
+   "title": "\ud83c\udf1f U.S. vs. WORLD returns for Year 2 \ud83c\udf1f",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T13:32:57+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "uTJi9_sFTZ8",
+   "title": "Varela, McTominay, Alajbegovic & MORE! | The Best Goals of November | Serie A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T12:00:05+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "kCmeQLQL-CU",
+   "title": "When Bunting watched Beier score a screamer \ud83e\udd29",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-15T11:00:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Vz4FifisXAw",
+   "title": "MONZA stun JUVE \ud83d\ude31 | Juventus-Monza 1-2",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T11:00:05+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ygW1ZQFh_50",
+   "title": "\ud83e\udd85 GOAL SERIE A | Zaccagni DECIDES the DERBY! | Goal Collection | Round 15 | Serie A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-15T10:00:12+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "KDlBEWRlOu0",
+   "title": "Incredible Last-Minute Emi Martinez Save! \ud83c\udde6\ud83c\uddf7\ud83e\udde4",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-15T07:00:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "bUuzLcmT5vg",
+   "title": "NBA's Nightly Recap | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T06:54:07+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "_Kkxdj0Rhu8",
+   "title": "Top 10 Plays of the Night | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T06:22:54+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "8rRlcIpNPyQ",
+   "title": "EXTENDED: NETS at PISTONS | FULL GAME HIGHLIGHTS | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T06:18:51+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "OXC-sOcZkY4",
+   "title": "EXTENDED: WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T06:17:30+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "qsQ-AYFPs0M",
+   "title": "Canucks vs. Sharks | NHL Highlights | Dec 14, 2026",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T06:06:02+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "yN6PbL0JWu0",
+   "title": "Devin Booker Sets the Suns\u2019 All-Time Record for Field Goals Made! | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T05:58:44+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "QuIw5d8OJRg",
+   "title": "Austin Reaves GOES OFF for 31 PTS & 10 AST vs Pelicans | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T05:55:07+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "oCJ2zlMeXH8",
+   "title": "PELICANS at LAKERS | FULL GAME HIGHLIGHTS | December 14, 2026",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T05:51:33+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "UjQzRU5lXg4",
+   "title": "Epic reactions & crowd pops in front of 50K: Vancouver vs. St. Louis | Western Conference Final",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T05:39:24+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "FQUaAupp54U",
+   "title": "A matter of perspective? \ud83d\udd0a\ud83e\udd23",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T05:13:36+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "3QARoOlPbj4",
+   "title": "Mammoth vs. Avalanche | NHL Highlights | Dec 14, 2026",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T05:06:33+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "-Rafzoyo_MU",
+   "title": "Big guard university is the school Derik Queen attended \ud83d\ude24",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-15T04:53:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "PPzOrkHUvGQ",
+   "title": "The kids are all right! \ud83e\udd88\ud83d\udea8\ud83e\udd88\ud83d\udea8",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T04:33:50+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "tELKkj-OZB4",
+   "title": "Randy IS Savage \ud83e\udee2",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T04:25:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "OzitavHqpqs",
+   "title": "EPIC end to an EPIC shootout! \u274c\u274c\u2705\u274c",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T04:05:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "LTBNZsj0mfU",
+   "title": "Oilers vs. Canadiens | NHL Highlights | Dec 14, 2026",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T03:29:59+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "FVUtpoBWaPc",
+   "title": "Panthers vs. Flyers | NHL Highlights | Dec 14, 2026",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T03:21:34+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "8naN7GIEXjk",
+   "title": "How's that for Canadien hospitality?!?",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T02:18:49+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "-MuJ-ML1Vd8",
+   "title": "Michkov had to let Marchand know \ud83d\udde3\ufe0f",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-15T02:00:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "CGVnEfGbX_I",
+   "title": "\ud83c\udfa5 New England Revolution vs. Charlotte FC Battle For The Eastern Conference Title!",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-15T00:30:04+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "hGYI6fdbQGg",
+   "title": "Commissioner Don Garber\u2019s Legacy: 27 Years of Transforming MLS",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T22:48:10+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "irTuvFKMtnk",
+   "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-14T22:21:03+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "m0OML6SR0NU",
+   "title": "Team Woods vs. Team Langer in PLAYOFF THRILLER! | 2024 PNC Championship Final Round Broadcast",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-14T21:49:43+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "HN198Wyzykc",
+   "title": "Back-and-forth banter \ud83e\udd2d",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-14T21:19:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "HMmq3-IwRtE",
+   "title": "La Dea End Winless Run At Home | ATALANTA-GENOA | HIGHLIGHTS | Serie A 2026/27",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-14T20:11:14+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "jEd5IlUvl_c",
+   "title": "Erling Haaland Was READY \ud83e\udde0\ud83d\udca1",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-14T19:35:06+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "oCqE876iBso",
+   "title": "Carles Gil is HYPE for MLS Cup pres. by @AudiUSA",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T19:29:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Azs1sp9JWLA",
+   "title": "Countdown to MLS Cup is on for the East champs\u23f3 // @AudiUSA",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T19:24:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Ooj7jqw8x6g",
+   "title": "Just Bruno and his trophy \ud83c\udfc6 // @AudiUSA MLS Cup Playoffs",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T19:21:11+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "87gvM3QEaUs",
+   "title": "Unfinished Business: 50K Fans Witness M\u00fcller & Vancouver\u2019s Return to MLS Cup | Audi Playoff Rewind",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T19:00:02+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "6ftyCHMniuA",
+   "title": "Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-14T17:45:07+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "z3YKFsazjUI",
+   "title": "rudolph wouldn\u2019t have let this happen \ud83e\udd71",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-14T17:08:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "pGCmucVjRms",
+   "title": "Florian Wirtz's Creativity Is Special! \ud83e\ude84",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-14T17:00:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "IX-p5PEL2fg",
+   "title": "The capital is biancoceleste! \u26aa\ud83d\udd35",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-14T17:00:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "yIeyUw02VNM",
+   "title": "@WhitecapsFC won the West, but Ralph Priso wants the Cup!\ud83d\ude24 // \u200b MLS Cup presented by @AudiUSA",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T16:02:32+00:00",
    "short": true,
    "us_ok": true
   },
@@ -38,179 +578,573 @@
    "us_ok": true
   },
   {
-   "id": "v9-HUHJQEDg",
-   "title": "One for the history books \u2b50\ufe0f #WCollegeCup #nationalchampionship #duke #soccer #natty",
-   "league": "ncaa",
-   "channel": "NCAA",
-   "published": "2026-12-14T14:47:04+00:00",
+   "id": "XH7Cwk0impg",
+   "title": "12 Years in the Making: New England Revolution Returns to MLS Cup | Audi Playoff Rewind",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T14:30:33+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "FxQpJCxrotA",
+   "title": "Closest to the Pin where ONE TEAM is Eliminated Every Round with Jackson Koivun & Kiara Romero",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-14T14:00:06+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "tnMW-khSqcA",
+   "title": "Moore with an incredible MOTM performance!",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-14T11:00:09+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "3Z3ZeA7_yFM",
-   "title": "The final moments \ud83c\udf1f#WCollegeCup",
-   "league": "ncaa",
-   "channel": "NCAA",
-   "published": "2026-12-14T14:42:28+00:00",
+   "id": "JIEYQiGvp1w",
+   "title": "You NEED To See This Save \ud83e\udd2f",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-14T08:00:07+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "H7_SFXKSUyI",
-   "title": "A full-circle moment in Season 30 \ud83d\udc9c\ud83d\udc9b",
-   "league": "wnba",
-   "channel": "WNBA",
-   "published": "2026-12-12T16:07:09+00:00",
+   "id": "GL2Ujt5Gt7Q",
+   "title": "Exclusive Postgame Access With Roommates Brooklyn Raines & Josh Wynder",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-14T04:49:40+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "TFIhX9GYG6k",
+   "title": "EVERY Goal From The Weekend\u2019s Matches | 2026/27 Premier League Highlights",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-14T00:44:37+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "wokWcDEogkg",
+   "title": "Martin Odegaard At His Brilliant Best \u2728",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-13T23:01:33+00:00",
    "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "-xKSWOoLvNE",
+   "title": "Thomas Frank LOVED Palace's Goals Against Man Utd \ud83d\udc4f",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-13T23:00:41+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "nbFpyigAoxY",
+   "title": "Elversberg win BIG again! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:34+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "HD28xBK8mGs",
+   "title": "Two Goals In TWO MINUTES | HAMBURGER SV - SCHALKE 04 | Highlights | Matchday 13 \u2013 Bundesliga 2026/27",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:28+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "DdXBz6ev0Jo",
+   "title": "Crucial Win Against 10 Men! | VFB STUTTGART - UNION BERLIN | Highlights | Matchday 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:19+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "jgGjM1gYg5I",
+   "title": "Moore Scores TWICE! | 1. FC K\u00d6LN - RB LEIPZIG | Highlights | Matchday 13 \u2013 Bundesliga 2026/27",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:18+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "EsIPLYDUkKg",
+   "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 13",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:16+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "Udhc-UZuxr0",
+   "title": "Frankfurt Fights Back! | BORUSSIA M'GLADBACH - EINTRACHT FRANKFURT | Highlights | MD 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:09+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "0byKlahtybw",
+   "title": "Hoffenheim Ends Bayern's Unbeaten Run! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:08+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "EvCqlYwclRk",
+   "title": "Set-piece Madness! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T23:00:06+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "j1UhJ1JTXUU",
+   "title": "\ud83d\udea8 LEBRON JAMES ACE \ud83d\udea8",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-13T22:09:36+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "5sukXp2jvtg",
+   "title": "Leverkusen Climb To Second Place! | WERDER BREMEN - BAYER LEVERKUSEN | HL | MD 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T21:27:00+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "GxjCPLe9DpQ",
+   "title": "PGA Tour Highlights | Final Round | Grant Thornton Invitational | 2026",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-13T21:24:35+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "Aw18JRIHk30",
+   "title": "Kofane Sends Bayer Second! | WERDER BREMEN - BAYER LEVERKUSEN | Highlights | MD 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T20:38:09+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "8MwsAabkdd0",
+   "title": "365-yard MISSILE for Jackson Koivun \ud83d\ude80",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-13T19:58:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "LoYdn68O2Vc",
+   "title": "Hlozek Strikes Twice Against Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 \u2013 Bundesliga",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-13T18:36:12+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "tglO2Duqz3s",
+   "title": "Can Greyson Sigg earn his Tour card?! \ud83d\udc40",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-13T18:00:49+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "zwo2-e_aaqQ",
+   "title": "CLUTCH From Ronald Araujo \u23f0",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-13T10:37:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "4NIs12h7Hz8",
+   "title": "Amazing James Trafford Double Save! \ud83d\ude31",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-12T23:15:23+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "jXzM0MLCBDA",
+   "title": "Can You Believe This Didn't Go In? \ud83c\udf7f",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-12T22:39:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "gTqb9Ax4z-0",
+   "title": "PGA Tour Highlights | Round 2 | Grant Thornton Invitational | 2026",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-12T22:37:20+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "qAJz-5CZdLw",
+   "title": "@Micahmorrisgolf was throwing darts... and then \ud83d\ude2c",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-12T19:06:05+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Qmo0FjgXP6Q",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW15",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-12T12:35:41+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "waYFyMkn3Xc",
+   "title": "@Thedodking not hitting driver???",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-11T22:50:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "WkkT6xBM8v4",
+   "title": "PGA Tour Highlights | Round 1 | Grant Thornton Invitational | 2026",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-11T21:31:14+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "r2w0Av3SMgw",
+   "title": "Jackson Koivun & Kiara Romero shoot 14-under 58 | Round 1 | Grant Thornton Invitational",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-11T21:24:16+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "kTDP2gzB_TM",
+   "title": "Play 3 holes with world No. 1 Nelly Korda \ud83c\udfcc\ufe0f\u200d\u2642\ufe0f",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-10T22:27:05+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "zHl9FLLHZss",
+   "title": "the infinite christopher bell glitch still unpatched",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-10T22:00:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "FUI6CLP1U2k",
+   "title": "bro MELTED victory lane \ud83d\ude2d",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-10T17:00:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "TjrXcPN8XTE",
+   "title": "Scottie Scheffler reflects Tiger Woods' return, Hero win & 2026 season | The Drop",
+   "league": "golf",
+   "channel": "PGA Tour",
+   "published": "2026-12-10T00:00:06+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "F_wHycNqnwA",
+   "title": "The Most Unhinged NASCAR Radio Moments of 2026",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-09T21:30:00+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "vZrve1LjNb4",
+   "title": "a checkpoint to relax while you scroll \u263a\ufe0f",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-08T23:00:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "J0VMO-fESRQ",
+   "title": "well that doesn't belong there",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-08T20:00:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "VdViTbQ2XY8",
+   "title": "the nascar powerball the chase returns in 2027! stay up to speed by downloading the powerball app \ud83d\udcb8",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-07T20:00:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "mULqBQaz5gs",
+   "title": "crown vics at iowa? LET \u2018EM RIP \ud83e\udd85\ud83e\udd85",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-07T17:34:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "iFaM_suacOs",
+   "title": "we gave @CleetusM the keys to fourth of july weekend at iowa... \ud83d\udc40",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-07T16:16:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "F5PBNNSkXVY",
+   "title": "Do NASCAR Drivers REALLY Know Their Competition?",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-02T22:09:21+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "d8bZVUwqBIo",
+   "title": "cooper flagg, welcome to nascar",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-02T22:00:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "o6xwXDiqu1s",
+   "title": "yes i work great under pressure \u203c\ufe0f",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-02T18:00:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "RHzzc2UXzvs",
+   "title": "lucia is NOT going to appreciate this",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-01T17:00:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KI8TazY9YVw",
+   "title": "MLB Players vs Cricket Stars (MLBx Mumbai ft. Deepak Chahar and Radha Yadav)",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-12-01T01:00:10+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "-UTXx0wFjgA",
+   "title": "MLB Stars React to Their Greatest Home Runs at MLBx Japan!",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-12-01T00:00:13+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "B76vYHy1-Yw",
+   "title": "Who Is the Best Golfer in MLB?",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-30T23:00:16+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "hdaTeuyONRk",
+   "title": "generational mogging levels",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-11-30T22:30:07+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wTcwkwXhPcU",
+   "title": "MLB\u2019s Salary Cap and Floor Proposal Explained | Morgan Sword\u2019s Full CBA Briefing",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-30T16:08:00+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "F-4E1O4nJd0",
+   "title": "FULL 2026 WORLD SERIES GAME 5: Milwaukee\u2019s wait is over! Brewers win World Series (Brewers vs. Rays)",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-29T02:01:33+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "3U9EM7ewB88",
+   "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | \u4f50\u85e4\u8f1d\u660e\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-28T05:00:02+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "uER7lhEJyIs",
+   "title": "FULL 2026 WORLD SERIES GAME 4: Williamson's walk-off while Rays face elimination (Brewers vs. Rays)",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-27T23:00:01+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "E_4zFDDHXcI",
+   "title": "Gregor Blanco opens up on The Catch (Matt Cain Perfect Game) and The HR (2010 Winter Leagues Final)",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-27T17:00:05+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "xWT8J6UmxaY",
+   "title": "Team Venezuela vs. Team United States: Full Championship Game (3/17/2026) | World Baseball Classic",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-26T18:00:28+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "eYr9JkcYhGU",
+   "title": "2 HOURS of AMAZING DEFENSE! (MLB's best web gems! \ud83d\udc8e) | MLB Highlights",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-26T17:00:24+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "yOL4auO8M1s",
+   "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-26T01:00:34+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "xjnXWMtfs9Y",
+   "title": "William Contreras Opens Up on His \"Dream\" Year of Winning EVERYTHING",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-26T00:00:08+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "A5O0pyv38TE",
+   "title": "Team Venezuela vs. Team Italy: Full Game (3/16/2026) | 2026 World Baseball Classic",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-25T22:00:35+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "OY5paIoWvz4",
+   "title": "Antonio Cipriano (Off Campus) & Ernie Clement Might Have a Budding Bromance",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-25T21:00:22+00:00",
+   "short": false,
+   "us_ok": true
+  },
+  {
+   "id": "sY0PGNpsPcY",
+   "title": "2026 Elly De La Cruz Highlights (ELECTRIC 30-30 season for the Reds star!) \ud83e\udd29",
+   "league": "mlb",
+   "channel": "MLB",
+   "published": "2026-11-25T20:00:00+00:00",
+   "short": false,
    "us_ok": true
   }
  ],
- "blocked": [
-  "-3cnAPdmuIw",
-  "-MuJ-ML1Vd8",
-  "-Rafzoyo_MU",
-  "-UTXx0wFjgA",
-  "-xKSWOoLvNE",
-  "0ZVLPcTs3wc",
-  "0byKlahtybw",
-  "0c6hzHwXMTg",
+ "skipped": [
   "25gZUyCTu_s",
-  "2_VyCBJeN_I",
-  "3QARoOlPbj4",
-  "3U9EM7ewB88",
-  "4KptOwAO5VE",
-  "4NIs12h7Hz8",
-  "4etBw5JL0Y0",
-  "4zK-bwkZaF0",
-  "5lGKgZkaNRk",
-  "5sukXp2jvtg",
   "6Y-Uq0em38U",
-  "6ftyCHMniuA",
-  "7O9W_ovcKiw",
-  "7P-_EfviO-Y",
-  "87gvM3QEaUs",
-  "8MwsAabkdd0",
-  "8naN7GIEXjk",
-  "8rRlcIpNPyQ",
-  "A5O0pyv38TE",
-  "Aw18JRIHk30",
-  "Azs1sp9JWLA",
-  "B76vYHy1-Yw",
-  "CGVnEfGbX_I",
   "Cy1XPnvjRVE",
-  "DdXBz6ev0Jo",
-  "E_4zFDDHXcI",
-  "EsIPLYDUkKg",
-  "EvCqlYwclRk",
-  "F-4E1O4nJd0",
   "F6N2tkmm5ac",
-  "FNQu87sIMNk",
-  "FQUaAupp54U",
-  "FVUtpoBWaPc",
-  "FxQpJCxrotA",
-  "GA2dp2piHDI",
-  "GL2Ujt5Gt7Q",
-  "GxjCPLe9DpQ",
-  "HD28xBK8mGs",
-  "HMmq3-IwRtE",
-  "HN198Wyzykc",
-  "IX-p5PEL2fg",
-  "IyZDTYxlNEs",
-  "JIEYQiGvp1w",
-  "JZOFIY5L2Ew",
-  "KCHgNYmXVqo",
-  "KDlBEWRlOu0",
-  "KI8TazY9YVw",
-  "LTBNZsj0mfU",
-  "L_qLoCJEXsw",
-  "LoYdn68O2Vc",
-  "MrSnLE1V7SE",
-  "N7OgymLqvLk",
-  "OXC-sOcZkY4",
-  "OY5paIoWvz4",
-  "Ooj7jqw8x6g",
-  "OzitavHqpqs",
-  "PHCb9ZKKdMo",
-  "PPzOrkHUvGQ",
-  "Qmo0FjgXP6Q",
   "QsbmkXRDWro",
-  "QuIw5d8OJRg",
-  "RncebEutDUg",
-  "Rybb4RlxDT0",
-  "Sp53eiI4jCQ",
-  "TFIhX9GYG6k",
-  "TjrXcPN8XTE",
-  "Udhc-UZuxr0",
-  "UjQzRU5lXg4",
   "UpEhDpSThio",
-  "VdViTbQ2XY8",
-  "Vz4FifisXAw",
-  "WkkT6xBM8v4",
-  "XH7Cwk0impg",
-  "XM1nL3L8kAo",
-  "Y913KwwpIyw",
-  "_Kkxdj0Rhu8",
-  "aR47k5QlYmQ",
-  "bUuzLcmT5vg",
-  "dA59o39SiK0",
-  "dcZEX6iWybo",
-  "dp8SB8hsf-Q",
-  "eIykfNiNJe4",
-  "eYr9JkcYhGU",
-  "efhU37P-CZY",
-  "g1p3yJfA-UM",
-  "gJoe9BxemHw",
-  "gTqb9Ax4z-0",
-  "h2b5G3Dm9Ac",
-  "hGYI6fdbQGg",
-  "irTuvFKMtnk",
-  "j1UhJ1JTXUU",
-  "jEd5IlUvl_c",
-  "jHcrJcBuySU",
-  "jIDNkJJQhx0",
-  "jXzM0MLCBDA",
-  "jgGjM1gYg5I",
-  "kCmeQLQL-CU",
-  "kTDP2gzB_TM",
   "l9cdyOgDTPw",
-  "liAA-z0bQT0",
-  "m0OML6SR0NU",
-  "mAEZ12MBJbw",
-  "nbFpyigAoxY",
-  "oCJ2zlMeXH8",
-  "oCqE876iBso",
-  "p7OhDT_1ATM",
-  "pGCmucVjRms",
-  "qAJz-5CZdLw",
-  "qq4pHQGQZXo",
-  "qsQ-AYFPs0M",
-  "qwaau6tR0UI",
-  "r2w0Av3SMgw",
-  "sY0PGNpsPcY",
-  "szwawf0SjkQ",
-  "t6lO7ZH6Me0",
-  "tELKkj-OZB4",
-  "tcvG_nb_v4I",
-  "tglO2Duqz3s",
-  "tnMW-khSqcA",
-  "uER7lhEJyIs",
-  "uTJi9_sFTZ8",
-  "vsR2YfizFaA",
-  "wTcwkwXhPcU",
-  "waYFyMkn3Xc",
-  "wokWcDEogkg",
   "wshX4udye4E",
-  "xWT8J6UmxaY",
-  "xdFNYxiRIvU",
-  "xjnXWMtfs9Y",
-  "yIeyUw02VNM",
-  "yN6PbL0JWu0",
-  "yOL4auO8M1s",
-  "yVV4tFtR0qM",
-  "ygW1ZQFh_50",
-  "z3YKFsazjUI",
-  "zHl9FLLHZss",
-  "zdoUsQT0v9U",
-  "zwo2-e_aaqQ"
+  "yVV4tFtR0qM"
  ]
 }
