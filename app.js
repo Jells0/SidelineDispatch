@@ -44,14 +44,18 @@
 
   // ---------- tabs ----------
   function renderTabs() {
-    const tabs = [{ id: "all", name: "Top Stories" }, ...CFG.leagues];
-    $("tabs").innerHTML = tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("");
+    const ok = l => !window.SD_sports || SD_sports.allows(l);
+    const tabs = [{ id: "all", name: "Top Stories" }, ...CFG.leagues.filter(l => ok(l.id))];
+    if (state.tab !== "all" && !ok(state.tab)) state.tab = "all";
+    $("tabs").innerHTML = tabs.map(t => `<a href="#${t.id}" class="${t.id === state.tab ? "active" : ""}">${esc(t.name)}</a>`).join("") +
+      `<a href="#" id="my-sports" role="button">⚙ My sports</a>`;
+    $("my-sports").onclick = e => { e.preventDefault(); if (window.SD_sports) SD_sports.open(); };
   }
 
   // ---------- headlines ----------
   function renderHeadlines() {
     const words = (state.q || "").toLowerCase().split(/\s+/).filter(Boolean);
-    const list = state.headlines.filter(h => (state.tab === "all" || h.league === state.tab) &&
+    const list = state.headlines.filter(h => (state.tab === "all" ? (!window.SD_sports || SD_sports.allows(h.league)) : h.league === state.tab) &&
       words.every(w => (h.title + " " + h.source + " " + ((LG[h.league] || {}).name || "")).toLowerCase().includes(w))).slice(0, words.length ? 200 : 150);
     $("feed-title").textContent = words.length ? `Results for “${state.q.trim()}”` : state.tab === "all" ? "Latest headlines" : `Latest ${LG[state.tab].name} headlines`;
     if (!list.length) { $("headlines").innerHTML = `<li class="empty">${words.length ? "No headlines match that search." : "No headlines yet. Check back shortly."}</li>`; return; }
@@ -83,7 +87,7 @@
   }
   function renderScores() {
     const games = state.games
-      .filter(g => state.tab === "all" || g.league === state.tab)
+      .filter(g => state.tab === "all" ? (!window.SD_sports || SD_sports.allows(g.league)) : g.league === state.tab)
       .sort((a, b) => ORDER[a.state] - ORDER[b.state] || new Date(a.date) - new Date(b.date));
     $("ticker").innerHTML = games.length ? games.slice(0, 40).map(gameHTML).join("") : `<div class="empty">No games scheduled right now.</div>`;
     const side = games.filter(g => g.state !== "post").slice(0, 10);
@@ -162,6 +166,7 @@
   if (qs) { state.q = qs; $("q").value = qs; }
   $("q").addEventListener("input", e => { state.q = e.target.value; renderHeadlines(); });
   window.addEventListener("hashchange", route);
+  window.addEventListener("sd-sports", () => { renderTabs(); renderHeadlines(); renderScores(); });
   state.tab = LG[location.hash.slice(1)] ? location.hash.slice(1) : "all";
   renderTabs();
   fillAllAds();

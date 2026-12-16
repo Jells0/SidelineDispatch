@@ -89,6 +89,64 @@
   }
   window.SD_avatarColor = color;
 
+  // ---------- "My sports": which sports show up in clips and news (everyone; saved to the account when signed in) ----------
+  const SPORTS = [
+    ["nfl", "NFL", ["nfl"]], ["ncaaf", "College Football", ["ncaaf"]], ["nba", "NBA", ["nba", "gleague"]],
+    ["mlb", "MLB", ["mlb"]], ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "mls", "bundesliga", "seriea"]],
+    ["fight", "UFC & Boxing", ["ufc", "boxing"]], ["wwe", "WWE", ["wwe"]], ["golf", "Golf", ["golf"]],
+    ["tennis", "Tennis", ["tennis"]], ["nascar", "NASCAR", ["nascar"]], ["pbr", "Bull Riding", ["pbr"]]
+  ];
+  const readPicks = () => { try { const v = JSON.parse(localStorage.getItem("sd_sports")); return Array.isArray(v) && v.length ? v : null; } catch (e) { return null; } };
+  const SDS = window.SD_sports = {
+    list: SPORTS,
+    picks: readPicks,                                   // null = all sports
+    leagues() { const p = readPicks(); return p ? new Set(SPORTS.filter(x => p.includes(x[0])).flatMap(x => x[2])) : null; },
+    allows(league) { const l = SDS.leagues(); return !l || !league || league === "other" || l.has(league); },
+    set(arr, fromAccount) {
+      const all = !arr || !arr.length || arr.length === SPORTS.length;
+      try { all ? localStorage.removeItem("sd_sports") : localStorage.setItem("sd_sports", JSON.stringify(arr)); } catch (e) {}
+      window.dispatchEvent(new CustomEvent("sd-sports"));
+      if (!fromAccount) saveToAccount(all ? null : arr);
+    },
+    open: openPicker
+  };
+  function client() {
+    const C = window.SITE_CONFIG || {};
+    if (!window.supabase || !C.supabaseUrl || !C.supabaseAnonKey) return null;
+    return (window.SD && window.SD.client && window.SD.client()) || window.SD_sb || (window.SD_sb = window.supabase.createClient(C.supabaseUrl, C.supabaseAnonKey));
+  }
+  async function saveToAccount(val) {
+    const c = client(); if (!c) return;
+    try { const { data } = await c.auth.getSession(); if (data.session) await c.from("profiles").update({ sports: val }).eq("user_id", data.session.user.id); } catch (e) {}
+  }
+  function openPicker() {
+    document.querySelectorAll(".sp-wrap").forEach(x => x.remove());
+    const cur = readPicks();
+    const w = document.createElement("div"); w.className = "sp-wrap";
+    w.innerHTML = '<div class="sp-sheet" role="dialog" aria-label="My sports"><div class="sp-head"><b>My sports</b><button class="sp-x" aria-label="Close">×</button></div>' +
+      '<p class="sp-sub">Pick the sports you want in your clips and news.</p>' +
+      '<label class="sp-all"><input type="checkbox" id="sp-all"' + (cur ? "" : " checked") + "> <span>All sports</span></label>" +
+      '<div class="sp-grid">' + SPORTS.map(x => '<label class="sp-item"><input type="checkbox" value="' + x[0] + '"' + (!cur || cur.includes(x[0]) ? " checked" : "") + "><span>" + x[1] + "</span></label>").join("") + "</div>" +
+      '<div class="sp-foot"><span class="sp-note" id="sp-note"></span><button class="sp-save" id="sp-save">Save</button></div></div>';
+    document.body.appendChild(w);
+    const boxes = [...w.querySelectorAll(".sp-grid input")], all = w.querySelector("#sp-all"), save = w.querySelector("#sp-save");
+    const sync = () => { const n = boxes.filter(b => b.checked).length; all.checked = n === boxes.length; save.disabled = n === 0; w.querySelector("#sp-note").textContent = n === 0 ? "Pick at least one" : n === boxes.length ? "Showing every sport" : n + " selected"; };
+    all.onchange = () => { boxes.forEach(b => b.checked = all.checked); sync(); };
+    boxes.forEach(b => b.onchange = sync); sync();
+    w.addEventListener("click", e => { if (e.target === w || e.target.closest(".sp-x")) w.remove(); });
+    save.onclick = () => { SDS.set(boxes.filter(b => b.checked).map(b => b.value)); w.remove(); };
+  }
+  // signed in? load their saved sports so the choice follows them to any device
+  if (username) window.addEventListener("load", async function () {
+    const c = client(); if (!c) return;
+    try {
+      const { data } = await c.auth.getSession(); if (!data.session) return;
+      const r = await c.from("profiles").select("sports").eq("user_id", data.session.user.id).maybeSingle();
+      const acct = r.data && r.data.sports, local = readPicks();
+      if (JSON.stringify(acct || null) !== JSON.stringify(local)) SDS.set(acct, true);
+    } catch (e) {}
+  });
+
   // unread message badge (pages that load accounts only)
   if (username) window.addEventListener("load", function () {
     const C = window.SITE_CONFIG || {};

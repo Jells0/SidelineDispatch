@@ -130,3 +130,20 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .logo .logo-text{font-family:'Barlow Condensed',Arial Narrow,sans-serif;font-weight:800;font-size:23px;letter-spacing:1.5px;color:#fff;display:flex;align-items:center;gap:9px;white-space:nowrap}
 .logo .logo-text i{width:2px;height:18px;background:#fff;opacity:.75;display:block}
 @media (max-width:860px){.logo{min-width:0;flex:0 1 auto;gap:8px}.logo .logo-text{flex-direction:column;align-items:flex-start;gap:0;font-size:16px;line-height:1;letter-spacing:1px}.logo .logo-text i{display:none}.logo .logo-mark{width:32px;height:32px}.acct.signin{white-space:nowrap}}
+
+/* "My sports" picker */
+.sp-wrap{position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
+@media(min-width:700px){.sp-wrap{align-items:center}}
+.sp-sheet{background:#fff;color:#0f172a;width:100%;max-width:460px;border-radius:18px 18px 0 0;padding:16px 18px calc(16px + env(safe-area-inset-bottom));max-height:88dvh;overflow:auto}
+@media(min-width:700px){.sp-sheet{border-radius:16px}}
+.sp-head{display:flex;align-items:center;justify-content:space-between}.sp-head b{font-size:19px}
+.sp-x{border:0;background:#f1f5f9;width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer}
+.sp-sub{color:#64748b;font-size:14px;margin:4px 0 12px}
+.sp-all{display:flex;align-items:center;gap:10px;font-weight:800;padding:10px 12px;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:10px;cursor:pointer}
+.sp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sp-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #e2e8f0;border-radius:12px;font-weight:600;cursor:pointer}
+.sp-item input,.sp-all input{width:18px;height:18px;accent-color:#d7263d}
+.sp-foot{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.sp-note{font-size:13.5px;color:#64748b}
+.sp-save{border:0;background:#d7263d;color:#fff;font:inherit;font-weight:800;border-radius:999px;padding:11px 26px;cursor:pointer}
+.sp-save:disabled{opacity:.45}

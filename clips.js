@@ -160,7 +160,9 @@
   if (!GROUPS.some(g => g[0] === group)) group = "all";
   const BATCH = 8;
 
+  const mySport = it => !window.SD_sports || it.key[0] === "c" || SD_sports.allows((meta[it.key] || {}).league);
   function inGroup(it) {
+    if (!mySport(it)) return false;
     const g = GROUPS.find(x => x[0] === group);
     if (!g || !g[2]) return true;
     if (g[2][0] === "@fans") return it.key[0] === "c";
@@ -172,12 +174,17 @@
       bar = document.createElement("nav"); bar.id = "clip-chips"; bar.className = "clip-chips"; bar.setAttribute("aria-label", "Sports");
       $("feed").parentNode.insertBefore(bar, $("feed"));
       bar.addEventListener("click", e => {
+        if (e.target.closest("[data-sports]")) { if (window.SD_sports) SD_sports.open(); return; }
         const b = e.target.closest("[data-g]"); if (!b) return;
         group = b.dataset.g; try { localStorage.setItem("sd_clip_group", group); } catch (x) {}
         renderChips(); startFeed(); $("feed").scrollTop = 0;
       });
     }
-    bar.innerHTML = GROUPS.map(g => '<button data-g="' + g[0] + '"' + (g[0] === group ? ' class="on" aria-pressed="true"' : "") + ">" + g[1] + "</button>").join("");
+    const mine = window.SD_sports ? SD_sports.leagues() : null;
+    const shown = GROUPS.filter(g => !mine || !g[2] || g[2][0] === "@fans" || g[2].some(l => mine.has(l)));
+    if (!shown.some(g => g[0] === group)) group = "all";
+    bar.innerHTML = '<button data-sports class="gear" aria-label="Choose my sports">⚙ My sports</button>' +
+      shown.map(g => '<button data-g="' + g[0] + '"' + (g[0] === group ? ' class="on" aria-pressed="true"' : "") + ">" + g[1] + "</button>").join("");
   }
 
   function refill() {
@@ -232,6 +239,7 @@
     renderMore();
   }
 
+  window.addEventListener("sd-sports", () => { if (pool.length) { renderChips(); startFeed(); $("feed").scrollTop = 0; } });
   async function loadFeed() {
     const [fan, hl] = await Promise.all([
       sb ? sb.from("clips").select("id,path,caption,league,author,created_at")
