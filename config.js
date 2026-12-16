@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
 
   // Clips: from Supabase > Project Settings > API (the "anon public" key is safe to put here)
   supabaseUrl: "https://pjreellfibsvcnksstnr.supabase.co",
-  supabaseAnonKey: "",
+  supabaseAnonKey: "sb_publishable_3RtijYpEQeUnyX0SNIxSuw_1a5Yhirw",
 
   // Fetch live scores in the visitor's browser (falls back to data/scores.json)
   liveScores: true,
