@@ -185,7 +185,7 @@ from urllib.request import build_opener, HTTPRedirectHandler
 
 YT_CHANNELS = {
     "nba": ("NBA", "UCWJ2lWNubArHWmf3FIHbfcQ"),
-    "nfl": ("NFL", "UCDVYQ4Zhbm3S2dlz7P1GBDg"),
+    # NFL is left out: the NFL blocks its YouTube videos from playing on other websites
     "mlb": ("MLB", "UCoLrcjPV5PbUrUyXq5mjc_A"),
     "nhl": ("NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
     "epl": ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
