@@ -75,7 +75,7 @@
   function rank(items) {
     const aff = affinity(), now = Date.now();
     return items
-      .filter(it => myVotes[it.key] !== -1)                                     // never show what they disliked
+      .filter(it => myVotes[it.key] !== -1 && !(window.__bad || {})[it.key])     // never show disliked or unplayable clips
       .filter(it => { const t = totals[it.key]; return !t || !(t.dislikes >= 5 && t.dislikes > 2 * t.likes); })
       .map(it => {
         const t = totals[it.key] || { likes: 0, dislikes: 0 }, net = t.likes - t.dislikes;
@@ -192,7 +192,12 @@
         if (e.isIntersecting) {
           if (!holder.querySelector("iframe")) holder.innerHTML =
             '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id +
-            '&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
+            '&rel=0&modestbranding=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
+            '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
+          const f = holder.querySelector("iframe");
+          if (f) f.addEventListener("load", () => {   // ask YouTube to tell us if this video can't play here
+            try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
+          });
         } else if (holder.querySelector("iframe")) {
           holder.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="">';
         }
@@ -200,6 +205,22 @@
     }, { root: $("feed"), threshold: 0.6 });
     document.querySelectorAll("[data-yt]").forEach(s => io.observe(s));
   }
+
+  // safety net: if YouTube says a highlight can't play for this viewer (region-locked, blocked, removed),
+  // drop it from their feed and move on to the next clip
+  let badClips = window.__bad = store.get("sd_bad", {});
+  window.addEventListener("message", e => {
+    if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d || d.event !== "onError") return;
+    const frame = [...document.querySelectorAll(".yt-holder iframe")].find(f => f.contentWindow === e.source);
+    const sec = frame && frame.closest(".reel");
+    if (!sec) return;
+    badClips[sec.dataset.key] = Date.now(); store.set("sd_bad", badClips);
+    const nxt = sec.nextElementSibling;
+    sec.remove();
+    if (nxt) nxt.scrollIntoView();
+  });
 
   function watchVideos() {
     const io = new IntersectionObserver(entries => {
