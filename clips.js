@@ -152,8 +152,8 @@
   // ---------- the feed: endless, filterable, rendered a few clips at a time ----------
   const GROUPS = [
     ["all", "For You", null], ["nfl", "NFL", ["nfl"]], ["nba", "NBA", ["nba", "gleague"]], ["mlb", "MLB", ["mlb"]],
-    ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "mls", "bundesliga", "seriea"]], ["fight", "UFC & Boxing", ["ufc", "boxing"]],
-    ["wwe", "WWE", ["wwe"]], ["more", "Golf, Tennis & More", ["golf", "tennis", "nascar", "pbr"]], ["fans", "Fan Clips", ["@fans"]]
+    ["nhl", "NHL", ["nhl"]], ["college", "College", ["ncaaf", "ncaab"]], ["soccer", "Soccer", ["epl", "laliga", "bundesliga", "seriea", "ligue1", "ucl", "uel", "mls"]], ["fight", "UFC & Boxing", ["ufc", "boxing"]],
+    ["wwe", "WWE", ["wwe"]], ["more", "Golf, Tennis & More", ["golf", "tennis", "nascar", "f1", "pbr"]], ["fans", "Fan Clips", ["@fans"]]
   ];
   let pool = [], queue = [], shownCount = 0, recent = [], group = "all";
   try { group = localStorage.getItem("sd_clip_group") || "all"; } catch (e) {}
