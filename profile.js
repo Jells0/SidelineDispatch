@@ -71,7 +71,7 @@
       '<div class="stats"><span><b>' + p.takes + '</b> takes</span><span><b id="fc">' + p.followers + "</b> followers</span><span><b>" + p.following + "</b> following</span><span><b>" + p.fires + "</b> 🔥</span></div>" +
       '<div class="btns">' +
       (own ? '<button class="b" id="edit-btn">Edit profile</button><a class="b" href="messages.html">Messages</a><a class="b" href="groups.html?tab=mine">Groups</a><a class="b dark" href="./">Post a clip</a><a class="b" href="community.html">Post a take</a>' +
-        (isAdmin ? '<a class="b" href="admin.html">Admin</a>' : "") + '<button class="b" id="out">Sign out</button>'
+        (isAdmin ? '<a class="b" href="admin.html">Admin</a>' : "") + '<button class="b" id="settings-btn">⚙ Settings</button>'
         : (me ? '<button class="b ' + (following ? "" : "red") + '" id="follow">' + (following ? "Following" : "Follow") + "</button>" +
                 '<a class="b" href="messages.html?to=' + encodeURIComponent(p.username) + '">Message</a>' 
               : '<a class="b red" href="profile.html?next=' + encodeURIComponent("profile.html?u=" + p.username) + '">Sign in to follow</a>')) +
@@ -80,7 +80,29 @@
       '<section class="card list" id="list"></section>';
 
     if (own) {
-      $("out").onclick = async () => { await sb.auth.signOut(); try { localStorage.removeItem("sd_username"); } catch (e) {} location.href = "./"; };
+      const signOut = async () => { await sb.auth.signOut(); try { localStorage.removeItem("sd_username"); } catch (e) {} location.href = "./"; };
+      $("settings-btn").onclick = () => {
+        document.querySelectorAll(".sp-wrap").forEach(x => x.remove());
+        const picks = window.SD_sports && SD_sports.picks();
+        const w = document.createElement("div"); w.className = "sp-wrap";
+        w.innerHTML = '<div class="sp-sheet" role="dialog" aria-label="Settings"><div class="sp-head"><b>Settings</b><button class="sp-x" aria-label="Close">×</button></div><div class="set-list">' +
+          '<button data-s="sports">🏈 My sports<span class="sub">' + (picks ? picks.length + " selected" : "All sports") + "</span></button>" +
+          '<button data-s="edit">✏️ Edit profile & messaging privacy</button>' +
+          '<button data-s="feedback">💬 Send feedback</button>' +
+          (isAdmin ? '<a href="admin.html#inbox">🛡️ Admin inbox</a>' : "") +
+          '<a href="terms.html">📜 Community rules</a><a href="privacy.html">🔒 Privacy policy</a><a href="about.html">ℹ️ About</a>' +
+          '<button data-s="out" class="danger">Sign out</button></div></div>';
+        document.body.appendChild(w);
+        w.addEventListener("click", e => {
+          if (e.target === w || e.target.closest(".sp-x")) return w.remove();
+          const b = e.target.closest("button[data-s]"); if (!b) return;
+          const s = b.dataset.s; w.remove();
+          if (s === "sports" && window.SD_sports) SD_sports.open();
+          else if (s === "feedback" && window.SD_feedback) SD_feedback.open();
+          else if (s === "edit") $("edit-btn").click();
+          else if (s === "out") signOut();
+        });
+      };
       $("edit-btn").onclick = async () => {
         $("e-bio").value = p.bio || ""; $("e-team").value = p.fav_team || ""; $("e-msg").textContent = "";
         const r = await sb.from("profiles").select("dm_policy").eq("user_id", me.id).maybeSingle();

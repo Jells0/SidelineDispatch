@@ -136,6 +136,52 @@
     w.addEventListener("click", e => { if (e.target === w || e.target.closest(".sp-x")) w.remove(); });
     save.onclick = () => { SDS.set(boxes.filter(b => b.checked).map(b => b.value)); w.remove(); };
   }
+  // ---------- Feedback: goes to the admin inbox (admin.html → Feedback), separate from clip approvals ----------
+  function loadScript(src) { return new Promise((ok, bad) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); }); }
+  async function ensureClient() {
+    if (!window.SITE_CONFIG) await loadScript(root + "config.js").catch(() => {});
+    if (!window.supabase) await loadScript("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2").catch(() => {});
+    return client();
+  }
+  function openFeedback(kind) {
+    document.querySelectorAll(".sp-wrap").forEach(x => x.remove());
+    const w = document.createElement("div"); w.className = "sp-wrap";
+    const K = [["idea", "💡 Idea"], ["bug", "🐞 Bug"], ["content", "🚩 Content issue"], ["other", "💬 Other"]];
+    w.innerHTML = '<form class="sp-sheet fb-form" role="dialog" aria-label="Send feedback"><div class="sp-head"><b>Send feedback</b><button type="button" class="sp-x" aria-label="Close">×</button></div>' +
+      '<p class="sp-sub">Tell us what to fix or what you want next. It goes straight to the Sideline Dispatch team.</p>' +
+      '<div class="fb-kinds">' + K.map(k => '<label><input type="radio" name="fbk" value="' + k[0] + '"' + (k[0] === (kind || "idea") ? " checked" : "") + "><span>" + k[1] + "</span></label>").join("") + "</div>" +
+      '<textarea id="fb-body" maxlength="2000" rows="5" required placeholder="What\'s on your mind?"></textarea>' +
+      (username ? "" : '<input id="fb-contact" type="email" maxlength="200" placeholder="Your email (optional, if you want a reply)">') +
+      '<div class="sp-foot"><span class="sp-note" id="fb-note">' + (username ? "Sent as @" + esc(username) : "") + '</span><button class="sp-save" id="fb-send">Send</button></div></form>';
+    document.body.appendChild(w);
+    const f = w.querySelector("form"), note = w.querySelector("#fb-note"), send = w.querySelector("#fb-send");
+    w.addEventListener("click", e => { if (e.target === w || e.target.closest(".sp-x")) w.remove(); });
+    setTimeout(() => w.querySelector("#fb-body").focus(), 50);
+    f.onsubmit = async e => {
+      e.preventDefault();
+      const body = w.querySelector("#fb-body").value.trim();
+      if (body.length < 3) { note.textContent = "Add a few more words"; return; }
+      send.disabled = true; note.textContent = "Sending…";
+      const c = await ensureClient();
+      if (!c) { send.disabled = false; note.textContent = "Couldn't connect. Try again."; return; }
+      let uid = null; try { const { data } = await c.auth.getSession(); uid = data.session ? data.session.user.id : null; } catch (er) {}
+      const ct = w.querySelector("#fb-contact");
+      const row = { kind: (f.querySelector("input[name=fbk]:checked") || {}).value || "other", body, page: location.pathname + location.hash };
+      if (uid) row.user_id = uid;
+      if (ct && ct.value.trim()) row.contact = ct.value.trim();
+      const { error } = await c.from("feedback").insert(row);
+      if (error) { send.disabled = false; note.textContent = /recent|minute/.test(error.message) ? error.message : "Couldn't send. Try again."; return; }
+      f.innerHTML = '<div class="sp-head"><b>Thanks! 🙌</b><button type="button" class="sp-x" aria-label="Close">×</button></div><p class="sp-sub">We read every message. Your feedback is how the site gets better.</p>';
+      setTimeout(() => w.remove(), 2500);
+    };
+  }
+  window.SD_feedback = { open: openFeedback };
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href$="#feedback"],[data-feedback]'); if (!a) return;
+    e.preventDefault(); openFeedback();
+  });
+  if (location.hash === "#feedback") window.addEventListener("load", () => openFeedback());
+
   // signed in? load their saved sports so the choice follows them to any device
   if (username) window.addEventListener("load", async function () {
     const c = client(); if (!c) return;

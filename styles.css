@@ -147,3 +147,14 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .sp-note{font-size:13.5px;color:#64748b}
 .sp-save{border:0;background:#d7263d;color:#fff;font:inherit;font-weight:800;border-radius:999px;padding:11px 26px;cursor:pointer}
 .sp-save:disabled{opacity:.45}
+/* feedback form */
+.fb-kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.fb-kinds label{display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid #e2e8f0;border-radius:12px;font-weight:600;font-size:14px;cursor:pointer}
+.fb-kinds label:has(input:checked){border-color:#d7263d;background:#fff1f2}
+.fb-kinds input{accent-color:#d7263d}
+.fb-form textarea,.fb-form input[type=email]{width:100%;box-sizing:border-box;border:1px solid #cbd5e1;border-radius:12px;padding:11px 12px;font:inherit;font-size:16px;margin-bottom:8px;resize:vertical}
+/* settings list */
+.set-list{display:flex;flex-direction:column;margin-top:6px}
+.set-list a,.set-list button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #eef2f7;padding:14px 4px;font:inherit;font-weight:600;color:#0f172a;text-decoration:none;cursor:pointer}
+.set-list .sub{margin-left:auto;color:#64748b;font-weight:500;font-size:13.5px}
+.set-list .danger{color:#b91c1c}

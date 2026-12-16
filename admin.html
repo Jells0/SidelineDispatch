@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Admin — Sideline Dispatch</title>
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 <style>
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
   .item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -19,6 +19,20 @@
   .signin input{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;margin:6px 0 10px;font:inherit}
   .signin button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px;width:100%;font-weight:700;cursor:pointer}
   h2{margin-top:28px}
+  .atabs{display:flex;gap:8px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+  .atabs button{border:0;background:none;padding:10px 14px;font:inherit;font-weight:800;cursor:pointer;color:#64748b;border-bottom:3px solid transparent}
+  .atabs button.on{color:var(--navy);border-color:#d7263d}
+  .atabs .cnt{background:#d7263d;color:#fff;border-radius:999px;padding:1px 7px;font-size:12px;margin-left:4px}
+  .fb{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+  .fb.done{opacity:.55}
+  .fb .meta{font-size:12.5px;color:#64748b;margin-bottom:6px}
+  .fb .kind{display:inline-block;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px;background:#eef2f7;color:#0f172a;margin-right:6px}
+  .fb .txt{white-space:pre-wrap;font-size:15px}
+  .fb .actions{display:flex;gap:8px;margin-top:10px}
+  .fb .actions button{border:0;border-radius:7px;padding:8px 12px;font-weight:700;cursor:pointer;color:#fff}
+  .fbfilter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .fbfilter button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+  .fbfilter button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 </style>
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -76,7 +90,8 @@
       flagged = (r.data || []).sort((a, b) => counts[b.id] - counts[a.id]);
     }
     const p = pending.data || [];
-    app.innerHTML =
+    app.innerHTML = '<nav class="atabs"><button data-tab="review" class="on">Clip review</button><button data-tab="feedback">Feedback inbox<span class="cnt" id="fb-cnt" hidden></span></button></nav>' +
+      '<div id="pane-feedback" hidden></div><div id="pane-review">' +
       "<h1>Waiting for review (" + p.length + ")</h1>" +
       (p.length ? '<div class="grid">' + p.map(c => card(c)).join("") + "</div>" : '<p class="muted">Nothing waiting. 🎉</p>') +
       "<h2>Reported live clips (" + flagged.length + ")</h2>" +
@@ -84,10 +99,58 @@
       '<h2>Reported takes</h2><div id="takes-mod"><p class="muted">Loading…</p></div>' +
       '<h2>Reported group posts</h2><div id="gp-mod"><p class="muted">Loading…</p></div>' +
       '<h2>Reported messages</h2><div id="msg-mod"><p class="muted">Loading…</p></div>' +
-      '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p>';
+      '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p></div>';
+    if (location.hash === "#inbox") showTab("feedback");
+    loadFeedback();
     document.getElementById("out").onclick = async () => { await sb.auth.signOut(); signInForm(); };
     loadTakeReports(); loadGroupReports(); loadMsgReports();
   }
+
+  // ---------- Feedback inbox (separate from clip approvals) ----------
+  let fbFilter = "open", fbRows = [];
+  const KIND = { idea: "💡 Idea", bug: "🐞 Bug", content: "🚩 Content", other: "💬 Other" };
+  function showTab(t) {
+    document.querySelectorAll(".atabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+    document.getElementById("pane-review").hidden = t !== "review";
+    document.getElementById("pane-feedback").hidden = t !== "feedback";
+    history.replaceState(null, "", t === "feedback" ? "#inbox" : location.pathname);
+  }
+  async function loadFeedback() {
+    const r = await sb.from("feedback").select("*").order("created_at", { ascending: false }).limit(500);
+    fbRows = r.data || [];
+    const open = fbRows.filter(f => !f.resolved).length, c = document.getElementById("fb-cnt");
+    if (c) { c.hidden = !open; c.textContent = open; }
+    paintFeedback(r.error && r.error.message);
+  }
+  function paintFeedback(err) {
+    const box = document.getElementById("pane-feedback"); if (!box) return;
+    const list = fbRows.filter(f => fbFilter === "all" || (fbFilter === "open" ? !f.resolved : f.kind === fbFilter));
+    box.innerHTML = "<h1>Feedback inbox</h1>" +
+      '<div class="fbfilter">' + [["open", "Unread"], ["all", "All"], ["idea", "Ideas"], ["bug", "Bugs"], ["content", "Content"], ["other", "Other"]]
+        .map(x => '<button data-ff="' + x[0] + '"' + (x[0] === fbFilter ? ' class="on"' : "") + ">" + x[1] + "</button>").join("") + "</div>" +
+      (err ? '<p class="flag">' + esc(err) + "</p>" : "") +
+      (list.length ? list.map(f => '<div class="fb' + (f.resolved ? " done" : "") + '" id="f-' + f.id + '"><div class="meta"><span class="kind">' + (KIND[f.kind] || f.kind) + "</span>" +
+        (f.username ? '<a href="profile.html?u=' + encodeURIComponent(f.username) + '">@' + esc(f.username) + "</a>" : "Guest") +
+        (f.contact ? ' · <a href="mailto:' + esc(f.contact) + '">' + esc(f.contact) + "</a>" : "") +
+        " · " + new Date(f.created_at).toLocaleString() + (f.page ? " · from " + esc(f.page) : "") + "</div>" +
+        '<div class="txt">' + esc(f.body) + "</div>" +
+        '<div class="actions"><button class="approve" data-fb="toggle" data-id="' + f.id + '">' + (f.resolved ? "Mark unread" : "Mark done") + '</button><button class="reject" data-fb="delete" data-id="' + f.id + '">Delete</button></div></div>').join("")
+        : '<p class="muted">' + (fbFilter === "open" ? "You're all caught up. 🎉" : "Nothing here yet.") + "</p>");
+  }
+  app.addEventListener("click", async e => {
+    const t = e.target.closest(".atabs button"); if (t) return showTab(t.dataset.tab);
+    const ff = e.target.closest("button[data-ff]"); if (ff) { fbFilter = ff.dataset.ff; return paintFeedback(); }
+    const b = e.target.closest("button[data-fb]"); if (!b) return;
+    const id = Number(b.dataset.id), row = fbRows.find(f => f.id === id); if (!row) return;
+    if (b.dataset.fb === "delete" && !confirm("Delete this feedback for good?")) return;
+    b.disabled = true;
+    const res = b.dataset.fb === "delete" ? await sb.from("feedback").delete().eq("id", id) : await sb.from("feedback").update({ resolved: !row.resolved }).eq("id", id);
+    if (res.error) { b.disabled = false; return alert(res.error.message); }
+    if (b.dataset.fb === "delete") fbRows = fbRows.filter(f => f.id !== id); else row.resolved = !row.resolved;
+    const open = fbRows.filter(f => !f.resolved).length, c = document.getElementById("fb-cnt");
+    c.hidden = !open; c.textContent = open;
+    paintFeedback();
+  });
 
   async function loadGroupReports() {
     const box = document.getElementById("gp-mod");
@@ -162,6 +225,6 @@
   load();
 })();
 </script>
-<script src="shell.js?v=7"></script>
+<script src="shell.js?v=8"></script>
 </body>
 </html>
