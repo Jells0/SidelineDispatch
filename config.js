@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   infeedEvery: 8, // show an in-feed ad after every N headlines
 
   // Clips: from Supabase > Project Settings > API (the "anon public" key is safe to put here)
-  supabaseUrl: "",
+  supabaseUrl: "https://pjreellfibsvcnksstnr.supabase.co",
   supabaseAnonKey: "",
 
   // Fetch live scores in the visitor's browser (falls back to data/scores.json)
