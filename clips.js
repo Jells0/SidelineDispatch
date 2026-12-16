@@ -32,7 +32,7 @@
   function reelHTML(c) {
     meta["c:" + c.id] = Object.assign(meta["c:" + c.id] || {}, { title: c.caption || "Clip by @" + c.author });
     return '<section class="reel" data-key="c:' + esc(c.id) + '"><div class="reel-inner">' +
-      '<div class="stage"><video data-src="' + esc(publicUrl(c.path)) + '" playsinline muted preload="none"></video>' +
+      '<div class="stage"><video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
       '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
       '<button class="icon-btn" data-report="' + esc(c.id) + '" title="Report this clip">⚑</button></div></div>' +
       '<div class="bar"><div class="info"><div class="who"><a href="profile.html?u=' + esc(c.author) + '">@' + esc(c.author) + "</a>" +
@@ -305,8 +305,10 @@
     holder.appendChild(f);
     return f;
   }
-  // when a clip finishes, glide to the next one automatically
+  // Reels-style: you swipe to move on; a finished clip just replays. (Set to true to auto-advance instead.)
+  const AUTO_ADVANCE = false;
   function advance(sec) {
+    if (!AUTO_ADVANCE) return;
     const n = sec && sec.nextElementSibling;
     if (n && n.classList.contains("reel") && sec.classList.contains("active")) $("feed").scrollTo({ top: n.offsetTop, behavior: "smooth" });
   }
@@ -367,7 +369,7 @@
     }
     if (done && sec && sec.classList.contains("active") && !sec._ended) {
       sec._ended = true; setTimeout(() => { sec._ended = false; }, 3000);
-      ytCmd(f, "pauseVideo"); advance(sec);
+      if (AUTO_ADVANCE) { ytCmd(f, "pauseVideo"); advance(sec); }
     }
   });
 
