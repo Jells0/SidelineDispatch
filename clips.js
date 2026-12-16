@@ -8,7 +8,19 @@
   const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
     ? ((window.SD && SD.client()) || window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey)) : null;
   let user = null, muted = true;
-  try { muted = sessionStorage.getItem("sd_sound") !== "1"; } catch (x) {}   // sound stays on while you browse, once turned on
+  // Sound is ON by default. Browsers only allow a video to start by itself silently, so clips start muted
+  // and sound switches on automatically the first time you touch the page (your first swipe or tap).
+  let wantSound = true;
+  try { wantSound = sessionStorage.getItem("sd_sound") !== "0"; } catch (x) {}
+  function soundOn() {
+    if (!wantSound || !muted) return;
+    muted = false; window.__justOn = true; setTimeout(() => { window.__justOn = false; }, 400);
+    document.querySelectorAll(".reel video").forEach(v => { v.muted = false; });
+    document.querySelectorAll(".yt-holder iframe").forEach(f => { ytCmd(f, "unMute"); ytCmd(f, "setVolume", [100]); });
+    document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔊");
+    const hint = document.getElementById("sound-hint"); if (hint) hint.remove();
+  }
+  ["pointerdown", "touchend", "keydown", "click"].forEach(ev => document.addEventListener(ev, soundOn, { capture: true, passive: true }));
   if (!sb) $("post-btn").hidden = true;
 
   // ---------- feed ----------
@@ -22,7 +34,7 @@
     const id = esc(h.id);
     meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
     return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
-      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div>' +
+      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div><div class="tap-layer" aria-hidden="true"></div>' +
       '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + '</button></div></div>' +
       '<div class="bar"><div class="info"><div class="who">' + esc(h.channel) + ' <span class="verified" title="Official league channel">✓</span></div>' +
       '<div class="cap">' + esc(h.title) + '</div></div>' +
@@ -218,6 +230,10 @@
     const feed = $("feed"), before = feed.children.length;
     feed.insertAdjacentHTML("beforeend", html.join(""));
     [...feed.children].slice(before).forEach(observeReel);
+    if (muted && wantSound && !document.getElementById("sound-hint")) {
+      const h = document.createElement("button"); h.id = "sound-hint"; h.type = "button"; h.textContent = "🔊 Tap for sound";
+      document.body.appendChild(h);
+    }
     if (window.__intro && feed.children.length > 2) {
       const intro = window.__intro; window.__intro = null;
       feed.insertBefore(intro, feed.children[2]);
@@ -314,8 +330,7 @@
   }
   // if the phone blocks playing with sound, play muted instead so nothing ever waits for a tap
   function forceMuted() {
-    muted = true;
-    try { sessionStorage.setItem("sd_sound", "0"); } catch (x) {}
+    muted = true;   // this clip couldn't start with sound; the next touch turns it back on
     document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔇");
   }
   function ytUnload(sec) {
@@ -330,8 +345,8 @@
     entries.forEach(e => {
       const sec = e.target;
       if (e.isIntersecting) {
-        sec.classList.add("active");
-        const f = ytLoad(sec);
+        sec.classList.add("active"); sec.classList.remove("held");
+        const f = ytLoad(sec); f._paused = false;
         if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
         sec._retry = setTimeout(() => { if (!f.classList.contains("on")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 1600);
@@ -439,8 +454,16 @@
     if (t.matches("video")) {
       if (t.paused) { t.play(); t.parentElement.classList.remove("paused"); }
       else { t.pause(); t.parentElement.classList.add("paused"); }
+    } else if (t.closest(".tap-layer")) {   // tap the video: pause / play, like Reels
+      if (window.__justOn) return;
+      const sec = t.closest(".reel"), f = sec && sec.querySelector(".yt-holder iframe");
+      if (!f) return;
+      f._paused = !f._paused;
+      ytCmd(f, f._paused ? "pauseVideo" : "playVideo");
+      sec.classList.toggle("held", !!f._paused);
     } else if (t.closest("[data-sound]")) {
-      muted = !muted;
+      if (window.__justOn) { window.__justOn = false; return; }
+      muted = !muted; wantSound = !muted;
       document.querySelectorAll(".reel video").forEach(v => v.muted = muted);
       document.querySelectorAll(".yt-holder iframe").forEach(f => ytCmd(f, muted ? "mute" : "unMute"));
       try { sessionStorage.setItem("sd_sound", muted ? "0" : "1"); } catch (x) {}
