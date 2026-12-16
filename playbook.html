@@ -8,8 +8,8 @@
 <link rel="canonical" href="https://sidelinedispatch.com/playbook.html">
 <meta property="og:title" content="The Playbook: Sports Guides — Sideline Dispatch">
 <meta property="og:description" content="Plain-English guides to sports rules, scoring and stats: hockey, soccer, tennis, UFC, golf, basketball and baseball.">
-<link rel="stylesheet" href="styles.css">
-<script src="config.js"></script>
+<link rel="stylesheet" href="styles.css?v=7">
+<script src="config.js?v=7"></script>
 <style>
 .article{max-width:740px;margin:0 auto;padding:22px 16px 50px}
 .article h1{font-size:32px;line-height:1.15;margin:8px 0 10px;letter-spacing:-.4px}
@@ -35,12 +35,7 @@
 </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="logo" href="./"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>
-  </div>
-  <nav class="wrap tabs" aria-label="Sections"><a href="./">▶ Clips</a><a href="news.html">Top Stories</a><a href="playbook.html" class="active">Playbook</a></nav>
-</header>
+<header class="site-header" id="site-header"></header>
 <div class="pb-head"><h1>The Playbook</h1>
 <p class="muted">Plain-English guides to the rules, stats and stories behind the games.</p></div>
 <div class="wrap"><div class="ad-slot ad-leaderboard" data-ad-slot="top"></div></div>
@@ -48,9 +43,10 @@
 <footer class="site-footer">
   <div class="wrap">
     <p><b>Sideline Dispatch</b>: clips, scores, headlines and guides for sports fans.</p>
-    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Clip Rules</a> · <a href="about.html#contact">Contact</a></p>
+    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Community Rules</a> · <a href="about.html#contact">Contact</a></p>
   </div>
 </footer>
+<script src="shell.js?v=7" data-root="" data-page="playbook"></script>
 <script>
 (function(){var C=window.SITE_CONFIG||{},s=C.adSlots||{};document.querySelectorAll('.ad-slot').forEach(function(el){
 var slot=s[el.dataset.adSlot];if(C.adsenseClient&&slot){if(!document.querySelector('script[src*=adsbygoogle]')){var x=document.createElement('script');

@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "offside-rule-explained",
+  "title": "The Offside Rule, Explained Without the Headache",
+  "description": "Soccer's most argued-about rule in plain English: when a player is offside, when they aren't, and why VAR lines can be so close.",
+  "sport": "Soccer"
+ },
+ {
+  "slug": "tennis-scoring-explained",
+  "title": "Tennis Scoring Explained: Love, Deuce and Tiebreaks",
+  "description": "Why tennis counts 15, 30, 40, what deuce and advantage mean, how sets and tiebreaks work, and how the Grand Slams settle a deciding set.",
+  "sport": "Tennis"
+ },
+ {
+  "slug": "promotion-relegation-explained",
+  "title": "Promotion and Relegation in English Soccer, Explained",
+  "description": "Why the bottom of the Premier League table can be as dramatic as the top: how relegation, promotion and the Championship play-offs work.",
+  "sport": "Soccer"
+ },
+ {
+  "slug": "how-to-read-nba-box-score",
+  "title": "How to Read an NBA Box Score",
+  "description": "What PTS, REB, AST, FG, 3PT, FT, +/- and the rest of a basketball box score mean, and what they tell you about a game.",
+  "sport": "NBA"
+ },
+ {
+  "slug": "how-ufc-fights-are-scored",
+  "title": "How UFC Fights Are Scored",
+  "description": "The 10-point must system, what judges actually look for, how decisions are announced, and all the ways a fight can end before the scorecards.",
+  "sport": "UFC"
+ },
+ {
+  "slug": "nhl-overtime-shootout-explained",
+  "title": "How NHL Overtime and Shootouts Work",
+  "description": "3-on-3 overtime, the shootout, the 'loser point' and why playoff hockey is different. Everything you need to know about how NHL games are decided.",
+  "sport": "NHL"
+ },
+ {
+  "slug": "mls-vs-european-soccer",
+  "title": "How MLS Is Different From European Soccer Leagues",
+  "description": "No relegation, a playoff champion, a salary budget and Designated Players: the big ways Major League Soccer works differently from the Premier League and the rest of Europe.",
+  "sport": "MLS"
+ },
+ {
+  "slug": "golf-scoring-terms",
+  "title": "Birdies, Bogeys and Beyond: Golf Scoring Terms",
+  "description": "Par, birdie, eagle, bogey and the rest, plus stroke play versus match play and how to read a tournament leaderboard.",
+  "sport": "Golf"
+ },
+ {
+  "slug": "baseball-stats-explained",
+  "title": "Baseball Stats Every Fan Should Know",
+  "description": "AVG, OBP, SLG, OPS, ERA and WHIP explained in plain English, with what counts as good for each one.",
+  "sport": "MLB"
+ },
+ {
+  "slug": "hockey-beginners-guide",
+  "title": "A Beginner's Guide to Watching Hockey",
+  "description": "Icing, offside, power plays, line changes and the other basics that make an NHL game easy to follow, even if it's your first one.",
+  "sport": "NHL"
+ }
+]
