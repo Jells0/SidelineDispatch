@@ -10,17 +10,24 @@
     CFG.leagues.map(l => '<a href="./#' + l.id + '">' + esc(l.name) + "</a>").join("") +
     '<a href="clips.html" class="active">▶ Clips</a>';
 
-  if (!CFG.supabaseUrl || !CFG.supabaseAnonKey || !window.supabase) {
-    $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>Clips are coming soon</h2><p>Fan highlights from the stands will show up here.</p></div></section>';
-    $("post-btn").hidden = true;
-    return;
-  }
-
-  const sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
+    ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
   let user = null, muted = true;
+  if (!sb) $("post-btn").hidden = true;
 
   // ---------- feed ----------
   const publicUrl = path => sb.storage.from("clips").getPublicUrl(path).data.publicUrl;
+
+  // official league highlights (YouTube embeds, refreshed by the 30-minute updater)
+  function ytReel(h) {
+    const id = esc(h.id);
+    return '<section class="reel" data-yt="' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
+      '<div class="yt-holder"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"></div>' +
+      '<div class="info"><div class="who">' + esc(h.channel) + ' <span class="badge">Official</span></div>' +
+      '<div class="cap">' + esc(h.title) + '</div>' +
+      '<a class="yt-link" href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>' +
+      "</div></section>";
+  }
 
   function reelHTML(c) {
     return '<section class="reel"><div class="reel-inner">' +
@@ -36,18 +43,41 @@
   const adReel = () => '<section class="reel reel-ad"><div class="reel-inner"><div class="ad-slot" data-ad-slot="infeed"></div></div></section>';
 
   async function loadFeed() {
-    const { data, error } = await sb.from("clips")
-      .select("id,path,caption,league,author,created_at")
-      .eq("status", "approved").order("created_at", { ascending: false }).limit(60);
-    if (error || !data || !data.length) {
+    const [fan, hl] = await Promise.all([
+      sb ? sb.from("clips").select("id,path,caption,league,author,created_at")
+        .eq("status", "approved").order("created_at", { ascending: false }).limit(60)
+        .then(r => r.data || [], () => []) : Promise.resolve([]),
+      fetch("data/highlights.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).then(d => d.items || [], () => [])
+    ]);
+    const items = fan.map(c => ({ c, ts: c.created_at, html: reelHTML(c) }))
+      .concat(hl.map(h => ({ c: h, ts: h.published, html: ytReel(h) })))
+      .sort((a, b) => new Date(b.ts) - new Date(a.ts));
+    if (!items.length) {
       $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>No clips yet</h2><p>Be the first. Tap <b>+ Post a clip</b> to share something you filmed at a game.</p></div></section>';
       return;
     }
     const out = [];
-    data.forEach((c, i) => { out.push(reelHTML(c)); if ((i + 1) % AD_EVERY === 0) out.push(adReel()); });
+    items.forEach((it, i) => { out.push(it.html); if ((i + 1) % AD_EVERY === 0) out.push(adReel()); });
     $("feed").innerHTML = out.join("");
     fillAds();
     watchVideos();
+    watchYouTube();
+  }
+
+  function watchYouTube() {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        const sec = e.target, id = sec.dataset.yt, holder = sec.querySelector(".yt-holder");
+        if (e.isIntersecting) {
+          if (!holder.querySelector("iframe")) holder.innerHTML =
+            '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id +
+            '&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
+        } else if (holder.querySelector("iframe")) {
+          holder.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="">';
+        }
+      });
+    }, { root: $("feed"), threshold: 0.6 });
+    document.querySelectorAll("[data-yt]").forEach(s => io.observe(s));
   }
 
   function watchVideos() {
@@ -114,8 +144,10 @@
     user = u;
     $("who").textContent = u ? "Signed in as @" + (u.user_metadata?.username || "fan") : "";
   }
-  sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
-  sb.auth.onAuthStateChange((_e, session) => setUser(session?.user || null));
+  if (sb) {
+    sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
+    sb.auth.onAuthStateChange((_e, session) => setUser(session?.user || null));
+  }
 
   function setMode(up) {
     signUpMode = up;
