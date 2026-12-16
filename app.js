@@ -21,6 +21,7 @@
   function loadAdScript() {
     if (adsLoaded || !CFG.adsenseClient) return;
     adsLoaded = true;
+    if (document.querySelector('script[src*="adsbygoogle"]')) return;   // already in the page head
     const s = document.createElement("script");
     s.async = true;
     s.crossOrigin = "anonymous";
@@ -37,7 +38,7 @@
       el.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(CFG.adsenseClient)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
     } else {
-      el.textContent = "Advertisement";
+      el.hidden = true;   // no empty ad boxes until AdSense is approved
     }
   }
   const fillAllAds = () => document.querySelectorAll(".ad-slot").forEach(fillAd);
@@ -83,32 +84,42 @@
     const row = t => `<div class="row ${t.winner ? "win" : ""}"><span>${esc(t.abbr || t.name)}</span><span>${g.state === "pre" ? "" : esc(t.score)}</span></div>`;
     return `<div class="game ${g.state === "in" ? "live" : ""}">
       <div class="st"><span class="lg">${esc(lg)}</span><span>${g.state === "in" ? "● " : ""}${esc(detail)}</span></div>
-      ${row(g.away)}${row(g.home)}</div>`;
+      ${g.title ? `<div class="gt">${esc(g.title)}</div>` : ""}${row(g.away)}${row(g.home)}</div>`;
   }
   function renderScores() {
     const games = state.games
       .filter(g => state.tab === "all" ? (!window.SD_sports || SD_sports.allows(g.league)) : g.league === state.tab)
       .sort((a, b) => ORDER[a.state] - ORDER[b.state] || new Date(a.date) - new Date(b.date));
-    $("ticker").innerHTML = games.length ? games.slice(0, 40).map(gameHTML).join("") : `<div class="empty">No games scheduled right now.</div>`;
+    const allLink = `<a class="game all-scores" href="scores.html${state.tab === "all" ? "" : "#" + state.tab}">All scores →</a>`;
+    $("ticker").innerHTML = (games.length ? games.slice(0, 40).map(gameHTML).join("") : `<div class="empty">No games scheduled right now.</div>`) + allLink;
     const side = games.filter(g => g.state !== "post").slice(0, 10);
     $("games-title").textContent = side.some(g => g.state === "in") ? "Live & upcoming" : "Upcoming games";
     $("games-list").innerHTML = side.length ? side.map(gameHTML).join("") : `<div class="empty">Nothing live or upcoming.</div>`;
   }
 
   // ESPN public scoreboard → simple game objects (same shape as data/scores.json)
+  // team games: away/home · fight cards: the main event · golf/racing: the top two on the leaderboard
   function normEspn(league, data) {
+    const nm = x => x.team ? (x.team.abbreviation || x.team.shortDisplayName) : (x.athlete?.shortName || x.athlete?.displayName || "TBD");
+    const one = x => x ? { abbr: nm(x), name: x.team?.shortDisplayName || x.athlete?.displayName, score: typeof x.score === "object" ? (x.score?.displayValue ?? "") : (x.score ?? ""), winner: !!x.winner } : { abbr: "TBD", score: "" };
     return (data.events || []).map(ev => {
-      const comp = (ev.competitions || [])[0] || {};
-      const c = comp.competitors || [];
-      const team = x => x ? { abbr: x.team?.abbreviation, name: x.team?.shortDisplayName || x.team?.displayName, score: x.score ?? "", winner: !!x.winner } : { abbr: "TBD", score: "" };
-      const st = ev.status?.type || {};
-      return { id: ev.id, league, state: st.state || "pre", detail: st.shortDetail || "", date: ev.date,
-               home: team(c.find(t => t.homeAway === "home")), away: team(c.find(t => t.homeAway === "away")) };
+      const comps = ev.competitions || [], st = ev.status?.type || {};
+      const g = { id: ev.id, league, state: st.state || "pre", detail: st.shortDetail || "", date: ev.date };
+      if (comps.length > 1) {
+        const c = comps[comps.length - 1], cs = c.competitors || [], s2 = c.status?.type || st;
+        return { ...g, kind: "fight", title: ev.shortName || ev.name, state: s2.state || g.state, detail: s2.shortDetail || g.detail, away: one(cs[0]), home: one(cs[1]) };
+      }
+      const cs = (comps[0] || {}).competitors || [];
+      if (cs.length > 2 || (cs.length && !cs.some(x => x.homeAway))) {
+        const lead = cs.slice().sort((x, y) => (x.order || 999) - (y.order || 999));
+        return { ...g, kind: "field", title: ev.shortName || ev.name, away: one(lead[0]), home: one(lead[1]) };
+      }
+      return { ...g, home: one(cs.find(t => t.homeAway === "home")), away: one(cs.find(t => t.homeAway === "away")) };
     });
   }
   async function fetchLiveScores() {
     const results = await Promise.allSettled(CFG.leagues.map(l =>
-      fetch(`https://site.api.espn.com/apis/site/v2/sports/${l.espn}/scoreboard`).then(r => r.ok ? r.json() : Promise.reject()).then(d => normEspn(l.id, d))));
+      fetch(`https://site.api.espn.com/apis/site/v2/sports/${l.espn}/scoreboard${l.q ? "?" + l.q : ""}`).then(r => r.ok ? r.json() : Promise.reject()).then(d => normEspn(l.id, d))));
     const ok = results.filter(r => r.status === "fulfilled");
     if (!ok.length) return false;
     // keep cached games for any league whose live fetch failed

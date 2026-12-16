@@ -30,6 +30,8 @@ a{color:inherit}
 .game.live .st{color:var(--live)}
 .game .row{display:flex;justify-content:space-between;gap:12px}
 .game .row.win{font-weight:700}
+.game .gt{font-size:11.5px;font-weight:700;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px;margin-bottom:2px}
+.game.all-scores{display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--red);text-decoration:none;min-width:120px}
 .empty{color:var(--ink2);font-size:14px;padding:6px 0}
 
 /* layout */
@@ -158,3 +160,6 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .set-list a,.set-list button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #eef2f7;padding:14px 4px;font:inherit;font-weight:600;color:#0f172a;text-decoration:none;cursor:pointer}
 .set-list .sub{margin-left:auto;color:#64748b;font-weight:500;font-size:13.5px}
 .set-list .danger{color:#b91c1c}
+.ad-slot[hidden]{display:none!important}
+@media (max-width:480px){.header-row{gap:2px}.header-row .logo{flex-shrink:0}.header-row .search-btn{width:34px;height:34px}.header-row .search-btn svg{width:20px;height:20px}.acct.signin{padding:6px 11px;font-size:13px}.logo{gap:6px}.logo .logo-text{font-size:15px}}
+@media (max-width:360px){.logo .logo-text{display:none}}

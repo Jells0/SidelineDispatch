@@ -17,10 +17,12 @@
     groups: icon('<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.6"/><path d="M3 20c.8-3.4 3.2-5.3 6-5.3s5.2 1.9 6 5.3"/><path d="M15.5 14.8c2.6-.3 4.6 1.3 5.5 4.2"/>'),
     messages: icon('<path d="M4 5h16v11H9l-5 4z"/>'),
     post: icon('<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/>'),
+    scores: icon('<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M12 5v14"/><path d="M7 10v4M16 10h2v4h-2"/>'),
     search: icon('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>')
   };
   const items = [
     ["clips", "Clips", root + "./"],
+    ["scores", "Scores", root + "scores.html"],
     ["news", "News", root + "news.html"],
     ["playbook", "Playbook", root + "playbook.html"],
     ["community", "Community", root + "community.html"],
@@ -69,7 +71,8 @@
       '<nav class="main-nav" aria-label="Sections">' +
       items.map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" + I[k] + "<span>" + label + "</span></a>").join("") +
       "</nav>" +
-      '<a class="search-btn m-only news-btn' + (page === "news" ? " active" : "") + '" href="' + root + 'news.html" aria-label="News">' + I.news + "</a>" +
+      '<a class="search-btn m-only news-btn' + (page === "scores" ? " active" : "") + '" href="' + root + 'scores.html" aria-label="Live scores">' + I.scores + "</a>" +
+      '<a class="search-btn m-only' + (page === "news" ? " active" : "") + '" href="' + root + 'news.html" aria-label="News">' + I.news + "</a>" +
       '<a class="search-btn m-only' + (page === "playbook" ? " active" : "") + '" href="' + root + 'playbook.html" aria-label="Playbook">' + I.playbook + "</a>" +
       '<a class="search-btn' + (page === "search" ? " active" : "") + '" href="' + root + 'search.html" aria-label="Search">' + I.search + "</a>" + acct + "</div>";
   }
@@ -91,10 +94,10 @@
 
   // ---------- "My sports": which sports show up in clips and news (everyone; saved to the account when signed in) ----------
   const SPORTS = [
-    ["nfl", "NFL", ["nfl"]], ["ncaaf", "College Football", ["ncaaf"]], ["nba", "NBA", ["nba", "gleague"]],
-    ["mlb", "MLB", ["mlb"]], ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "mls", "bundesliga", "seriea"]],
+    ["nfl", "NFL", ["nfl"]], ["ncaaf", "College Football", ["ncaaf"]], ["nba", "NBA", ["nba", "gleague"]], ["ncaab", "College Basketball", ["ncaab"]],
+    ["mlb", "MLB", ["mlb"]], ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "laliga", "bundesliga", "seriea", "ligue1", "ucl", "uel", "mls"]],
     ["fight", "UFC & Boxing", ["ufc", "boxing"]], ["wwe", "WWE", ["wwe"]], ["golf", "Golf", ["golf"]],
-    ["tennis", "Tennis", ["tennis"]], ["nascar", "NASCAR", ["nascar"]], ["pbr", "Bull Riding", ["pbr"]]
+    ["tennis", "Tennis", ["tennis"]], ["nascar", "NASCAR & F1", ["nascar", "f1"]], ["pbr", "Bull Riding", ["pbr"]]
   ];
   const readPicks = () => { try { const v = JSON.parse(localStorage.getItem("sd_sports")); return Array.isArray(v) && v.length ? v : null; } catch (e) { return null; } };
   const SDS = window.SD_sports = {
