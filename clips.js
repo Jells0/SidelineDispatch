@@ -224,7 +224,14 @@
 
   function startFeed(firstKey) {
     queue = []; shownCount = 0;
+    const intro = $("intro");
     $("feed").innerHTML = "";
+    // first visit: keep the welcome card on top (returning fans go straight to clips)
+    let seen = false; try { seen = !!localStorage.getItem("sd_intro_seen"); localStorage.setItem("sd_intro_seen", "1"); } catch (e) {}
+    if (intro && !seen && !firstKey) {
+      $("feed").appendChild(intro);
+      const go = $("intro-go"); if (go) go.onclick = () => $("feed").scrollTo({ top: intro.offsetHeight, behavior: "smooth" });
+    }
     refill();
     if (firstKey) {
       const at = queue.findIndex(it => it.key === firstKey);
