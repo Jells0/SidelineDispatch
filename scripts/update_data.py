@@ -41,9 +41,13 @@ FEEDS = {
             ("CBS Sports", "https://www.cbssports.com/rss/headlines/soccer/"),
             ("Yahoo Sports", "https://sports.yahoo.com/soccer/rss.xml")],
 }
-SCOREBOARDS = {
-    "nfl": "football/nfl", "nba": "basketball/nba", "mlb": "baseball/mlb",
-    "nhl": "hockey/nhl", "ncaaf": "football/college-football", "epl": "soccer/eng.1",
+SCOREBOARDS = {   # men's leagues only (path, extra options)
+    "nfl": "football/nfl", "ncaaf": "football/college-football?groups=80&limit=300",
+    "nba": "basketball/nba", "ncaab": "basketball/mens-college-basketball?groups=50&limit=400",
+    "mlb": "baseball/mlb", "nhl": "hockey/nhl",
+    "epl": "soccer/eng.1", "laliga": "soccer/esp.1", "bundesliga": "soccer/ger.1", "seriea": "soccer/ita.1",
+    "ligue1": "soccer/fra.1", "ucl": "soccer/uefa.champions", "uel": "soccer/uefa.europa", "mls": "soccer/usa.1",
+    "ufc": "mma/ufc", "golf": "golf/pga", "nascar": "racing/nascar-premier", "f1": "racing/f1",
 }
 PER_LEAGUE = 60
 MAX_AGE_DAYS = 4
@@ -148,26 +152,42 @@ def update_headlines():
 
 
 def norm_game(league, ev):
-    comp = (ev.get("competitions") or [{}])[0]
-    cs = comp.get("competitors") or []
-    def team(side):
-        c = next((x for x in cs if x.get("homeAway") == side), None)
+    """team games: away/home; fight cards: the main event; golf/racing: top two on the leaderboard"""
+    def one(c):
         if not c:
             return {"abbr": "TBD", "score": ""}
-        t = c.get("team", {})
-        return {"abbr": t.get("abbreviation"), "name": t.get("shortDisplayName") or t.get("displayName"),
-                "score": c.get("score", ""), "winner": bool(c.get("winner"))}
+        t, a = c.get("team") or {}, c.get("athlete") or {}
+        sc = c.get("score", "")
+        if isinstance(sc, dict):
+            sc = sc.get("displayValue", "")
+        return {"abbr": t.get("abbreviation") or t.get("shortDisplayName") or a.get("shortName") or a.get("displayName") or "TBD",
+                "name": t.get("shortDisplayName") or a.get("displayName"), "score": sc, "winner": bool(c.get("winner"))}
+    comps = ev.get("competitions") or [{}]
     st = (ev.get("status") or {}).get("type") or {}
-    return {"id": ev.get("id"), "league": league, "state": st.get("state", "pre"),
-            "detail": st.get("shortDetail", ""), "date": ev.get("date"),
-            "home": team("home"), "away": team("away")}
+    g = {"id": ev.get("id"), "league": league, "state": st.get("state", "pre"),
+         "detail": st.get("shortDetail", ""), "date": ev.get("date")}
+    if len(comps) > 1:
+        c = comps[-1]; cs = c.get("competitors") or []
+        s2 = (c.get("status") or {}).get("type") or st
+        g.update(kind="fight", title=ev.get("shortName") or ev.get("name"), state=s2.get("state", g["state"]),
+                 detail=s2.get("shortDetail", g["detail"]), away=one(cs[0] if cs else None), home=one(cs[1] if len(cs) > 1 else None))
+        return g
+    cs = comps[0].get("competitors") or []
+    if len(cs) > 2 or (cs and not any(x.get("homeAway") for x in cs)):
+        lead = sorted(cs, key=lambda x: x.get("order") or 999)
+        g.update(kind="field", title=ev.get("shortName") or ev.get("name"), away=one(lead[0]), home=one(lead[1] if len(lead) > 1 else None))
+        return g
+    g.update(home=one(next((x for x in cs if x.get("homeAway") == "home"), None)),
+             away=one(next((x for x in cs if x.get("homeAway") == "away"), None)))
+    return g
 
 
 def update_scores():
     games, ok = [], 0
     for league, path in SCOREBOARDS.items():
         try:
-            d = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"))
+            base, _, q = path.partition("?")
+            d = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/{base}/scoreboard" + (f"?{q}" if q else "")))
             games += [norm_game(league, ev) for ev in d.get("events", [])]
             ok += 1
         except Exception as e:
