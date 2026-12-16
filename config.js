@@ -11,6 +11,10 @@ window.SITE_CONFIG = {
   adSlots: { top: "", sidebar: "", sidebar2: "", infeed: "" },
   infeedEvery: 8, // show an in-feed ad after every N headlines
 
+  // Clips: from Supabase > Project Settings > API (the "anon public" key is safe to put here)
+  supabaseUrl: "",
+  supabaseAnonKey: "",
+
   // Fetch live scores in the visitor's browser (falls back to data/scores.json)
   liveScores: true,
 
