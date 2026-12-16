@@ -32,7 +32,7 @@
   function reelHTML(c) {
     meta["c:" + c.id] = Object.assign(meta["c:" + c.id] || {}, { title: c.caption || "Clip by @" + c.author });
     return '<section class="reel" data-key="c:' + esc(c.id) + '"><div class="reel-inner">' +
-      '<div class="stage"><video data-src="' + esc(publicUrl(c.path)) + '" playsinline loop muted preload="none"></video>' +
+      '<div class="stage"><video data-src="' + esc(publicUrl(c.path)) + '" playsinline muted preload="none"></video>' +
       '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + "</button>" +
       '<button class="icon-btn" data-report="' + esc(c.id) + '" title="Report this clip">⚑</button></div></div>' +
       '<div class="bar"><div class="info"><div class="who"><a href="profile.html?u=' + esc(c.author) + '">@' + esc(c.author) + "</a>" +
@@ -218,6 +218,11 @@
     const feed = $("feed"), before = feed.children.length;
     feed.insertAdjacentHTML("beforeend", html.join(""));
     [...feed.children].slice(before).forEach(observeReel);
+    if (window.__intro && feed.children.length > 2) {
+      const intro = window.__intro; window.__intro = null;
+      feed.insertBefore(intro, feed.children[2]);
+      observeReel(intro);
+    }
     fillAds();
     const reels = feed.querySelectorAll(".reel");
     const trigger = reels[Math.max(0, reels.length - 3)];
@@ -234,8 +239,8 @@
     // first visit: keep the welcome card on top (returning fans go straight to clips)
     let seen = false; try { seen = !!localStorage.getItem("sd_intro_seen"); localStorage.setItem("sd_intro_seen", "1"); } catch (e) {}
     if (intro && !seen && !firstKey) {
-      $("feed").appendChild(intro);
-      const go = $("intro-go"); if (go) go.onclick = () => $("feed").scrollTo({ top: intro.offsetHeight, behavior: "smooth" });
+      window.__intro = intro;   // shown after the first couple of clips so the feed starts playing right away
+      const go = $("intro-go"); if (go) { go.textContent = "Keep watching ↓"; go.onclick = () => $("feed").scrollTo({ top: intro.offsetTop + intro.offsetHeight, behavior: "smooth" }); }
     }
     refill();
     if (firstKey) {
@@ -288,7 +293,7 @@
     let f = holder.querySelector("iframe");
     if (f) return f;
     f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1&loop=1&playlist=" + id +
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1" +
       "&controls=1&rel=0&modestbranding=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true; f.title = "Highlight";
@@ -299,6 +304,17 @@
     });
     holder.appendChild(f);
     return f;
+  }
+  // when a clip finishes, glide to the next one automatically
+  function advance(sec) {
+    const n = sec && sec.nextElementSibling;
+    if (n && n.classList.contains("reel") && sec.classList.contains("active")) $("feed").scrollTo({ top: n.offsetTop, behavior: "smooth" });
+  }
+  // if the phone blocks playing with sound, play muted instead so nothing ever waits for a tap
+  function forceMuted() {
+    muted = true;
+    try { sessionStorage.setItem("sd_sound", "0"); } catch (x) {}
+    document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔇");
   }
   function ytUnload(sec) {
     const f = sec.querySelector(".yt-holder iframe"); if (f) f.remove();
@@ -316,10 +332,11 @@
         const f = ytLoad(sec);
         if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
-        sec._show = setTimeout(() => f.classList.add("on"), 2500);   // fallback: show the player even if autoplay is blocked
+        sec._retry = setTimeout(() => { if (!f.classList.contains("on")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 1600);
+        sec._show = setTimeout(() => f.classList.add("on"), 3000);   // last resort: show the player itself
       } else {
         sec.classList.remove("active");
-        clearTimeout(sec._show);
+        clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
         if (f) { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); }
         if (!sec._near) ytUnload(sec);
@@ -336,7 +353,9 @@
     const sec = f.closest(".reel");
     if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
-    if (st === 1 || (d.event === "onStateChange" && d.info === 1)) { f.classList.add("on"); if (sec) clearTimeout(sec._show); }
+    const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
+    if (state === 1) { f.classList.add("on"); if (sec) { clearTimeout(sec._show); clearTimeout(sec._retry); } }
+    if (state === 0 && sec && !sec._ended) { sec._ended = true; setTimeout(() => { sec._ended = false; }, 3000); advance(sec); }
   });
 
   const vidIO = new IntersectionObserver(entries => {
@@ -345,8 +364,13 @@
       if (e.isIntersecting) {
         if (!v.src) v.src = v.dataset.src;
         v.muted = muted;
-        v.play().then(() => v.parentElement.classList.remove("paused")).catch(() => {});
+        if (!v._adv) { v._adv = true; v.addEventListener("ended", () => advance(v.closest(".reel"))); }
+        v.closest(".reel").classList.add("active");
+        v.play().then(() => v.parentElement.classList.remove("paused")).catch(() => {
+          forceMuted(); v.muted = true; v.play().catch(() => {});
+        });
       } else {
+        v.closest(".reel").classList.remove("active");
         v.pause();
       }
     });
@@ -357,8 +381,16 @@
     if (e.isIntersecting && !v.src) { v.preload = "auto"; v.src = v.dataset.src + "#t=0.1"; }
   }), { root: $("feed"), rootMargin: "120% 0px 120% 0px", threshold: 0 });
 
+  // cards without a video (welcome card, sponsored slots) move on by themselves so the feed never stops
+  const stillIO = new IntersectionObserver(entries => entries.forEach(e => {
+    const n = e.target; clearTimeout(n._t);
+    if (e.isIntersecting) { n.classList.add("active"); n._t = setTimeout(() => advance(n), n.id === "intro" ? 7000 : 6000); }
+    else n.classList.remove("active");
+  }), { root: $("feed"), threshold: 0.6 });
+
   function observeReel(node) {
     if (!node.classList || !node.classList.contains("reel")) return;
+    if (!node.dataset.yt && !node.querySelector("video") && !node.querySelector(".reel-empty")) stillIO.observe(node);
     if (node.dataset.key) seenIO.observe(node);
     if (node.dataset.yt) { ytIO.observe(node); ytNearIO.observe(node); }
     const v = node.querySelector("video"); if (v) { vidIO.observe(v); vidNearIO.observe(v); }
