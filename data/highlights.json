@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-16T19:21:25+00:00",
+ "updated": "2026-12-16T19:57:20+00:00",
  "items": [
+  {
+   "id": "XFbxI046K70",
+   "title": "Russ walks us through JSNs 89 yard TD against the Giants\ud83d\udd25",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-16T19:45:56+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "HOLgMkG6VCs",
+   "title": "@WhitecapsFC final prep\ud83c\udfc6 // @mls Cup pres. by @AudiUSA",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-16T19:33:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "YbZJOkJXxmo",
+   "title": "Jaylen Wright finds the endzone for a touchdown \ud83d\udc2c",
+   "league": "nfl",
+   "channel": "Miami Dolphins",
+   "published": "2026-12-16T19:30:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Q7GYs3nAZX8",
+   "title": "\"He must be a professional trash talker.\" #SetHut",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-16T19:28:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "POKg6837SRg",
+   "title": "Leo Messi reacts to winning record 3rd MLS MVP award!\ud83e\udd47",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-16T19:28:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wwB3jM5NaTA",
+   "title": "Baker Mayfield stands behind Bucky Irving",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-16T19:26:34+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "i2_ZqrtIYuo",
+   "title": "Buccaneers HC Todd Bowles on RB Bucky Irving",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-16T19:26:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "N_-R7oWt6s4",
+   "title": "Todd Bowles shares his perspective on Bucky Irving scenario #NFL #TampaBay #Bucs #BuckyIrving",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-16T19:24:51+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "_A65wz6_agI",
+   "title": "Davion Mitchell deserves more love?",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-16T19:22:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "9prv7bArmCg",
    "title": "AOC launched a DOT \ud83d\ude80",
@@ -417,7 +498,7 @@
   },
   {
    "id": "dpSGNAjVo9c",
-   "title": "Can these teams ACTUALLY win the Super Bowl?",
+   "title": "Can these teams ACTUALLY win the Super Bowl? #hqsocial",
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-16T16:08:13+00:00",
@@ -588,7 +669,7 @@
   },
   {
    "id": "kqTgKsjUAu0",
-   "title": "\"I think he was prepared for the moment.\" \ud83d\ude24 #SetHut Russell Wilson on Shedeur Sanders",
+   "title": "\"I think he was prepared for the moment.\" \ud83d\ude24 #SetHut",
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-16T14:46:11+00:00",
@@ -9984,12 +10065,14 @@
   }
  ],
  "skipped": [
+  "-0inSPqKZp4",
   "-28A6VrT5Dk",
   "-2HPduZFEow",
   "-4Epm0YUJFM",
   "-4HzP7rqY9U",
   "-9kDgXEMJQo",
   "-AR-l9Z3w8c",
+  "-Eep_LuOeVw",
   "-GRW3f_JVFg",
   "-LekrNAwEoU",
   "-NjYiLKCU5U",
@@ -10319,6 +10402,7 @@
   "EbCoqic3xTU",
   "EdPYuW0c-iY",
   "EmMxY0k6Gnc",
+  "ErXnHvjasR8",
   "EsIPLYDUkKg",
   "EvCqlYwclRk",
   "EvUgxLbVRFE",
@@ -10580,6 +10664,7 @@
   "ROyO8AhlqRE",
   "RPISBrtbRII",
   "RPou3ysBiXY",
+  "RT-hKjlMLBM",
   "RTK1GoabA2Q",
   "RVl35780ago",
   "RXSW36kTjC4",
@@ -10651,6 +10736,7 @@
   "UlklhNbCCgU",
   "Ume6cL4cNN0",
   "UpEhDpSThio",
+  "Uus57RbbWwE",
   "Uy8lXs1KOf4",
   "UzW-Bo5I9UA",
   "VGo5UMn0ef0",
@@ -10703,6 +10789,7 @@
   "XaTNzpXF6Hg",
   "XcZk_lxvr3M",
   "XfZuZuk1DDs",
+  "XgN167sMNKo",
   "Xi11d672-g0",
   "Xi6NiSYb4S8",
   "XpA-YzXwhwA",
@@ -10740,6 +10827,7 @@
   "ZLgQTWBo1Ro",
   "ZOcDwm_8AOY",
   "ZRnCoivx-N8",
+  "ZXLlZJHBoY4",
   "Z_sEOdjjxdQ",
   "ZeBEspxJ3q8",
   "ZfVyo21epbw",
@@ -10899,6 +10987,7 @@
   "ei17piHnPcc",
   "ejPGntaQbsI",
   "epz4wlbMZMU",
+  "erZ6VUNXjZQ",
   "ewGmkOgCgk0",
   "ey4JmfrNBBw",
   "f1UI-1eoz4s",
@@ -11082,6 +11171,7 @@
   "nbFpyigAoxY",
   "nflsDzvV_2k",
   "nhY5Fd5Gisc",
+  "nj-R3PYllOM",
   "nlyHXa9z6CU",
   "nncHqadjNG8",
   "noCyxvApADk",
@@ -11158,6 +11248,7 @@
   "qxShfL0VJOQ",
   "qxxtNSDL0jo",
   "r2w0Av3SMgw",
+  "r6gHA7P6HC4",
   "rCaNoMJC5qI",
   "rD9mkfQJMrQ",
   "rDdKK1MMKFU",
