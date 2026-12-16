@@ -345,6 +345,12 @@ YT_CHANNELS = [   # (league, channel name, YouTube channel id)
     ("mlb", "Arizona Diamondbacks", "UCxeK534L7DDIwPFv_o9CZjw"),
     ("mlb", "MLB on FOX", "UCqZpfPdpFoEP-CQgVZuoHNQ"),
     ("nfl", "NFL Films", "UCY3NEq2LYrmdoGkevo9BH5A"),
+    ("nhl", "Ottawa Senators", "UCtgGJaIlIzYE2Ney_P2ps9w"),
+    ("ncaab", "Duke Basketball", "UC9KCzNMmf0IRcEIsFDgt2bg"),
+    ("nascar", "NASCAR on FOX", "UCWw4HqQcexuZfeFd4XLrNNg"),
+    ("golf", "DP World Tour", "UCvZwbZt6YZQ4wj_7qyjPDZw"),
+    ("golf", "PGA Tour Champions", "UCA7NPMCfXmvsGeosBkio52Q"),
+    ("golf", "The Masters", "UCSZxaHGo1OEs06vQumIooug"),
     # Blocked from other websites: UEFA, LaLiga, Formula 1
     # Not included by choice: WNBA, NCAA (mixes in women's sports), soccer club channels (post their women's teams too)
 ]
