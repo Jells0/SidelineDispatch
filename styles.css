@@ -124,3 +124,9 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .bottom-bar .plus{display:flex;align-items:center;justify-content:center;width:44px;height:30px;border-radius:9px;background:#fff;color:var(--navy);font-size:24px;font-weight:700;line-height:1;box-shadow:-3px 0 0 #22d3ee,3px 0 0 var(--red)}
 @media (max-width:1180px) and (min-width:861px){.main-nav a span{display:none}.main-nav a{padding:9px 11px}}
 @media (max-width:860px){.m-only{display:flex}.header-row .search-btn{margin-left:0}.header-row .news-btn{margin-left:auto}.header-row{gap:6px}}
+
+/* v8: yard marker logo */
+.logo .logo-mark{background:none;padding:0;border-radius:8px;flex:0 0 auto;display:block}
+.logo .logo-text{font-family:'Barlow Condensed',Arial Narrow,sans-serif;font-weight:800;font-size:23px;letter-spacing:1.5px;color:#fff;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.logo .logo-text i{width:2px;height:18px;background:#fff;opacity:.75;display:block}
+@media (max-width:860px){.logo{min-width:0;flex:0 1 auto;gap:8px}.logo .logo-text{flex-direction:column;align-items:flex-start;gap:0;font-size:16px;line-height:1;letter-spacing:1px}.logo .logo-text i{display:none}.logo .logo-mark{width:32px;height:32px}.acct.signin{white-space:nowrap}}

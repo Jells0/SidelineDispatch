@@ -55,11 +55,17 @@
     ? '<a class="acct" href="' + root + 'profile.html" title="Your profile"><span class="avatar sm" style="background:' + color(username) + '">' + initial + "</span><span class=\"acct-name\">@" + esc(username) + "</span></a>"
     : '<a class="acct signin" href="' + root + 'profile.html">Sign in</a>';
 
+  // logo: the yard marker (SD painted on the field)
+  const MARK = '<svg class="logo-mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#1F7A3E"/><path d="M0 10h64M0 54h64" stroke="#fff" stroke-width="2.5" opacity=".6"/><path d="M8 32l7-5v10z" fill="#fff"/><text x="38" y="43" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="30" fill="#fff" textLength="34" lengthAdjust="spacingAndGlyphs">SD</text></svg>';
+  const addHead = (tag, attrs) => { const el = document.createElement(tag); Object.assign(el, attrs); document.head.appendChild(el); };
+  if (!document.querySelector('link[rel="icon"]')) addHead("link", { rel: "icon", type: "image/svg+xml", href: root + "favicon.svg" });
+  addHead("link", { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&display=swap" });
+
   const header = document.getElementById("site-header");
   if (header) {
     header.innerHTML =
       '<div class="wrap header-row">' +
-      '<a class="logo" href="' + root + './" aria-label="Sideline Dispatch home"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>' +
+      '<a class="logo" href="' + root + './" aria-label="Sideline Dispatch home">' + MARK + '<span class="logo-text"><span>SIDELINE</span><i></i><span>DISPATCH</span></span></a>' +
       '<nav class="main-nav" aria-label="Sections">' +
       items.map(([k, label, href]) => '<a href="' + href + '"' + (k === page ? ' class="active" aria-current="page"' : "") + ">" + I[k] + "<span>" + label + "</span></a>").join("") +
       "</nav>" +
