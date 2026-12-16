@@ -189,8 +189,16 @@ YT_CHANNELS = {
     "mlb": ("MLB", "UCoLrcjPV5PbUrUyXq5mjc_A"),
     "nhl": ("NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
     "epl": ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
+    "mls": ("MLS", "UCSZbXT5TLLW_i-5W8FZpFsg"),
+    "wnba": ("WNBA", "UCO9a_ryN_l7DIDS-VIt-zmw"),
+    "ncaa": ("NCAA", "UC0nOdMq78X8ifkIxnIoqfHQ"),
+    "bundesliga": ("Bundesliga", "UC6UL29enLNe4mqwTfAyeNuw"),
+    "seriea": ("Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
+    "golf": ("PGA Tour", "UCKwGZZMrhNYKzucCtTPY2Nw"),
+    "nascar": ("NASCAR", "UCuN9hYw2RpoAW8rZ3VK3isA"),
+    # Also blocked from other websites: UEFA, LaLiga
 }
-HIGHLIGHTS_PER_LEAGUE = 8
+HIGHLIGHTS_PER_LEAGUE = 15  # YouTube feeds list each channel's latest 15
 YT_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
