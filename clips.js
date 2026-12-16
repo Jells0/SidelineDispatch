@@ -373,12 +373,12 @@
         if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
         sec._retry = setTimeout(() => { if (!f.classList.contains("on")) { forceMuted(); ytCmd(f, "mute"); ytCmd(f, "playVideo"); } }, 1600);
-        sec._show = setTimeout(() => f.classList.add("on"), 3000);   // last resort: show the player itself
+        sec._show = setTimeout(() => { if (!sec.classList.contains("held")) f.classList.add("on"); }, 3000);   // last resort: show the player itself
       } else {
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); f._primed = true; f.classList.remove("on"); }
+        if (f) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); f._primed = true; }
         if (!sec._near) ytUnload(sec);
       }
     });
@@ -398,7 +398,11 @@
       f._priming = false; f._primed = true; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); return;
     }
     if (state === 1 && f._priming) f._priming = false;
-    if (state === 1 && sec && sec.classList.contains("active")) { f.classList.add("on"); clearTimeout(sec._show); clearTimeout(sec._retry); }
+    if (state === 1 && sec && sec.classList.contains("active") && !f.classList.contains("on") && !f._reveal) {
+      // YouTube flashes its own play/pause icon for a moment when a clip starts; reveal the video just after it
+      clearTimeout(sec._show); clearTimeout(sec._retry);
+      f._reveal = setTimeout(() => { f._reveal = 0; if (sec.classList.contains("active") && !sec.classList.contains("held")) f.classList.add("on"); }, 550);
+    }
     // Shorts restart by themselves instead of ending, so also catch the moment one wraps back to the start
     const info = d.info && typeof d.info === "object" ? d.info : {};
     if (info.duration) f._dur = info.duration;
@@ -498,6 +502,7 @@
       const sec = t.closest(".reel"), f = sec && sec.querySelector(".yt-holder iframe");
       if (!f) return;
       f._paused = !f._paused;
+      if (!f._paused) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; }
       ytCmd(f, f._paused ? "pauseVideo" : "playVideo");
       sec.classList.toggle("held", !!f._paused);
     } else if (t.closest("[data-sound]")) {
