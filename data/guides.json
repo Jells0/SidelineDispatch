@@ -1,5 +1,65 @@
 [
  {
+  "slug": "ufc-weight-classes-explained",
+  "title": "UFC Weight Classes Explained: Every Men's Division and How Weigh-Ins Work",
+  "description": "From flyweight to heavyweight, here are the UFC's men's weight classes, the limits for each, and how weigh-ins, missed weight and catchweights work.",
+  "sport": "UFC"
+ },
+ {
+  "slug": "baseball-balk-and-infield-fly",
+  "title": "The Balk and the Infield Fly Rule: Baseball's Two Most Confusing Calls",
+  "description": "Two baseball rules confuse almost everyone: the balk and the infield fly rule. Here's what each one is, why it exists, and what happens when it's called.",
+  "sport": "MLB"
+ },
+ {
+  "slug": "soccer-stoppage-time-explained",
+  "title": "Stoppage Time in Soccer: Why the Clock Keeps Running and How Added Time Works",
+  "description": "Why does a 90-minute soccer match last longer than 90 minutes? A simple guide to stoppage time, added time boards and who decides when the game ends.",
+  "sport": "Soccer"
+ },
+ {
+  "slug": "nba-fouls-and-free-throws",
+  "title": "NBA Fouls and Free Throws Explained: Personal Fouls, the Bonus and Flagrants",
+  "description": "How many fouls before a player fouls out? What is the bonus? A plain guide to NBA fouls, free throws, technicals and flagrants.",
+  "sport": "NBA"
+ },
+ {
+  "slug": "match-play-vs-stroke-play",
+  "title": "Match Play vs. Stroke Play: The Two Ways to Win in Golf",
+  "description": "Most pro golf tournaments use stroke play, but events like the Ryder Cup use match play. Here's how the two formats work and why strategy changes so much.",
+  "sport": "Golf"
+ },
+ {
+  "slug": "hockey-icing-explained",
+  "title": "Icing in Hockey Explained: What It Is and Why It Matters",
+  "description": "Icing is one of hockey's most confusing calls for new fans. Here's what it is, when it doesn't apply, and why the faceoff that follows is such a big deal.",
+  "sport": "NHL"
+ },
+ {
+  "slug": "how-to-read-a-baseball-box-score",
+  "title": "How to Read a Baseball Box Score: AB, R, H, RBI, ERA and More",
+  "description": "A baseball box score packs a whole game into a small table. Here's what each column means for hitters and pitchers, so you can read any game at a glance.",
+  "sport": "MLB"
+ },
+ {
+  "slug": "football-downs-explained",
+  "title": "Football Downs Explained: How First Downs, Fourth Downs and Turnovers Work",
+  "description": "New to football? Here's how the four-down system works, what 'first and 10' means, and why coaches agonize over fourth down.",
+  "sport": "NFL"
+ },
+ {
+  "slug": "extra-point-vs-two-point-conversion",
+  "title": "Extra Point vs. Two-Point Conversion: How Teams Decide After a Touchdown",
+  "description": "After every touchdown, NFL teams choose between kicking for one point or going for two. Here's how each option works and the math behind the decision.",
+  "sport": "NFL"
+ },
+ {
+  "slug": "basketball-violations-explained",
+  "title": "Basketball Violations Explained: Traveling, Double Dribble, Shot Clock and More",
+  "description": "A plain-English guide to basketball's most common violations, from traveling and double dribble to the shot clock, three seconds and backcourt.",
+  "sport": "NBA"
+ },
+ {
   "slug": "soccer-cards-and-var-explained",
   "title": "Yellow Cards, Red Cards and VAR: Soccer Discipline Explained",
   "description": "What earns a yellow or a red, how suspensions work, and when the video assistant referee can step in. A plain-English guide for new soccer fans.",
