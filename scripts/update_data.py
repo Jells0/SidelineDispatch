@@ -47,6 +47,8 @@ SCOREBOARDS = {
 }
 PER_LEAGUE = 60
 MAX_AGE_DAYS = 4
+# Skip betting promos and sponsored filler (bad for AdSense)
+BLOCK = re.compile(r"promo code|bonus code|bonus bets?|sign-?up bonus|sportsbook|betting|\bodds\b|best bets?|\bpicks\b|prediction|parlay|casino|polymarket|kalshi|sponsored|coupon", re.I)
 
 
 def get(url, timeout=20):
@@ -96,7 +98,7 @@ def parse_feed(xml_bytes, league, source):
                 date = parse_date(f[k].text)
                 if date:
                     break
-        if title and link.startswith("http"):
+        if title and link.startswith("http") and not BLOCK.search(title):
             out.append({"title": title, "link": link, "source": source, "league": league,
                         "published": (date or datetime.now(timezone.utc)).isoformat(timespec="seconds")})
     return out
