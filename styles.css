@@ -163,3 +163,12 @@ mark{background:#fef08a;color:inherit;border-radius:2px}
 .ad-slot[hidden]{display:none!important}
 @media (max-width:480px){.header-row{gap:2px}.header-row .logo{flex-shrink:0}.header-row .search-btn{width:34px;height:34px}.header-row .search-btn svg{width:20px;height:20px}.acct.signin{padding:6px 11px;font-size:13px}.logo{gap:6px}.logo .logo-text{font-size:15px}}
 @media (max-width:360px){.logo .logo-text{display:none}}
+/* seamless page-to-page: crossfade instead of a white flash; header and tab bar stay put */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}
+.site-header{view-transition-name:sd-header;min-height:var(--top-h)}
+.bottom-bar{view-transition-name:sd-tabs}
+html{background:var(--navy)}
+body{min-height:100dvh}
+a,button{-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}

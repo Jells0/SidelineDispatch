@@ -8,6 +8,7 @@
   const sb = (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase)
     ? ((window.SD && SD.client()) || window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey)) : null;
   let user = null, muted = true;
+  try { muted = sessionStorage.getItem("sd_sound") !== "1"; } catch (x) {}   // sound stays on while you browse, once turned on
   if (!sb) $("post-btn").hidden = true;
 
   // ---------- feed ----------
@@ -21,7 +22,8 @@
     const id = esc(h.id);
     meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
     return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
-      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div></div>' +
+      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div>' +
+      '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + '</button></div></div>' +
       '<div class="bar"><div class="info"><div class="who">' + esc(h.channel) + ' <span class="verified" title="Official league channel">✓</span></div>' +
       '<div class="cap">' + esc(h.title) + '</div></div>' +
       '<div class="side">' + sideHTML("y:" + h.id) + "</div></div></div></section>";
@@ -293,7 +295,7 @@
     f.addEventListener("load", () => {   // subscribe to player events (ready, playing, errors)
       f.dataset.ready = "1";
       try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
-      if (sec.classList.contains("active")) ytCmd(f, "playVideo");
+      if (sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     });
     holder.appendChild(f);
     return f;
@@ -312,7 +314,7 @@
       if (e.isIntersecting) {
         sec.classList.add("active");
         const f = ytLoad(sec);
-        if (f.dataset.ready) ytCmd(f, "playVideo");
+        if (f.dataset.ready) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
         clearTimeout(sec._show);
         sec._show = setTimeout(() => f.classList.add("on"), 2500);   // fallback: show the player even if autoplay is blocked
       } else {
@@ -332,7 +334,7 @@
     const f = [...document.querySelectorAll(".yt-holder iframe")].find(x => x.contentWindow === e.source);
     if (!f) return;
     const sec = f.closest(".reel");
-    if (d.event === "onReady" && sec && sec.classList.contains("active")) ytCmd(f, "playVideo");
+    if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
     if (st === 1 || (d.event === "onStateChange" && d.info === 1)) { f.classList.add("on"); if (sec) clearTimeout(sec._show); }
   });
@@ -350,11 +352,16 @@
     });
   }, { root: $("feed"), threshold: 0.6 });
 
+  const vidNearIO = new IntersectionObserver(entries => entries.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && !v.src) { v.preload = "auto"; v.src = v.dataset.src + "#t=0.1"; }
+  }), { root: $("feed"), rootMargin: "120% 0px 120% 0px", threshold: 0 });
+
   function observeReel(node) {
     if (!node.classList || !node.classList.contains("reel")) return;
     if (node.dataset.key) seenIO.observe(node);
     if (node.dataset.yt) { ytIO.observe(node); ytNearIO.observe(node); }
-    const v = node.querySelector("video"); if (v) vidIO.observe(v);
+    const v = node.querySelector("video"); if (v) { vidIO.observe(v); vidNearIO.observe(v); }
   }
 
   // safety net: if YouTube says a highlight can't play for this viewer (region-locked, blocked, removed),
@@ -388,6 +395,8 @@
     } else if (t.closest("[data-sound]")) {
       muted = !muted;
       document.querySelectorAll(".reel video").forEach(v => v.muted = muted);
+      document.querySelectorAll(".yt-holder iframe").forEach(f => ytCmd(f, muted ? "mute" : "unMute"));
+      try { sessionStorage.setItem("sd_sound", muted ? "0" : "1"); } catch (x) {}
       document.querySelectorAll("[data-sound]").forEach(b => b.textContent = muted ? "🔇" : "🔊");
     } else if (t.closest("[data-report]")) {
       const b = t.closest("[data-report]");

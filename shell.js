@@ -84,6 +84,12 @@
       (k === "post" ? '<span class="plus">+</span>' : I[k]) + "<span>" + label + "</span></a>").join("");
   document.body.appendChild(bar);
   document.body.classList.add("has-shell");
+  // load the next page the moment you start tapping a link, so pages open instantly
+  if (HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules") && !document.querySelector('script[type="speculationrules"]')) {
+    const sr = document.createElement("script"); sr.type = "speculationrules";
+    sr.textContent = JSON.stringify({ prerender: [{ where: { and: [{ href_matches: "/*" }, { not: { href_matches: "/admin.html" } }, { not: { href_matches: "/messages.html*" } }] }, eagerness: "moderate" }] });
+    document.head.appendChild(sr);
+  }
   // every page links to About / Privacy / Terms / Contact (pages without their own footer get a small one)
   if (!document.querySelector(".site-footer") && !["clips", "messages"].includes(page)) {
     const ft = document.createElement("footer"); ft.className = "site-footer";
