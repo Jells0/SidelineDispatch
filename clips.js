@@ -36,8 +36,10 @@
       '<div class="side">' + sideHTML("c:" + c.id) + "</div></div></div></section>";
   }
   // like / show-less / share
+  let ccount = {};   // clip key -> number of comments
   function sideHTML(key) {
-    return voteButtons(key) + '<button class="icon-btn" data-share title="Share">↗</button>';
+    return voteButtons(key) + '<button class="icon-btn vote" data-comments title="Comments">💬<small>' + fmt(ccount[key] || 0) + "</small></button>" +
+      '<button class="icon-btn" data-share title="Share">↗</button>';
   }
   const adReel = () => '<section class="reel reel-ad"><div class="reel-inner"><div class="ad-slot" data-ad-slot="infeed"></div></div></section>';
 
@@ -156,6 +158,8 @@
     ]);
     if (sb && !user) { const { data } = await sb.auth.getSession(); if (data.session) user = data.session.user; }
     await loadVotes();
+    if (sb) await sb.rpc("clip_comment_counts", { keys: fan.map(c => "c:" + c.id).concat(hl.map(h => "y:" + h.id)) })
+      .then(r => (r.data || []).forEach(x => ccount[x.clip_key] = Number(x.n)), () => {});
     fan.forEach(c => meta["c:" + c.id] = { league: c.league || "other", src: "@" + c.author, title: c.caption || "Clip by @" + c.author });
     hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel, title: h.title });
     const items = rank(fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
@@ -242,6 +246,7 @@
   $("feed").addEventListener("click", async e => {
     const t = e.target;
     if (t.closest("[data-vote]")) { castVote(t.closest("[data-vote]")); return; }
+    if (t.closest("[data-comments]")) { openComments(t.closest(".reel").dataset.key); return; }
     if (t.closest("[data-share]")) {
       const key = t.closest(".reel").dataset.key, m = meta[key] || {};
       if (window.SD && SD.openShare) SD.openShare({ kind: key[0] === "y" ? "yt" : "clip", ref: key.slice(2), title: m.title || "" });
@@ -262,6 +267,60 @@
       await sb.from("reports").insert({ clip_id: b.dataset.report });
     }
   });
+
+  // ---------- comments ----------
+  let cKey = null, myName2 = null;
+  const ago2 = iso => { const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000)); if (m < 1) return "now"; if (m < 60) return m + "m"; const h = Math.round(m / 60); if (h < 24) return h + "h"; const d = Math.round(h / 24); return d < 7 ? d + "d" : new Date(iso).toLocaleDateString([], { month: "short", day: "numeric" }); };
+  const avColor = n => (window.SD_avatarColor ? window.SD_avatarColor(n) : "#475569");
+  async function openComments(key) {
+    cKey = key;
+    let box = $("cm-sheet");
+    if (!box) {
+      box = document.createElement("div"); box.id = "cm-sheet"; box.className = "cm-wrap";
+      box.innerHTML = '<div class="cm-panel" role="dialog" aria-label="Comments"><div class="cm-head"><b id="cm-title">Comments</b><button class="cm-x" aria-label="Close">×</button></div>' +
+        '<div class="cm-list" id="cm-list"></div><div class="cm-foot" id="cm-foot"></div></div>';
+      document.body.appendChild(box);
+      box.addEventListener("click", async e => {
+        if (e.target === box || e.target.closest(".cm-x")) { box.hidden = true; return; }
+        const del = e.target.closest("[data-cdel]"), rep = e.target.closest("[data-crep]");
+        if (del) { const { error } = await sb.from("clip_comments").delete().eq("id", +del.dataset.cdel); if (!error) { ccount[cKey] = Math.max(0, (ccount[cKey] || 1) - 1); refreshCount(); loadComments(); } }
+        if (rep) { if (!user) return; const { error } = await sb.from("clip_comment_reports").insert({ comment_id: +rep.dataset.crep, user_id: user.id }); rep.textContent = error && error.code !== "23505" ? "Error" : "Reported"; rep.disabled = true; }
+      });
+    }
+    box.hidden = false;
+    $("cm-foot").innerHTML = user
+      ? '<input id="cm-in" maxlength="300" placeholder="Add a comment…" autocomplete="off"><button id="cm-send" disabled>Post</button>'
+      : '<div class="cm-note">Sign in to join the conversation. <a href="profile.html?next=' + encodeURIComponent("./#" + key) + '">Sign in</a></div>';
+    if (user) {
+      if (!myName2) { const p = await sb.from("profiles").select("username").eq("user_id", user.id).maybeSingle(); myName2 = p.data ? p.data.username : null; }
+      const inp = $("cm-in"), btn = $("cm-send");
+      inp.oninput = () => btn.disabled = !inp.value.trim();
+      const send = async () => {
+        const body = inp.value.trim(); if (!body) return;
+        btn.disabled = true;
+        const { error } = await sb.from("clip_comments").insert({ clip_key: cKey, user_id: user.id, author: myName2, body });
+        if (error) { toast(error.message); btn.disabled = false; return; }
+        inp.value = ""; ccount[cKey] = (ccount[cKey] || 0) + 1; refreshCount(); loadComments();
+      };
+      btn.onclick = send; inp.onkeydown = e => { if (e.key === "Enter") send(); };
+    }
+    loadComments();
+  }
+  function refreshCount() {
+    document.querySelectorAll('.reel[data-key="' + cKey + '"] [data-comments] small').forEach(s => s.textContent = fmt(ccount[cKey] || 0));
+    $("cm-title").textContent = (ccount[cKey] || 0) + (ccount[cKey] === 1 ? " comment" : " comments");
+  }
+  async function loadComments() {
+    const list = $("cm-list"); list.innerHTML = '<div class="cm-note">Loading…</div>';
+    const { data, error } = await sb.from("clip_comments").select("id,user_id,author,body,created_at").eq("clip_key", cKey).order("id", { ascending: false }).limit(100);
+    if (error) { list.innerHTML = '<div class="cm-note">Comments are coming soon.</div>'; return; }
+    ccount[cKey] = data.length >= (ccount[cKey] || 0) ? data.length : ccount[cKey]; refreshCount();
+    list.innerHTML = data.length ? data.map(c =>
+      '<div class="cm-row"><a class="avatar sm" href="profile.html?u=' + esc(c.author) + '" style="background:' + avColor(c.author) + ';text-decoration:none">' + esc(c.author[0].toUpperCase()) + "</a>" +
+      '<div class="cm-body"><div class="cm-meta"><a href="profile.html?u=' + esc(c.author) + '">@' + esc(c.author) + "</a> · " + ago2(c.created_at) + "</div><div>" + esc(c.body) + "</div>" +
+      '<div class="cm-acts">' + (user && c.user_id === user.id ? '<button data-cdel="' + c.id + '">Delete</button>' : (user ? '<button data-crep="' + c.id + '">Report</button>' : "")) + "</div></div></div>").join("")
+      : '<div class="cm-note">No comments yet. Start the conversation.</div>';
+  }
 
   // ---------- ads (same setup as homepage) ----------
   function fillAds() {
