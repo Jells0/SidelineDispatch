@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Stories &amp; Live Scores — Sideline Dispatch</title>
+<meta name="description" content="Live scores and the latest NFL, NBA, MLB, NHL, college football and Premier League headlines, updated around the clock.">
+<meta property="og:title" content="Sideline Dispatch">
+<meta property="og:description" content="Live scores and the day's sports headlines, all in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23d7263d'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>SD</text></svg>">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="./">
+      <span class="logo-mark">SD</span>
+      <span class="logo-text">Sideline<b>Dispatch</b></span>
+    </a>
+    <span class="updated" id="updated"></span>
+  </div>
+  <nav class="wrap tabs" id="tabs" aria-label="Leagues"></nav>
+</header>
+
+<section class="ticker-wrap" aria-label="Scores">
+  <div class="wrap"><div class="ticker" id="ticker"></div></div>
+</section>
+
+<div class="wrap"><div class="ad-slot ad-leaderboard" data-ad-slot="top"></div></div>
+
+<main class="wrap layout">
+  <section class="feed">
+    <h1 id="feed-title">Latest headlines</h1>
+    <ol class="headlines" id="headlines"></ol>
+  </section>
+  <aside class="sidebar">
+    <div class="ad-slot ad-box" data-ad-slot="sidebar"></div>
+    <div class="card">
+      <h2 id="games-title">Games today</h2>
+      <div id="games-list"></div>
+    </div>
+    <div class="ad-slot ad-box sticky" data-ad-slot="sidebar2"></div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>Sideline Dispatch</b> collects headlines from around the sports world and links to the original reporting. All stories belong to their publishers.</p>
+    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="about.html#contact">Contact</a></p>
+    <p class="muted">© <span id="year"></span> Sideline Dispatch</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
