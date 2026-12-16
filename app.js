@@ -52,7 +52,7 @@
   function renderHeadlines() {
     const words = (state.q || "").toLowerCase().split(/\s+/).filter(Boolean);
     const list = state.headlines.filter(h => (state.tab === "all" || h.league === state.tab) &&
-      words.every(w => (h.title + " " + h.source + " " + ((LG[h.league] || {}).name || "")).toLowerCase().includes(w))).slice(0, words.length ? 100 : 60);
+      words.every(w => (h.title + " " + h.source + " " + ((LG[h.league] || {}).name || "")).toLowerCase().includes(w))).slice(0, words.length ? 200 : 150);
     $("feed-title").textContent = words.length ? `Results for “${state.q.trim()}”` : state.tab === "all" ? "Latest headlines" : `Latest ${LG[state.tab].name} headlines`;
     if (!list.length) { $("headlines").innerHTML = `<li class="empty">${words.length ? "No headlines match that search." : "No headlines yet. Check back shortly."}</li>`; return; }
     const hl = t => { let s = esc(t); words.forEach(w => { s = s.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return s; };
@@ -121,13 +121,27 @@
     if (!r.ok) throw new Error(path);
     return r.json();
   }
+  // live news straight from ESPN in the visitor's browser, merged with the 30-minute feed
+  async function fetchLiveNews() {
+    const results = await Promise.allSettled(CFG.leagues.map(l =>
+      fetch(`https://site.api.espn.com/apis/site/v2/sports/${l.espn}/news?limit=25`).then(r => r.ok ? r.json() : Promise.reject())
+        .then(d => (d.articles || []).filter(a => a.headline && a.links && a.links.web && a.links.web.href && a.type !== "Media")
+          .map(a => ({ title: a.headline, link: a.links.web.href, source: "ESPN", published: a.published || a.lastModified, league: l.id })))));
+    return results.filter(r => r.status === "fulfilled").flatMap(r => r.value);
+  }
+  const normT = t => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").slice(0, 70);
   async function loadHeadlines() {
+    let feed = [], live = [];
     try {
       const d = await loadJSON("data/headlines.json");
-      state.headlines = d.items || [];
-      state.headlinesUpdated = d.updated;
-      $("updated").textContent = d.updated ? "Updated " + ago(d.updated) : "";
+      feed = d.items || [];
     } catch (e) {}
+    try { live = await fetchLiveNews(); } catch (e) {}
+    const seen = new Set(), merged = [];
+    live.concat(feed).forEach(h => { const k = normT(h.title); if (!seen.has(k)) { seen.add(k); merged.push(h); } });
+    merged.sort((a, b) => new Date(b.published) - new Date(a.published));
+    if (merged.length) state.headlines = merged;
+    $("updated").textContent = merged.length ? "Updated " + ago(new Date().toISOString()) : "";
     renderHeadlines();
   }
   async function loadScores() {
@@ -153,7 +167,7 @@
   fillAllAds();
   loadHeadlines();
   loadScores();
-  setInterval(loadHeadlines, 5 * 60 * 1000);              // new headlines every 5 min
+  setInterval(loadHeadlines, 2 * 60 * 1000);              // fresh headlines every 2 min
   setInterval(() => {                                       // scores: every 30s while games are live, else every 5 min
     const live = state.games.some(g => g.state === "in");
     if (live || Date.now() % (5 * 60 * 1000) < 30000) loadScores();

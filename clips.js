@@ -149,10 +149,93 @@
     store.set("sd_seen", seen);
   }
 
+  // ---------- the feed: endless, filterable, rendered a few clips at a time ----------
+  const GROUPS = [
+    ["all", "For You", null], ["nfl", "NFL", ["nfl"]], ["nba", "NBA", ["nba", "gleague"]], ["mlb", "MLB", ["mlb"]],
+    ["nhl", "NHL", ["nhl"]], ["soccer", "Soccer", ["epl", "mls", "bundesliga", "seriea"]], ["fight", "UFC & Boxing", ["ufc", "boxing"]],
+    ["wwe", "WWE", ["wwe"]], ["more", "Golf, Tennis & More", ["golf", "tennis", "nascar", "pbr"]], ["fans", "Fan Clips", ["@fans"]]
+  ];
+  let pool = [], queue = [], shownCount = 0, recent = [], group = "all";
+  try { group = localStorage.getItem("sd_clip_group") || "all"; } catch (e) {}
+  if (!GROUPS.some(g => g[0] === group)) group = "all";
+  const BATCH = 8;
+
+  function inGroup(it) {
+    const g = GROUPS.find(x => x[0] === group);
+    if (!g || !g[2]) return true;
+    if (g[2][0] === "@fans") return it.key[0] === "c";
+    return g[2].includes((meta[it.key] || {}).league);
+  }
+  function renderChips() {
+    let bar = $("clip-chips");
+    if (!bar) {
+      bar = document.createElement("nav"); bar.id = "clip-chips"; bar.className = "clip-chips"; bar.setAttribute("aria-label", "Sports");
+      $("feed").parentNode.insertBefore(bar, $("feed"));
+      bar.addEventListener("click", e => {
+        const b = e.target.closest("[data-g]"); if (!b) return;
+        group = b.dataset.g; try { localStorage.setItem("sd_clip_group", group); } catch (x) {}
+        renderChips(); startFeed(); $("feed").scrollTop = 0;
+      });
+    }
+    bar.innerHTML = GROUPS.map(g => '<button data-g="' + g[0] + '"' + (g[0] === group ? ' class="on" aria-pressed="true"' : "") + ">" + g[1] + "</button>").join("");
+  }
+
+  function refill() {
+    let candidates = rank(pool.filter(inGroup));
+    if (!candidates.length) return;
+    if (group === "all") {   // mix sports so one league never floods the feed (best-ranked first within each)
+      const by = new Map();
+      candidates.forEach(it => { const l = (meta[it.key] || {}).league || "other"; if (!by.has(l)) by.set(l, []); by.get(l).push(it); });
+      const lists = [...by.values()], mixed = [];
+      while (lists.some(l => l.length)) lists.forEach(l => { if (l.length) mixed.push(l.shift()); if (l.length && lists.length < 4) mixed.push(l.shift()); });
+      candidates = mixed;
+    }
+    const recentSet = new Set(recent.slice(-Math.min(recent.length, Math.floor(candidates.length / 2))));
+    const fresh = candidates.filter(it => !recentSet.has(it.key));
+    queue.push(...(fresh.length ? fresh : candidates));
+  }
+  function renderMore() {
+    if (queue.length < BATCH) refill();
+    const html = [];
+    for (let i = 0; i < BATCH && queue.length; i++) {
+      const it = queue.shift();
+      html.push(it.render()); recent.push(it.key); shownCount++;
+      if (shownCount % AD_EVERY === 0) html.push(adReel());
+    }
+    if (!html.length) return;
+    const feed = $("feed"), before = feed.children.length;
+    feed.insertAdjacentHTML("beforeend", html.join(""));
+    [...feed.children].slice(before).forEach(observeReel);
+    fillAds();
+    const reels = feed.querySelectorAll(".reel");
+    const trigger = reels[Math.max(0, reels.length - 3)];
+    if (trigger) moreIO.observe(trigger);
+  }
+  const moreIO = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { moreIO.unobserve(e.target); renderMore(); }
+  }), { root: $("feed"), threshold: 0.1 });
+
+  function startFeed(firstKey) {
+    queue = []; shownCount = 0;
+    $("feed").innerHTML = "";
+    refill();
+    if (firstKey) {
+      const at = queue.findIndex(it => it.key === firstKey);
+      const found = at >= 0 ? queue.splice(at, 1)[0] : pool.find(it => it.key === firstKey);
+      if (found) queue.unshift(found);
+    }
+    if (!queue.length) {
+      $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>No clips here yet</h2><p>' +
+        (group === "fans" ? "Be the first. Tap <b>+</b> to share something you filmed at a game." : "Check back soon, or pick another sport above.") + "</p></div></section>";
+      return;
+    }
+    renderMore();
+  }
+
   async function loadFeed() {
     const [fan, hl] = await Promise.all([
       sb ? sb.from("clips").select("id,path,caption,league,author,created_at")
-        .eq("status", "approved").order("created_at", { ascending: false }).limit(60)
+        .eq("status", "approved").order("created_at", { ascending: false }).limit(100)
         .then(r => r.data || [], () => []) : Promise.resolve([]),
       fetch("data/highlights.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).then(d => d.items || [], () => [])
     ]);
@@ -162,53 +245,57 @@
       .then(r => (r.data || []).forEach(x => ccount[x.clip_key] = Number(x.n)), () => {});
     fan.forEach(c => meta["c:" + c.id] = { league: c.league || "other", src: "@" + c.author, title: c.caption || "Clip by @" + c.author });
     hl.forEach(h => meta["y:" + h.id] = { league: h.league, src: h.channel, title: h.title });
-    const items = rank(fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
-      .concat(hl.map(h => ({ key: "y:" + h.id, ts: h.published, render: () => ytReel(h) }))));
+    pool = fan.map(c => ({ key: "c:" + c.id, ts: c.created_at, render: () => reelHTML(c) }))
+      .concat(hl.map(h => ({ key: "y:" + h.id, ts: h.published, render: () => ytReel(h) })));
+    renderChips();
     const want = decodeURIComponent(location.hash.slice(1));   // a clip opened from search or a shared link plays first
-    const at = items.findIndex(it => it.key === want);
-    if (at > 0) items.unshift(items.splice(at, 1)[0]);
-    if (!items.length) {
-      $("feed").innerHTML = '<section class="reel"><div class="reel-empty"><h2>No clips yet</h2><p>Be the first. Tap <b>+ Post a clip</b> to share something you filmed at a game.</p></div></section>';
-      return;
-    }
-    const out = [];
-    items.forEach((it, i) => { out.push(it.render()); if ((i + 1) % AD_EVERY === 0) out.push(adReel()); });
-    $("feed").innerHTML = out.join("");
-    fillAds();
-    watchVideos();
-    watchYouTube();
-    watchSeen();
+    startFeed(want);
   }
 
-  function watchSeen() {
-    const timers = new Map();
-    const io = new IntersectionObserver(entries => entries.forEach(e => {
-      const key = e.target.dataset.key;
-      if (e.isIntersecting) timers.set(key, setTimeout(() => markSeen(key), 3000));   // watched 3+ seconds
-      else clearTimeout(timers.get(key));
-    }), { root: $("feed"), threshold: 0.6 });
-    document.querySelectorAll(".reel[data-key]").forEach(s => io.observe(s));
-  }
+  // one set of watchers for every clip, including ones added as you scroll
+  const seenTimers = new Map();
+  const seenIO = new IntersectionObserver(entries => entries.forEach(e => {
+    const key = e.target.dataset.key;
+    if (e.isIntersecting) seenTimers.set(key, setTimeout(() => markSeen(key), 3000));   // watched 3+ seconds
+    else clearTimeout(seenTimers.get(key));
+  }), { root: $("feed"), threshold: 0.6 });
 
-  function watchYouTube() {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        const sec = e.target, id = sec.dataset.yt, holder = sec.querySelector(".yt-holder");
-        if (e.isIntersecting) {
-          if (!holder.querySelector("iframe")) holder.innerHTML =
-            '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id +
-            '&rel=0&modestbranding=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
-            '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
-          const f = holder.querySelector("iframe");
-          if (f) f.addEventListener("load", () => {   // ask YouTube to tell us if this video can't play here
-            try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
-          });
-        } else if (holder.querySelector("iframe")) {
-          holder.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="">';
-        }
-      });
-    }, { root: $("feed"), threshold: 0.6 });
-    document.querySelectorAll("[data-yt]").forEach(s => io.observe(s));
+  const ytIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      const sec = e.target, id = sec.dataset.yt, holder = sec.querySelector(".yt-holder");
+      if (e.isIntersecting) {
+        if (!holder.querySelector("iframe")) holder.innerHTML =
+          '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id +
+          '&rel=0&modestbranding=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
+          '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
+        const f = holder.querySelector("iframe");
+        if (f) f.addEventListener("load", () => {   // ask YouTube to tell us if this video can't play here
+          try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
+        });
+      } else if (holder.querySelector("iframe")) {
+        holder.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="">';
+      }
+    });
+  }, { root: $("feed"), threshold: 0.6 });
+
+  const vidIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) {
+        if (!v.src) v.src = v.dataset.src;
+        v.muted = muted;
+        v.play().then(() => v.parentElement.classList.remove("paused")).catch(() => {});
+      } else {
+        v.pause();
+      }
+    });
+  }, { root: $("feed"), threshold: 0.6 });
+
+  function observeReel(node) {
+    if (!node.classList || !node.classList.contains("reel")) return;
+    if (node.dataset.key) seenIO.observe(node);
+    if (node.dataset.yt) ytIO.observe(node);
+    const v = node.querySelector("video"); if (v) vidIO.observe(v);
   }
 
   // safety net: if YouTube says a highlight can't play for this viewer (region-locked, blocked, removed),
@@ -226,22 +313,6 @@
     sec.remove();
     if (nxt) nxt.scrollIntoView();
   });
-
-  function watchVideos() {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        const v = e.target;
-        if (e.isIntersecting) {
-          if (!v.src) v.src = v.dataset.src;
-          v.muted = muted;
-          v.play().then(() => v.parentElement.classList.remove("paused")).catch(() => {});
-        } else {
-          v.pause();
-        }
-      });
-    }, { root: $("feed"), threshold: 0.6 });
-    document.querySelectorAll(".reel video").forEach(v => io.observe(v));
-  }
 
   $("feed").addEventListener("click", async e => {
     const t = e.target;
