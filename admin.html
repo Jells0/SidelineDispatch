@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Review clips — Sideline Dispatch</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .item video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+  .item .body{padding:10px 12px;font-size:13.5px}
+  .item .actions{display:flex;gap:8px;margin-top:8px}
+  .item button{flex:1;border:0;border-radius:7px;padding:9px;font-weight:700;cursor:pointer;color:#fff}
+  .approve{background:#15803d}.reject{background:#b91c1c}
+  .flag{color:#b91c1c;font-weight:700}
+  .signin{max-width:360px}
+  .signin input{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;margin:6px 0 10px;font:inherit}
+  .signin button{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px;width:100%;font-weight:700;cursor:pointer}
+  h2{margin-top:28px}
+</style>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-row">
+  <a class="logo" href="./"><span class="logo-mark">SD</span><span class="logo-text">Sideline<b>Dispatch</b></span></a>
+  <span class="updated">Clip review</span>
+</div></header>
+<main class="wrap" style="padding:20px 16px 60px">
+  <div id="app"></div>
+</main>
+<script>
+(function () {
+  const CFG = window.SITE_CONFIG, app = document.getElementById("app");
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  if (!CFG.supabaseUrl || !CFG.supabaseAnonKey) { app.innerHTML = "<p>Supabase isn't connected yet. Add your keys to config.js.</p>"; return; }
+  const sb = supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  const url = p => sb.storage.from("clips").getPublicUrl(p).data.publicUrl;
+
+  function signInForm(note) {
+    app.innerHTML = '<form class="card signin" id="f"><h1 style="font-size:20px;margin-top:0">Admin sign in</h1>' +
+      (note ? '<p class="flag">' + esc(note) + "</p>" : "") +
+      '<input type="email" id="e" placeholder="Email" required autocomplete="email">' +
+      '<input type="password" id="p" placeholder="Password" required autocomplete="current-password">' +
+      "<button>Sign in</button></form>";
+    document.getElementById("f").onsubmit = async ev => {
+      ev.preventDefault();
+      const { error } = await sb.auth.signInWithPassword({ email: document.getElementById("e").value, password: document.getElementById("p").value });
+      if (error) signInForm(error.message); else load();
+    };
+  }
+
+  function card(c, reports) {
+    return '<div class="item" id="c-' + c.id + '"><video src="' + esc(url(c.path)) + '" controls muted playsinline preload="metadata"></video>' +
+      '<div class="body"><b>@' + esc(c.author) + "</b> · " + esc(c.league || "other") +
+      (reports ? ' · <span class="flag">⚑ ' + reports + " report" + (reports > 1 ? "s" : "") + "</span>" : "") +
+      "<div>" + esc(c.caption || "") + '</div><div class="muted" style="font-size:12px">' + new Date(c.created_at).toLocaleString() + "</div>" +
+      '<div class="actions">' + (c.status === "pending" ? '<button class="approve" data-a="approve" data-id="' + c.id + '">Approve</button>' : "") +
+      '<button class="reject" data-a="remove" data-id="' + c.id + '" data-path="' + esc(c.path) + '">' + (c.status === "pending" ? "Reject" : "Remove") + "</button></div></div></div>";
+  }
+
+  async function load() {
+    const { data: s } = await sb.auth.getSession();
+    if (!s.session) return signInForm();
+    const { data: isAdmin } = await sb.rpc("is_admin");
+    if (!isAdmin) { await sb.auth.signOut(); return signInForm("That account isn't an admin."); }
+    const [pending, reports] = await Promise.all([
+      sb.from("clips").select("*").eq("status", "pending").order("created_at"),
+      sb.from("reports").select("clip_id")
+    ]);
+    const counts = {};
+    (reports.data || []).forEach(r => counts[r.clip_id] = (counts[r.clip_id] || 0) + 1);
+    const flaggedIds = Object.keys(counts);
+    let flagged = [];
+    if (flaggedIds.length) {
+      const r = await sb.from("clips").select("*").in("id", flaggedIds).eq("status", "approved");
+      flagged = (r.data || []).sort((a, b) => counts[b.id] - counts[a.id]);
+    }
+    const p = pending.data || [];
+    app.innerHTML =
+      "<h1>Waiting for review (" + p.length + ")</h1>" +
+      (p.length ? '<div class="grid">' + p.map(c => card(c)).join("") + "</div>" : '<p class="muted">Nothing waiting. 🎉</p>') +
+      "<h2>Reported live clips (" + flagged.length + ")</h2>" +
+      (flagged.length ? '<div class="grid">' + flagged.map(c => card(c, counts[c.id])).join("") + "</div>" : '<p class="muted">No reports.</p>') +
+      '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p>';
+    document.getElementById("out").onclick = async () => { await sb.auth.signOut(); signInForm(); };
+  }
+
+  app.addEventListener("click", async e => {
+    const b = e.target.closest("button[data-a]");
+    if (!b) return;
+    b.disabled = true;
+    const id = b.dataset.id;
+    if (b.dataset.a === "approve") {
+      const { error } = await sb.from("clips").update({ status: "approved" }).eq("id", id);
+      if (error) { b.disabled = false; return alert(error.message); }
+    } else {
+      await sb.storage.from("clips").remove([b.dataset.path]);
+      const { error } = await sb.from("clips").delete().eq("id", id);
+      if (error) { b.disabled = false; return alert(error.message); }
+    }
+    document.getElementById("c-" + id).remove();
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>
