@@ -333,6 +333,7 @@
       f.dataset.ready = "1";
       try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
       if (sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
+      else prime(f);
     });
     holder.appendChild(f);
     return f;
@@ -348,6 +349,12 @@
   function forceMuted() {
     muted = true;   // this clip couldn't start with sound; the next touch turns it back on
     document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔇");
+  }
+  // Pre-buffer the next clip: start it silently off-screen for a split second, then rewind and hold it at the
+  // first frame. When you swipe to it, it's already loaded and starts instantly instead of buffering.
+  function prime(f) {
+    if (f._primed || f._priming) return;
+    f._priming = true; ytCmd(f, "mute"); ytCmd(f, "playVideo");
   }
   function ytUnload(sec) {
     const f = sec.querySelector(".yt-holder iframe"); if (f) f.remove();
@@ -371,11 +378,11 @@
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); }
+        if (f) { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); f._primed = true; f.classList.remove("on"); }
         if (!sec._near) ytUnload(sec);
       }
     });
-  }, { root: $("feed"), threshold: 0.6 });
+  }, { root: $("feed"), threshold: 0.5 });
   // fade the player in only once YouTube reports it's playing
   window.addEventListener("message", e => {
     if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
@@ -387,7 +394,11 @@
     if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
-    if (state === 1) { f.classList.add("on"); if (sec) { clearTimeout(sec._show); clearTimeout(sec._retry); } }
+    if (state === 1 && f._priming && sec && !sec.classList.contains("active")) {   // buffered: hold at the start
+      f._priming = false; f._primed = true; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); return;
+    }
+    if (state === 1 && f._priming) f._priming = false;
+    if (state === 1 && sec && sec.classList.contains("active")) { f.classList.add("on"); clearTimeout(sec._show); clearTimeout(sec._retry); }
     // Shorts restart by themselves instead of ending, so also catch the moment one wraps back to the start
     const info = d.info && typeof d.info === "object" ? d.info : {};
     if (info.duration) f._dur = info.duration;
