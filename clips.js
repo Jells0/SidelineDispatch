@@ -355,7 +355,20 @@
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
     if (state === 1) { f.classList.add("on"); if (sec) { clearTimeout(sec._show); clearTimeout(sec._retry); } }
-    if (state === 0 && sec && !sec._ended) { sec._ended = true; setTimeout(() => { sec._ended = false; }, 3000); advance(sec); }
+    // Shorts restart by themselves instead of ending, so also catch the moment one wraps back to the start
+    const info = d.info && typeof d.info === "object" ? d.info : {};
+    if (info.duration) f._dur = info.duration;
+    let done = state === 0;
+    if (typeof info.currentTime === "number") {
+      const t = info.currentTime, last = f._t || 0;
+      if (f._dur && last > f._dur * 0.75 && t < last - 2) done = true;   // looped
+      if (f._dur && t >= f._dur - 0.3) done = true;                      // reached the end
+      f._t = t;
+    }
+    if (done && sec && sec.classList.contains("active") && !sec._ended) {
+      sec._ended = true; setTimeout(() => { sec._ended = false; }, 3000);
+      ytCmd(f, "pauseVideo"); advance(sec);
+    }
   });
 
   const vidIO = new IntersectionObserver(entries => {
