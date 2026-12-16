@@ -190,14 +190,16 @@ YT_CHANNELS = {
     "nhl": ("NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
     "epl": ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
     "mls": ("MLS", "UCSZbXT5TLLW_i-5W8FZpFsg"),
-    "wnba": ("WNBA", "UCO9a_ryN_l7DIDS-VIt-zmw"),
-    "ncaa": ("NCAA", "UC0nOdMq78X8ifkIxnIoqfHQ"),
     "bundesliga": ("Bundesliga", "UC6UL29enLNe4mqwTfAyeNuw"),
     "seriea": ("Serie A", "UCBJeMCIeLQos7wacox4hmLQ"),
     "golf": ("PGA Tour", "UCKwGZZMrhNYKzucCtTPY2Nw"),
     "nascar": ("NASCAR", "UCuN9hYw2RpoAW8rZ3VK3isA"),
     # Also blocked from other websites: UEFA, LaLiga
+    # Not included by choice: WNBA, NCAA (mixes in women's sports)
 }
+# Clips feed is men's sports only: skip highlights whose titles point to women's sports
+WOMENS = re.compile(r"\bwomen'?s?\b|\bwomens\b|\bwnba\b|\bnwsl\b|\bwsl\b|\blpga\b|\bwta\b|\buswnt\b|"
+                    r"\blionesses\b|\bmatildas\b|\bgirls'?\b|\bladies\b|\bunrivaled\b|\bpwhl\b|\bwbb\b", re.I)
 HIGHLIGHTS_PER_LEAGUE = 15  # YouTube feeds list each channel's latest 15
 YT_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -218,18 +220,21 @@ def is_short(video_id):
 
 
 def video_ok_in_us(video_id):
-    """True if the video plays in the US and may be embedded on other sites; None if YouTube didn't say."""
+    """False only when YouTube clearly says the video can't play in the US or can't be embedded.
+    True when it clearly can. None when YouTube didn't say (e.g. it showed a bot check)."""
     try:
         page = get("https://www.youtube.com/watch?v=" + video_id + "&hl=en&gl=US", timeout=15).decode("utf-8", "ignore")
     except Exception:
         return None
-    status = re.search(r'"playabilityStatus":\{"status":"(\w+)"', page)
-    if not status:
-        return None
     countries = re.search(r'"availableCountries":\[([^\]]*)\]', page)
-    in_us = not countries or '"US"' in countries.group(1)
-    embeddable = '"playableInEmbed":true' in page
-    return status.group(1) == "OK" and in_us and embeddable
+    if countries and countries.group(1).strip() and '"US"' not in countries.group(1):
+        return False                                   # region-locked to other countries
+    status = re.search(r'"playabilityStatus":\{"status":"(\w+)"', page)
+    if status and status.group(1) == "OK":
+        return '"playableInEmbed":false' not in page   # plays, unless embedding is switched off
+    if status and status.group(1) == "ERROR":
+        return False                                   # removed or private
+    return True if countries else None                 # bot check etc.: trust the country list if we have it
 
 
 def parse_yt_feed(xml_bytes, league, channel, known, blocked):
@@ -238,7 +243,7 @@ def parse_yt_feed(xml_bytes, league, channel, known, blocked):
         vid = e.findtext("yt:videoId", namespaces=YT_NS)
         title = clean(e.findtext("a:title", namespaces=YT_NS))
         date = parse_date(e.findtext("a:published", namespaces=YT_NS))
-        if not vid or not title or not date or vid in blocked or BLOCK.search(title):
+        if not vid or not title or not date or vid in blocked or BLOCK.search(title) or WOMENS.search(title):
             continue
         if vid in known and known[vid].get("us_ok"):
             short = known[vid]["short"]
@@ -247,8 +252,7 @@ def parse_yt_feed(xml_bytes, league, channel, known, blocked):
             if ok is False:
                 blocked.add(vid)   # remembered so it isn't re-checked every run
                 continue
-            if ok is None:
-                continue           # couldn't confirm: leave it out this time, try again next run
+            # ok is None: YouTube didn't say. Include it; the site skips any clip that won't play for a viewer.
             short = is_short(vid)
         out.append({"id": vid, "title": title, "league": league, "channel": channel,
                     "published": date.isoformat(timespec="seconds"), "short": short, "us_ok": True})
@@ -262,7 +266,7 @@ def update_highlights():
     try:
         old = json.loads((DATA / "highlights.json").read_text())
         known = {h["id"]: h for h in old.get("items", [])}
-        blocked = set(old.get("blocked", []))
+        blocked = set(old.get("skipped", []))
     except Exception:
         pass
     items, ok = [], 0
@@ -280,7 +284,7 @@ def update_highlights():
     items.sort(key=lambda h: h["published"], reverse=True)
     (DATA / "highlights.json").write_text(json.dumps(
         {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items,
-         "blocked": sorted(blocked)[-2000:]}, indent=1))
+         "skipped": sorted(blocked)[-2000:]}, indent=1))
     print(f"highlights.json: {len(items)} videos ({len(blocked)} skipped as unavailable in the US or not embeddable)")
 
 if __name__ == "__main__":
