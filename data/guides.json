@@ -1,9 +1,27 @@
 [
  {
+  "slug": "soccer-cards-and-var-explained",
+  "title": "Yellow Cards, Red Cards and VAR: Soccer Discipline Explained",
+  "description": "What earns a yellow or a red, how suspensions work, and when the video assistant referee can step in. A plain-English guide for new soccer fans.",
+  "sport": "Soccer"
+ },
+ {
   "slug": "offside-rule-explained",
   "title": "The Offside Rule, Explained Without the Headache",
   "description": "Soccer's most argued-about rule in plain English: when a player is offside, when they aren't, and why VAR lines can be so close.",
   "sport": "Soccer"
+ },
+ {
+  "slug": "nba-play-in-tournament-explained",
+  "title": "The NBA Play-In Tournament, Explained",
+  "description": "How the teams that finish 7th through 10th in each conference fight for the last two playoff spots, and why it changes the end of the regular season.",
+  "sport": "NBA"
+ },
+ {
+  "slug": "football-penalties-explained",
+  "title": "The Most Common Football Penalties, Explained",
+  "description": "Holding, pass interference, false starts and offside: what each yellow flag means, how many yards it costs, and why some penalties change games more than others.",
+  "sport": "NFL"
  },
  {
   "slug": "tennis-scoring-explained",
@@ -24,6 +42,18 @@
   "sport": "NBA"
  },
  {
+  "slug": "how-nfl-playoffs-work",
+  "title": "How the NFL Playoffs Work: Seeds, Byes and the Road to the Super Bowl",
+  "description": "Fourteen teams, seven per conference, one bye each. Here's how NFL playoff seeding works, who gets home games, and how a team reaches the Super Bowl.",
+  "sport": "NFL"
+ },
+ {
+  "slug": "nfl-draft-explained",
+  "title": "How the NFL Draft Works",
+  "description": "Seven rounds, draft order, trades and compensatory picks: a beginner's guide to how NFL teams pick college players each spring.",
+  "sport": "NFL"
+ },
+ {
   "slug": "how-ufc-fights-are-scored",
   "title": "How UFC Fights Are Scored",
   "description": "The 10-point must system, what judges actually look for, how decisions are announced, and all the ways a fight can end before the scorecards.",
@@ -42,6 +72,18 @@
   "sport": "MLS"
  },
  {
+  "slug": "nfl-scoring-explained",
+  "title": "Football Scoring Explained: Touchdowns, Field Goals, Two-Point Tries and Safeties",
+  "description": "Why do football scores look like 27-20 and rarely 5-2? A quick, plain-English guide to every way to score in the NFL and how coaches decide what to go for.",
+  "sport": "NFL"
+ },
+ {
+  "slug": "fantasy-football-beginners-guide",
+  "title": "Fantasy Football for Beginners: How It Works and How to Draft",
+  "description": "New to fantasy football? Here's how leagues, rosters and scoring work, plus simple draft tips to help you build a competitive team in your first season.",
+  "sport": "NFL"
+ },
+ {
   "slug": "golf-scoring-terms",
   "title": "Birdies, Bogeys and Beyond: Golf Scoring Terms",
   "description": "Par, birdie, eagle, bogey and the rest, plus stroke play versus match play and how to read a tournament leaderboard.",
@@ -51,6 +93,12 @@
   "slug": "baseball-stats-explained",
   "title": "Baseball Stats Every Fan Should Know",
   "description": "AVG, OBP, SLG, OPS, ERA and WHIP explained in plain English, with what counts as good for each one.",
+  "sport": "MLB"
+ },
+ {
+  "slug": "baseball-pitches-explained",
+  "title": "Baseball Pitches Explained: Fastballs, Sliders, Curveballs and More",
+  "description": "Four-seamers, sinkers, sliders, curveballs, changeups and splitters: what each pitch does, how it moves, and how pitchers use them to get outs.",
   "sport": "MLB"
  },
  {
