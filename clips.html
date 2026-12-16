@@ -41,6 +41,12 @@
   .msg.err{color:#b91c1c}
   .msg.ok{color:#15803d}
   .row-between{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:13px}
+  .yt-holder{position:absolute;inset:0;background:#000}
+  .yt-holder img,.yt-holder iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+  .wide .yt-holder{top:50%;bottom:auto;transform:translateY(-50%);aspect-ratio:16/9;height:auto}
+  .reel .info{pointer-events:none}
+  .reel .info a{pointer-events:auto}
+  .yt-link{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:#fff;background:rgba(255,255,255,.18);padding:5px 10px;border-radius:999px;text-decoration:none}
 </style>
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
