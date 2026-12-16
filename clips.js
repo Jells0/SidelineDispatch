@@ -27,9 +27,23 @@
   const publicUrl = path => sb.storage.from("clips").getPublicUrl(path).data.publicUrl;
 
   // official league highlights (YouTube embeds, refreshed by the 30-minute updater)
-  // vertical thumbnail for Shorts (no black bars), falling back to the standard one
-  const ytThumb = (id, short) => '<img src="https://i.ytimg.com/vi/' + id + (short ? '/oar2.jpg' : '/hqdefault.jpg') +
-    '" alt="" decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=\'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg\'}">';
+  // Preview picture that matches exactly what the player will show, so nothing jumps when the video starts.
+  //  - normal vertical Short: vertical picture, filling the screen (same as the player)
+  //  - Short filmed square/sideways: shown letterboxed in the middle, and the player is sized the same way
+  //  - widescreen video: 16:9 picture with no black bars
+  const ytThumb = (id, short) => short
+    ? '<img src="https://i.ytimg.com/vi/' + id + '/oar2.jpg" alt="" decoding="async" onload="SDthumb(this)" onerror="SDthumb(this,1)">'
+    : '<img src="https://i.ytimg.com/vi/' + id + '/mqdefault.jpg" alt="" decoding="async">';
+  window.SDthumb = (img, failed) => {
+    const holder = img.closest(".yt-holder"); if (!holder) return;
+    if (failed) {   // no vertical picture: crop the vertical frame out of the standard one
+      if (img.dataset.f) return; img.dataset.f = 1;
+      holder.classList.add("crop43"); img.src = img.src.replace("oar2.jpg", "hqdefault.jpg"); return;
+    }
+    if (img.dataset.f) return;
+    const r = img.naturalWidth / img.naturalHeight;
+    if (r > 0.62) holder.classList.add("fit");   // not a 9:16 clip: letterbox picture and player alike
+  };
   function ytReel(h) {
     const id = esc(h.id);
     meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
