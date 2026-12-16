@@ -309,8 +309,10 @@
     let f = holder.querySelector("iframe");
     if (f) return f;
     f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1" +
-      "&controls=1&rel=0&modestbranding=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
+    // clean player: no control bar or annotations, loops forever (Shorts loop on their own; others via playlist)
+    const wide = sec.querySelector(".reel-inner.wide");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1" + (wide ? "&loop=1&playlist=" + id : "") +
+      "&controls=0&disablekb=1&iv_load_policy=3&fs=0&rel=0&modestbranding=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true; f.title = "Highlight";
     f.addEventListener("load", () => {   // subscribe to player events (ready, playing, errors)
