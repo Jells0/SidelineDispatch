@@ -180,7 +180,77 @@ def update_scores():
     print(f"scores.json: {len(games)} games")
 
 
+# ---------- official league highlights (YouTube channel feeds) ----------
+from urllib.request import build_opener, HTTPRedirectHandler
+
+YT_CHANNELS = {
+    "nba": ("NBA", "UCWJ2lWNubArHWmf3FIHbfcQ"),
+    "nfl": ("NFL", "UCDVYQ4Zhbm3S2dlz7P1GBDg"),
+    "mlb": ("MLB", "UCoLrcjPV5PbUrUyXq5mjc_A"),
+    "nhl": ("NHL", "UCqFMzb-4AUf6WAIbl132QKA"),
+    "epl": ("Premier League", "UCG5qGWdu8nIRZqJ_GgDwQ-w"),
+}
+HIGHLIGHTS_PER_LEAGUE = 8
+YT_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def is_short(video_id):
+    """YouTube serves /shorts/ID directly for Shorts and redirects for normal videos."""
+    try:
+        r = build_opener(_NoRedirect).open(
+            Request("https://www.youtube.com/shorts/" + video_id, headers={"User-Agent": UA}), timeout=10)
+        return r.status == 200
+    except Exception:
+        return False
+
+
+def parse_yt_feed(xml_bytes, league, channel, known):
+    out = []
+    for e in ET.fromstring(xml_bytes).findall("a:entry", YT_NS):
+        vid = e.findtext("yt:videoId", namespaces=YT_NS)
+        title = clean(e.findtext("a:title", namespaces=YT_NS))
+        date = parse_date(e.findtext("a:published", namespaces=YT_NS))
+        if not vid or not title or not date or BLOCK.search(title):
+            continue
+        short = known[vid]["short"] if vid in known else is_short(vid)
+        out.append({"id": vid, "title": title, "league": league, "channel": channel,
+                    "published": date.isoformat(timespec="seconds"), "short": short})
+        if len(out) >= HIGHLIGHTS_PER_LEAGUE:
+            break
+    return out
+
+
+def update_highlights():
+    known = {}
+    try:
+        known = {h["id"]: h for h in json.loads((DATA / "highlights.json").read_text()).get("items", [])}
+    except Exception:
+        pass
+    items, ok = [], 0
+    for league, (channel, cid) in YT_CHANNELS.items():
+        try:
+            got = parse_yt_feed(get("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid), league, channel, known)
+            items += got
+            ok += 1
+            print(f"  ok   highlights {league:6} {len(got)} videos")
+        except Exception as e:
+            print(f"  FAIL highlights {league}: {e}", file=sys.stderr)
+    if ok == 0:
+        print("All highlight feeds failed; keeping previous highlights.", file=sys.stderr)
+        return
+    items.sort(key=lambda h: h["published"], reverse=True)
+    (DATA / "highlights.json").write_text(json.dumps(
+        {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}, indent=1))
+    print(f"highlights.json: {len(items)} videos")
+
+
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
     update_headlines()
     update_scores()
+    update_highlights()
