@@ -14,11 +14,14 @@
   const publicUrl = path => sb.storage.from("clips").getPublicUrl(path).data.publicUrl;
 
   // official league highlights (YouTube embeds, refreshed by the 30-minute updater)
+  // vertical thumbnail for Shorts (no black bars), falling back to the standard one
+  const ytThumb = (id, short) => '<img src="https://i.ytimg.com/vi/' + id + (short ? '/oar2.jpg' : '/hqdefault.jpg') +
+    '" alt="" decoding="async" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=\'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg\'}">';
   function ytReel(h) {
     const id = esc(h.id);
     meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
     return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
-      '<div class="stage"><div class="yt-holder"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"></div></div>' +
+      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div></div>' +
       '<div class="bar"><div class="info"><div class="who">' + esc(h.channel) + ' <span class="verified" title="Official league channel">✓</span></div>' +
       '<div class="cap">' + esc(h.title) + '</div></div>' +
       '<div class="side">' + sideHTML("y:" + h.id) + "</div></div></div></section>";
@@ -275,23 +278,64 @@
     else clearTimeout(seenTimers.get(key));
   }), { root: $("feed"), threshold: 0.6 });
 
+  // Seamless swiping: the next clip's player loads (paused, hidden behind its thumbnail) before you reach it,
+  // starts the moment it snaps into view, and only fades in once the video is actually playing - no black flash.
+  const ytCmd = (f, func, args) => { try { f.contentWindow.postMessage(JSON.stringify({ event: "command", func: func, args: args || [] }), "*"); } catch (x) {} };
+  function ytLoad(sec) {
+    const holder = sec.querySelector(".yt-holder"), id = sec.dataset.yt;
+    let f = holder.querySelector("iframe");
+    if (f) return f;
+    f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1&loop=1&playlist=" + id +
+      "&controls=1&rel=0&modestbranding=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true; f.title = "Highlight";
+    f.addEventListener("load", () => {   // subscribe to player events (ready, playing, errors)
+      f.dataset.ready = "1";
+      try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
+      if (sec.classList.contains("active")) ytCmd(f, "playVideo");
+    });
+    holder.appendChild(f);
+    return f;
+  }
+  function ytUnload(sec) {
+    const f = sec.querySelector(".yt-holder iframe"); if (f) f.remove();
+  }
+  // load players one screen ahead and behind; drop ones far away to keep phones fast
+  const ytNearIO = new IntersectionObserver(entries => entries.forEach(e => {
+    e.target._near = e.isIntersecting;
+    if (e.isIntersecting) ytLoad(e.target); else if (!e.target.classList.contains("active")) ytUnload(e.target);
+  }), { root: $("feed"), rootMargin: "120% 0px 120% 0px", threshold: 0 });
   const ytIO = new IntersectionObserver(entries => {
     entries.forEach(e => {
-      const sec = e.target, id = sec.dataset.yt, holder = sec.querySelector(".yt-holder");
+      const sec = e.target;
       if (e.isIntersecting) {
-        if (!holder.querySelector("iframe")) holder.innerHTML =
-          '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id +
-          '&rel=0&modestbranding=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
-          '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Highlight"></iframe>';
-        const f = holder.querySelector("iframe");
-        if (f) f.addEventListener("load", () => {   // ask YouTube to tell us if this video can't play here
-          try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
-        });
-      } else if (holder.querySelector("iframe")) {
-        holder.innerHTML = '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="">';
+        sec.classList.add("active");
+        const f = ytLoad(sec);
+        if (f.dataset.ready) ytCmd(f, "playVideo");
+        clearTimeout(sec._show);
+        sec._show = setTimeout(() => f.classList.add("on"), 2500);   // fallback: show the player even if autoplay is blocked
+      } else {
+        sec.classList.remove("active");
+        clearTimeout(sec._show);
+        const f = sec.querySelector(".yt-holder iframe");
+        if (f) { ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); }
+        if (!sec._near) ytUnload(sec);
       }
     });
   }, { root: $("feed"), threshold: 0.6 });
+  // fade the player in only once YouTube reports it's playing
+  window.addEventListener("message", e => {
+    if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    let d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d) return;
+    const f = [...document.querySelectorAll(".yt-holder iframe")].find(x => x.contentWindow === e.source);
+    if (!f) return;
+    const sec = f.closest(".reel");
+    if (d.event === "onReady" && sec && sec.classList.contains("active")) ytCmd(f, "playVideo");
+    const st = d.info && d.info.playerState;
+    if (st === 1 || (d.event === "onStateChange" && d.info === 1)) { f.classList.add("on"); if (sec) clearTimeout(sec._show); }
+  });
 
   const vidIO = new IntersectionObserver(entries => {
     entries.forEach(e => {
@@ -309,7 +353,7 @@
   function observeReel(node) {
     if (!node.classList || !node.classList.contains("reel")) return;
     if (node.dataset.key) seenIO.observe(node);
-    if (node.dataset.yt) ytIO.observe(node);
+    if (node.dataset.yt) { ytIO.observe(node); ytNearIO.observe(node); }
     const v = node.querySelector("video"); if (v) vidIO.observe(v);
   }
 
