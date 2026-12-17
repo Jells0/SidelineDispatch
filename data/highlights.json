@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-17T19:18:52+00:00",
+ "updated": "2026-12-17T19:53:16+00:00",
  "items": [
+  {
+   "id": "kkrDpecSvb0",
+   "title": "Generational nickname.",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-17T19:46:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ArBjF2EPjLE",
+   "title": "TITLE: NFC Teams Better Than AFC Teams?",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-17T19:34:15+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "YpPo9We9K_s",
+   "title": "Which was your favorite? #ufcshorts",
+   "league": "ufc",
+   "channel": "UFC",
+   "published": "2026-12-17T19:29:53+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "_8JYIvntl84",
+   "title": "B:60 A Battle with the Blues",
+   "league": "nhl",
+   "channel": "Boston Bruins",
+   "published": "2026-12-17T19:26:00+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "H3foVWZl3jA",
+   "title": "A different kind of legacy \ud83e\udd85",
+   "league": "nfl",
+   "channel": "Las Vegas Raiders",
+   "published": "2026-12-17T19:19:03+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "LPhHowcPpJI",
    "title": "Prayers up for Bucky \ud83d\ude4f #nfl #thehandoff #carolinapanthers",
@@ -25,6 +70,15 @@
    "league": "nfl",
    "channel": "Carolina Panthers",
    "published": "2026-12-17T19:12:53+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "1rpeR5-RRkM",
+   "title": "Big time players make big time plays in big time games A Steelers Story premieres today at 7 PM ET",
+   "league": "nfl",
+   "channel": "Pittsburgh Steelers",
+   "published": "2026-12-17T19:08:54+00:00",
    "short": true,
    "us_ok": true
   },
@@ -57,7 +111,7 @@
   },
   {
    "id": "Phi5EqRL77Y",
-   "title": "\"I'm working towards that. That's the goal.\" \ud83d\ude24",
+   "title": "\"I'm working towards that. That's the goal.\" \ud83d\ude24 #NFLTplus",
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-17T18:48:25+00:00",
@@ -66,7 +120,7 @@
   },
   {
    "id": "4RGhj_rolMQ",
-   "title": "JSN reminds Russ of a Vikings legend \ud83d\udd25",
+   "title": "JSN reminds Russ of a Vikings legend \ud83d\udd25 #SetHut",
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-17T18:47:48+00:00",
@@ -75,7 +129,7 @@
   },
   {
    "id": "BWOLDoz4cZ0",
-   "title": "Russ brought up his high knees story \ud83d\ude2d",
+   "title": "Russ brought up his high knees story \ud83d\ude2d #NFLTplus",
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-17T18:47:01+00:00",
@@ -448,6 +502,15 @@
    "league": "nhl",
    "channel": "LA Kings",
    "published": "2026-12-17T16:45:36+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "q43zDHZVg-I",
+   "title": "Dialing it in ahead of Chicago \ud83d\udee0\ufe0f",
+   "league": "pbr",
+   "channel": "PBR",
+   "published": "2026-12-17T16:45:01+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10737,69 +10800,6 @@
    "published": "2026-12-12T15:07:26+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "vzDUe3o3Yc0",
-   "title": "Locked in, dialed, focused \ud83d\ude24",
-   "league": "nba",
-   "channel": "Chicago Bulls",
-   "published": "2026-12-12T14:00:06+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "KS3k4tquW68",
-   "title": "INCREDIBLE flop shot \ud83d\ude31",
-   "league": "golf",
-   "channel": "DP World Tour",
-   "published": "2026-12-12T13:00:34+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "lHk5CORQXG8",
-   "title": "I\u2019m not above you, I\u2019m not below you, I\u2019m right here with you \u2618\ufe0f #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-12T06:20:24+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "dxkCdayOj8M",
-   "title": "GET UP THERE P \ud83d\udc30 #shorts #boston #celtics",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-12T03:38:28+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "RIVcMPMhapE",
-   "title": "JT Poster \ud83e\udd2f #shorts #NBACup #celtics",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-12T02:35:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "vynNVjMWMDU",
-   "title": "All 7 Goals From Last Night's Win \ud83d\udca5\ud83d\udca5\ud83d\udca5\ud83d\udca5\ud83d\udca5\ud83d\udca5\ud83d\udca5",
-   "league": "nhl",
-   "channel": "Columbus Blue Jackets",
-   "published": "2026-12-12T02:31:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ornwVSAcASU",
-   "title": "what would you choose? \ud83d\udc05\ud83d\udc3c\ud83e\udd85",
-   "league": "nba",
-   "channel": "Sacramento Kings",
-   "published": "2026-12-12T02:31:41+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -11012,6 +11012,7 @@
   "6Y7x8VibxlY",
   "6biN6sXqAIc",
   "6cC60PY7z4E",
+  "6eWtXZ76GKA",
   "6eZAFgG_FKo",
   "6ecrKJLNxD4",
   "6ftyCHMniuA",
@@ -11124,6 +11125,7 @@
   "AZoj7d-nO1k",
   "A_iNEv0wFhc",
   "AbysXbPcabM",
+  "AdA-iiSYTLU",
   "Ae5T1tIxyz8",
   "Aeq1R-sTqRM",
   "AiUsOPJ9CxE",
@@ -11155,6 +11157,7 @@
   "Bc2wMwtQScs",
   "BhJqqTtbFdk",
   "BhQOruO8_5A",
+  "BjxEAK5R1H4",
   "Bkaf7_kloQs",
   "Bl1hZH410XU",
   "BnkRMwL7nvg",
@@ -11425,6 +11428,7 @@
   "M6DaP3ZTSCE",
   "M78q-Q_jO9k",
   "M9MOL33LvHI",
+  "M9lhk2pc-rU",
   "MAE2hcfw7fI",
   "MBTMYSsvC84",
   "MJp49KNkTC0",
@@ -11524,6 +11528,7 @@
   "Pmhmv4XWtb8",
   "PrFtbtIxI_g",
   "PtVSkxV_gtA",
+  "PtXhTyYM_0Y",
   "PtxpkYfSSTg",
   "PurchFFsLL8",
   "Py-mgpovXyY",
@@ -11797,6 +11802,7 @@
   "ZKykC7HoEec",
   "ZL-X9GXsyLw",
   "ZLgQTWBo1Ro",
+  "ZLyxUAqaWjw",
   "ZOcDwm_8AOY",
   "ZRQhq_6GTkc",
   "ZRnCoivx-N8",
@@ -11974,6 +11980,7 @@
   "e04-LfJsIm8",
   "e19_WG8n8J0",
   "e46ThGOoIBs",
+  "e6ykt-rePL0",
   "eAIxjgg6NUA",
   "eFtbmiOBAxA",
   "ePQqqrfod7Q",
@@ -12052,6 +12059,7 @@
   "ggC0R-MZUXg",
   "ghVez1Z1FHQ",
   "gio3rQnv6Gs",
+  "gm327JJzR8w",
   "gn4DnIgTSTs",
   "gpofZ1Ags5M",
   "gpzI4gpSBJE",
@@ -12397,6 +12405,7 @@
   "tWgei4B5gs8",
   "tWjzxqCR1Es",
   "tXFElw7QK78",
+  "t_GXPVhIX7I",
   "tcKYyWySlMM",
   "tfjVNrzNeXE",
   "tgmPTvuFDkk",
