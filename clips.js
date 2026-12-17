@@ -453,12 +453,17 @@
     // Shorts restart by themselves instead of ending, so also catch the moment one wraps back to the start
     const info = d.info && typeof d.info === "object" ? d.info : {};
     if (info.duration) f._dur = info.duration;
-    let done = state === 0;
+    let done = state === 0, atEnd = state === 0;
     if (typeof info.currentTime === "number") {
       const t = info.currentTime, last = f._t || 0;
       if (f._dur && last > f._dur * 0.75 && t < last - 2) done = true;   // looped
-      if (f._dur && t >= f._dur - 0.3) done = true;                      // reached the end
+      if (f._dur && t >= f._dur - 0.35) done = atEnd = true;             // reached the end
       f._t = t;
+    }
+    // every clip loops: if one reaches its end (instead of restarting by itself), send it back to the start
+    if (atEnd && !AUTO_ADVANCE && sec && sec.classList.contains("active") && !sec.classList.contains("held") && !f._looping) {
+      f._looping = true; setTimeout(() => { f._looping = false; }, 1500);
+      ytCmd(f, "seekTo", [0, true]); ytCmd(f, "playVideo");
     }
     if (done && sec && sec.classList.contains("active") && !sec._ended) {
       sec._ended = true; setTimeout(() => { sec._ended = false; }, 3000);
