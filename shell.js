@@ -78,6 +78,10 @@
   // store app (iPhone / Android): already installed, so hide every "Get the app" link
   const storeApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   if (storeApp) { document.documentElement.classList.add("store-app"); const st = document.createElement("style"); st.textContent = 'a[href$="app.html"]{display:none!important}'; document.head.appendChild(st); }
+  // iPhone app: no web ads until Google's in-app ad setup for iPhone is added (AdSense rules for apps)
+  if (storeApp && window.Capacitor.getPlatform && window.Capacitor.getPlatform() === "ios") {
+    const st2 = document.createElement("style"); st2.textContent = ".ad-slot,ins.adsbygoogle,.google-auto-placed{display:none!important}"; document.head.appendChild(st2);
+  }
   if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); window.__sdInstall = e; window.dispatchEvent(new Event("sd-installable")); });
 
