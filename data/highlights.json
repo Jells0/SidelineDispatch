@@ -1,12 +1,93 @@
 {
- "updated": "2026-12-17T17:16:09+00:00",
+ "updated": "2026-12-17T17:47:34+00:00",
  "items": [
+  {
+   "id": "ZTxE0utGQJY",
+   "title": "They understood the assignment! \ud83d\udc4f",
+   "league": "tennis",
+   "channel": "ATP Tour",
+   "published": "2026-12-17T17:43:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "37TDdsRGSmA",
+   "title": "DEVIN BOOKER.",
+   "league": "nba",
+   "channel": "Phoenix Suns",
+   "published": "2026-12-17T17:38:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "cfQCZI_n9l4",
+   "title": "fun to watch 10 work \ud83e\udd1d",
+   "league": "nfl",
+   "channel": "Los Angeles Chargers",
+   "published": "2026-12-17T17:33:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "WeysjJLuR98",
+   "title": "Behind-the-scenes: How the guys get geared up for Sundays #BTS #detroitlions #gear",
+   "league": "nfl",
+   "channel": "Detroit Lions",
+   "published": "2026-12-17T17:30:12+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "U14kmeS0w2k",
+   "title": "Blame it on the tennis balls #nfl #football #bengals #chiefs #jamarrchase #kansascity #cincinnati",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-17T17:12:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wtqPMChDc8w",
+   "title": "A Moment They'll Never Forget \ud83e\udd79",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-17T17:12:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "CmSpPC0xPsM",
+   "title": "A balancing act.",
+   "league": "nfl",
+   "channel": "Cincinnati Bengals",
+   "published": "2026-12-17T17:07:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "NLydW5TngZU",
+   "title": "and that's for Terry \ud83e\udee3\ud83e\udd79 #NFL #football",
+   "league": "nfl",
+   "channel": "Washington Commanders",
+   "published": "2026-12-17T17:05:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "54zxaIA1Nr4",
    "title": "No. 5: \"NASCAR raced a full weekend on Naval Base Coronado near San Diego. Cool factor: 1,000/10.\"",
    "league": "nascar",
    "channel": "NASCAR on FOX",
    "published": "2026-12-17T17:04:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "0lgV5TzMnWc",
+   "title": "Why Cam Heyward is still an IMPACT PLAYER for the Steelers \ud83c\udfc8",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-17T17:00:38+00:00",
    "short": true,
    "us_ok": true
   },
@@ -3404,19 +3485,19 @@
    "us_ok": true
   },
   {
-   "id": "9wLqthnJKuY",
-   "title": "It runs in the family for Easton \ud83e\udd4e",
+   "id": "MVP9V8YQmCI",
+   "title": "Jacob Rodriguez on the move \ud83d\udca8",
    "league": "nfl",
-   "channel": "Cleveland Browns",
+   "channel": "Miami Dolphins",
    "published": "2026-12-16T19:00:21+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "MVP9V8YQmCI",
-   "title": "Jacob Rodriguez on the move \ud83d\udca8",
+   "id": "9wLqthnJKuY",
+   "title": "It runs in the family for Easton \ud83e\udd4e",
    "league": "nfl",
-   "channel": "Miami Dolphins",
+   "channel": "Cleveland Browns",
    "published": "2026-12-16T19:00:21+00:00",
    "short": true,
    "us_ok": true
@@ -10719,87 +10800,6 @@
    "published": "2026-12-11T02:13:26+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "8TPX58Bl3Uo",
-   "title": "CUE THE CENA MUSIC #nba #trailblazers #basketball #deniavdija #johncena",
-   "league": "nba",
-   "channel": "Portland Trail Blazers",
-   "published": "2026-12-11T02:13:19+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "b49nbeK0Vp4",
-   "title": "The Box and 12 struck #nba #trailblazers #basketball #highlights",
-   "league": "nba",
-   "channel": "Portland Trail Blazers",
-   "published": "2026-12-11T01:44:17+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "4Wr1CKoyHIA",
-   "title": "Viggo Bj\u00f6rck behind-the-back assist \ud83d\ude33",
-   "league": "nhl",
-   "channel": "Winnipeg Jets",
-   "published": "2026-12-11T01:38:46+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "H0bBdW9zWEE",
-   "title": "Sennecke Snipes One Home from the Wing",
-   "league": "nhl",
-   "channel": "Anaheim Ducks",
-   "published": "2026-12-11T01:14:15+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "QmcI-L2Q3TY",
-   "title": "two legends. #sixers #76ers #NBA",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-11T00:56:24+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "-mV3JMKga1c",
-   "title": "big fella with the two hand jam! #sixers #76ers #shorts",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-11T00:45:55+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "sWtNxcLIcf4",
-   "title": "QB VJ \u27a1\ufe0f WR LBJ #sixers #76ers",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-11T00:43:27+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "6kRUfVlE0dc",
-   "title": "BTS: Lakers Media Day Bloopers \ud83e\udd23 #nba",
-   "league": "nba",
-   "channel": "Los Angeles Lakers",
-   "published": "2026-12-10T23:33:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "i1mUUumrD0I",
-   "title": "We take snacks very seriously #shorts",
-   "league": "nfl",
-   "channel": "Philadelphia Eagles",
-   "published": "2026-12-10T23:00:08+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -10963,6 +10963,7 @@
   "4ujUJ7CcLZ4",
   "4xdEvridCQA",
   "4zK-bwkZaF0",
+  "5-ZQ0MYSHrw",
   "51DE5oSdOug",
   "557tHDbx65g",
   "55Gr1uoR-ng",
@@ -11041,6 +11042,7 @@
   "7heqUKj28Do",
   "7i8B_Js5VRw",
   "7oH-vLbRSxQ",
+  "7tH4M78gIuM",
   "7ukvYGf5Mrg",
   "7x0jkWpcHr0",
   "80XEDc2mxro",
@@ -11280,6 +11282,7 @@
   "GVC-l24zL-c",
   "G_--CK3DhRI",
   "G_4AszRg4rA",
+  "GciRepPEz6I",
   "GjCGT60eosc",
   "GpXqLxN686s",
   "Gps_MLEXdtQ",
@@ -11461,6 +11464,7 @@
   "O3k05d9fu0A",
   "OCr5cupg7jA",
   "OEEFUb7i5vU",
+  "OGafZ2iJuzY",
   "OKUxpYTqn_o",
   "OOCVfu82rWk",
   "OXC-sOcZkY4",
@@ -11472,6 +11476,7 @@
   "OkjnD8cLlfY",
   "OlmPqM5pL4g",
   "OrDNeHSjPrI",
+  "Orgix5Y1wdg",
   "OspoGMHV1ZE",
   "Ov0KE9pH-3A",
   "OwUu1Ay2ZEA",
@@ -11504,6 +11509,7 @@
   "PiKumcT8q2E",
   "Pj2UvjqclWA",
   "Pj5QpHs25B4",
+  "PlEuDqbqouA",
   "Pmhmv4XWtb8",
   "PrFtbtIxI_g",
   "PtVSkxV_gtA",
@@ -11638,6 +11644,7 @@
   "UQ8v9Av-KHY",
   "USKejJlSNGk",
   "UTs4_z0ncM4",
+  "UW6dSdNvQ6s",
   "U_VFY3XE1DQ",
   "UbsYiCbhgYQ",
   "UdUMrD1Nxg4",
@@ -11668,6 +11675,7 @@
   "VYr6C6OWNA0",
   "VZyQb9inKLw",
   "Vb0PTjl4zo4",
+  "VbFO4IFue-8",
   "Vdp0PWfLuSk",
   "VhaHkmbHTSo",
   "ViH4uXl4abQ",
@@ -11701,6 +11709,7 @@
   "WgR_1N7Wfjo",
   "WkkT6xBM8v4",
   "Wkya1qXh9vU",
+  "WmMx0irATJo",
   "Wr6h7VPL21Y",
   "WrCX-bD7oWw",
   "WrTxMllHUf4",
@@ -11789,6 +11798,7 @@
   "ZxxFxHSyQ28",
   "Zy0aNVqrtyo",
   "Zyqgo4IQzho",
+  "ZzpuiyK4XZ0",
   "_2qZqcXSGis",
   "_95G6hbH3D0",
   "_AKIcQT8Xa4",
