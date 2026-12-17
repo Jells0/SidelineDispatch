@@ -20,7 +20,7 @@
       '<label for="a-email">Email</label><input id="a-email" type="email" required autocomplete="email">' +
       '<label for="a-pass">Password</label><input id="a-pass" type="password" required minlength="8" autocomplete="' + (up ? "new-password" : "current-password") + '">' +
       '<button class="b red" type="submit">' + (up ? "Create account" : "Sign in") + '</button><div class="msg' + (note ? " err" : "") + '" id="a-msg">' + (note || "") + "</div>" +
-      (up ? '<p class="muted" style="font-size:12.5px;margin-top:12px">By joining you agree to our <a href="terms.html">rules</a> and <a href="privacy.html">privacy policy</a>. You must be 13 or older.</p>' : "") +
+      (up ? '<p class="muted" style="font-size:12.5px;margin-top:12px">By joining you agree to our <a href="terms.html">terms and community rules</a> and <a href="privacy.html">privacy policy</a>. There\'s no tolerance for objectionable content or abusive users. You must be 13 or older.</p>' : "") +
       '<div class="switch">' + (up ? 'Already have an account? <button type="button" id="sw">Sign in</button>' : 'New here? <button type="button" id="sw">Create an account</button>') + "</div></form>";
     $("sw").onclick = () => authForm(up ? "in" : "up");
     $("af").onsubmit = async e => {
@@ -73,7 +73,8 @@
       (own ? '<button class="b" id="edit-btn">Edit profile</button><a class="b" href="messages.html">Messages</a><a class="b" href="groups.html?tab=mine">Groups</a><a class="b dark" href="./">Post a clip</a><a class="b" href="community.html">Post a take</a>' +
         (isAdmin ? '<a class="b" href="admin.html">Admin</a>' : "") + '<button class="b" id="settings-btn">⚙ Settings</button>'
         : (me ? '<button class="b ' + (following ? "" : "red") + '" id="follow">' + (following ? "Following" : "Follow") + "</button>" +
-                '<a class="b" href="messages.html?to=' + encodeURIComponent(p.username) + '">Message</a>' 
+                '<a class="b" href="messages.html?to=' + encodeURIComponent(p.username) + '">Message</a>' +
+                '<button class="b" id="more-btn" aria-label="More options">⋯</button>' 
               : '<a class="b red" href="profile.html?next=' + encodeURIComponent("profile.html?u=" + p.username) + '">Sign in to follow</a>')) +
       "</div></div>" +
       '<nav class="tabs2"><button class="on" data-t="takes">Takes</button><button data-t="clips">Clips</button>' + (own ? '<button data-t="liked">Liked</button>' : "") + "</nav></section>" +
@@ -111,6 +112,38 @@
         $("e-dm").value = (r.data && r.data.dm_policy) || "following";
         $("edit").hidden = false;
       };
+    }
+    const mb = $("more-btn");
+    const blockedNow = () => window.SD_blocks && SD_blocks.has(p.username);
+    if (mb) mb.onclick = () => {
+      document.querySelectorAll(".sp-wrap").forEach(x => x.remove());
+      const w = document.createElement("div"); w.className = "sp-wrap";
+      const bl = blockedNow();
+      w.innerHTML = '<div class="sp-sheet" role="dialog" aria-label="Options"><div class="sp-head"><b>@' + esc(p.username) + '</b><button class="sp-x" aria-label="Close">×</button></div><div class="set-list">' +
+        '<button data-o="block" class="danger">' + (bl ? "Unblock @" : "🚫 Block @") + esc(p.username) + '<span class="sub">' + (bl ? "See their posts again" : "Hide everything they post and stop their messages") + "</span></button>" +
+        '<button data-o="report">⚑ Report @' + esc(p.username) + '<span class="sub">Abuse, spam, impersonation or anything against the rules</span></button></div></div>';
+      document.body.appendChild(w);
+      w.addEventListener("click", async e => {
+        if (e.target === w || e.target.closest(".sp-x")) return w.remove();
+        const b = e.target.closest("button[data-o]"); if (!b) return;
+        if (b.dataset.o === "block") {
+          if (!bl && !confirm("Block @" + p.username + "? Their takes, comments, posts and clips will be hidden for you, and they won't be able to message you.")) return;
+          const ok = bl ? await SD_blocks.unblock(p.user_id, p.username) : await SD_blocks.block(p.user_id, p.username);
+          w.remove(); SD.toast(ok ? (bl ? "Unblocked" : "Blocked. You won't see their posts.") : "Couldn't do that. Try again.");
+          if (ok) showProfile(p.username);
+        } else {
+          const why = prompt("What's wrong with @" + p.username + "'s account? (abuse, spam, impersonation…)", "");
+          if (why === null) return;
+          const r = await SD_blocks.report("user", p.user_id, p.user_id, why.slice(0, 500));
+          w.remove(); SD.toast(r === "ok" ? "Thanks. Our team reviews reports within 24 hours." : "Couldn't send. Try again.");
+        }
+      });
+    };
+    if (!own && blockedNow()) {
+      $("list").innerHTML = '<div class="empty">You blocked @' + esc(p.username) + '. Their posts are hidden.<br><br><button class="b" id="unb">Unblock</button></div>';
+      $("unb").onclick = async () => { if (await SD_blocks.unblock(p.user_id, p.username)) showProfile(p.username); };
+      document.querySelector(".tabs2").hidden = true;
+      return;
     }
     const fb = $("follow");
     if (fb) fb.onclick = async () => {

@@ -299,7 +299,7 @@
     const [fan, hl] = await Promise.all([
       sb ? sb.from("clips").select("id,path,caption,league,author,created_at")
         .eq("status", "approved").order("created_at", { ascending: false }).limit(100)
-        .then(r => r.data || [], () => []) : Promise.resolve([]),
+        .then(r => (r.data || []).filter(c => !(window.SD_isBlocked && SD_isBlocked(c.author))), () => []) : Promise.resolve([]),
       fetch("data/highlights.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).then(d => d.items || [], () => [])
     ]);
     if (sb && !user) { const { data } = await sb.auth.getSession(); if (data.session) user = data.session.user; }

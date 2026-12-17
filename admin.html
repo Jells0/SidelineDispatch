@@ -99,12 +99,42 @@
       '<h2>Reported takes</h2><div id="takes-mod"><p class="muted">Loading…</p></div>' +
       '<h2>Reported group posts</h2><div id="gp-mod"><p class="muted">Loading…</p></div>' +
       '<h2>Reported messages</h2><div id="msg-mod"><p class="muted">Loading…</p></div>' +
+      '<h2>Reported clip comments</h2><div id="cc-mod"><p class="muted">Loading…</p></div>' +
+      '<h2>Reported &amp; blocked accounts</h2><div id="acct-mod"><p class="muted">Loading…</p></div>' +
       '<p style="margin-top:30px"><button id="out" class="link-btn" style="background:none;border:0;color:var(--red);cursor:pointer;text-decoration:underline">Sign out</button></p></div>';
     if (location.hash === "#inbox") showTab("feedback");
     loadFeedback();
     document.getElementById("out").onclick = async () => { await sb.auth.signOut(); signInForm(); };
-    loadTakeReports(); loadGroupReports(); loadMsgReports();
+    loadTakeReports(); loadGroupReports(); loadMsgReports(); loadCommentReports(); loadAccountReports();
   }
+
+  // ---------- reported clip comments + reported/blocked accounts (store safety rules: act within 24 hours) ----------
+  async function loadCommentReports() {
+    const box = document.getElementById("cc-mod");
+    const { data, error } = await sb.rpc("admin_comment_reports");
+    if (error) { box.innerHTML = '<p class="muted">Couldn\'t load: ' + esc(error.message) + "</p>"; return; }
+    if (!data || !data.length) { box.innerHTML = '<p class="muted">No reported comments.</p>'; return; }
+    box.innerHTML = data.map(c => '<div class="item" style="margin-bottom:10px" id="cc-' + c.comment_id + '"><div class="body"><b>@' + esc(c.author) + '</b> · <span class="flag">⚑ ' + c.reports + '</span>' +
+      '<div style="margin:6px 0;white-space:pre-wrap">' + esc(c.body) + '</div><div class="actions"><a class="approve" style="text-decoration:none" href="./#' + esc(c.clip_key) + '">View clip</a><button class="approve" data-cc="keep" data-id="' + c.comment_id + '">Keep</button><button class="reject" data-cc="delete" data-id="' + c.comment_id + '">Delete</button></div></div></div>').join("");
+  }
+  async function loadAccountReports() {
+    const box = document.getElementById("acct-mod");
+    const { data, error } = await sb.rpc("admin_user_reports");
+    if (error) { box.innerHTML = '<p class="muted">Couldn\'t load: ' + esc(error.message) + "</p>"; return; }
+    if (!data || !data.length) { box.innerHTML = '<p class="muted">No reported or blocked accounts.</p>'; return; }
+    box.innerHTML = data.map(r => '<div class="item" style="margin-bottom:10px" id="ar-' + r.id + '"><div class="body">' + (r.kind === "block" ? "🚫 Blocked: " : "⚑ Reported: ") +
+      '<a href="profile.html?u=' + esc(r.username || "") + '"><b>@' + esc(r.username || "deleted") + "</b></a> by @" + esc(r.reporter || "?") + " · " + new Date(r.created_at).toLocaleString() +
+      (r.reason && r.kind !== "block" ? '<div style="margin:6px 0;white-space:pre-wrap">' + esc(r.reason) + "</div>" : "") +
+      '<div class="actions"><button class="approve" data-ar="done" data-id="' + r.id + '">Mark reviewed</button></div></div></div>').join("");
+  }
+  app.addEventListener("click", async e => {
+    const b = e.target.closest("button[data-cc],button[data-ar]"); if (!b) return;
+    b.disabled = true; const id = Number(b.dataset.id); let res;
+    if (b.dataset.cc) res = await sb.rpc("admin_comment_action", { cid: id, act: b.dataset.cc });
+    else res = await sb.from("content_reports").delete().eq("id", id);
+    if (res.error) { b.disabled = false; return alert(res.error.message); }
+    document.getElementById((b.dataset.cc ? "cc-" : "ar-") + id).remove();
+  });
 
   // ---------- Feedback inbox (separate from clip approvals) ----------
   let fbFilter = "open", fbRows = [];

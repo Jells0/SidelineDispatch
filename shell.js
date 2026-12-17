@@ -75,6 +75,9 @@
   if (ati) ati.href = "/apple-touch-icon.png"; else addHead("link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png" });
   const inApp = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
   if (inApp) document.documentElement.classList.add("in-app");
+  // store app (iPhone / Android): already installed, so hide every "Get the app" link
+  const storeApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+  if (storeApp) { document.documentElement.classList.add("store-app"); const st = document.createElement("style"); st.textContent = 'a[href$="app.html"]{display:none!important}'; document.head.appendChild(st); }
   if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); window.__sdInstall = e; window.dispatchEvent(new Event("sd-installable")); });
 
@@ -215,6 +218,62 @@
   window.SD_feedback = { open: openFeedback };
   window.SD_user = username;
   window.SD_ensureClient = ensureClient;
+
+  // ---------- Blocking: a blocked fan's takes, comments, posts and clips disappear everywhere for you ----------
+  (function () {
+    const lc = x => String(x || "").toLowerCase();
+    let set; try { set = new Set(JSON.parse(localStorage.getItem("sd_blocked") || "[]")); } catch (e) { set = new Set(); }
+    const save = () => { try { localStorage.setItem("sd_blocked", JSON.stringify([...set])); } catch (e) {} };
+    window.SD_isBlocked = u => set.has(lc(u));
+    const BOX = ".take, .cm-row, .post, .grow-row";
+    function sweep() {
+      document.querySelectorAll('a[href*="profile.html?u="]').forEach(a => {
+        let u = null; try { u = new URL(a.getAttribute("href"), location.href).searchParams.get("u"); } catch (e) {}
+        const box = a.closest(BOX); if (!box) return;
+        const hide = set.has(lc(u));
+        if (hide) { box.style.display = "none"; box.dataset.sdBlocked = "1"; }
+        else if (box.dataset.sdBlocked) { box.style.display = ""; delete box.dataset.sdBlocked; }
+      });
+    }
+    let t = 0; const soon = () => { clearTimeout(t); t = setTimeout(sweep, 60); };
+    const start = () => { sweep(); new MutationObserver(soon).observe(document.body, { childList: true, subtree: true }); };
+    if (document.body) start(); else document.addEventListener("DOMContentLoaded", start);
+    async function me(c) { try { const { data } = await c.auth.getSession(); return data.session ? data.session.user : null; } catch (e) { return null; } }
+    async function sync() {
+      const c = await ensureClient(); if (!c) return;
+      const u = await me(c);
+      if (!u) { if (set.size) { set = new Set(); save(); sweep(); } return; }
+      const { data: b, error } = await c.from("blocks").select("blocked").eq("blocker", u.id);
+      if (error) return;
+      const ids = (b || []).map(x => x.blocked);
+      const names = ids.length ? ((await c.from("profiles").select("username").in("user_id", ids)).data || []).map(x => lc(x.username)) : [];
+      set = new Set(names); save(); sweep();
+    }
+    window.SD_blocks = {
+      has: u => set.has(lc(u)),
+      async block(uid, uname) {
+        const c = await ensureClient(), u = c && await me(c); if (!u) return false;
+        const { error } = await c.from("blocks").insert({ blocker: u.id, blocked: uid });
+        if (error && error.code !== "23505") return false;
+        set.add(lc(uname)); save(); sweep();
+        c.from("content_reports").insert({ kind: "block", ref: String(uid), reported_user: uid, reporter: u.id, reason: "blocked" }).then(() => {}, () => {});
+        return true;
+      },
+      async unblock(uid, uname) {
+        const c = await ensureClient(), u = c && await me(c); if (!u) return false;
+        const { error } = await c.from("blocks").delete().eq("blocker", u.id).eq("blocked", uid);
+        if (error) return false;
+        set.delete(lc(uname)); save(); sweep(); return true;
+      },
+      async report(kind, ref, reportedUser, reason) {
+        const c = await ensureClient(), u = c && await me(c); if (!u) return "signin";
+        const { error } = await c.from("content_reports").insert({ kind, ref: String(ref), reported_user: reportedUser || null, reporter: u.id, reason: reason || null });
+        return error && error.code !== "23505" ? "error" : "ok";
+      },
+      sync
+    };
+    window.addEventListener("load", () => setTimeout(sync, 400));
+  })();
 
   // ---------- Alerts (score alerts, replies, messages): the sheet lives in push.js, loaded when needed ----------
   let pushLoad = null;
