@@ -13,6 +13,9 @@ on:
     branches: [main]
     paths: ["mobile/**", ".github/workflows/app-android.yml"]
 
+permissions:
+  contents: write
+
 jobs:
   android:
     runs-on: ubuntu-latest
@@ -62,6 +65,15 @@ jobs:
           name: sideline-dispatch-android-alpha
           path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
+
+      - name: Share the test app as a phone download link
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk sideline-dispatch-alpha.apk
+          gh release view android-alpha >/dev/null 2>&1 || gh release create android-alpha --prerelease --title "Sideline Dispatch - Android alpha" --notes "Test app for Android phones. Tap sideline-dispatch-alpha.apk to download, then open it to install."
+          gh release upload android-alpha sideline-dispatch-alpha.apk --clobber
 
       - name: Build the Google Play bundle
         if: env.SIGN != ''
