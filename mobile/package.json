@@ -1,0 +1,22 @@
+{
+  "name": "sideline-dispatch-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sideline Dispatch store app (alpha). Wraps sidelinedispatch.com with native features.",
+  "scripts": {
+    "assets": "capacitor-assets generate --iconBackgroundColor '#1F7A3E' --splashBackgroundColor '#0b1f3a'"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/app": "9.0.2",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0",
+    "@capacitor/push-notifications": "9.0.2",
+    "@capacitor/splash-screen": "9.0.2",
+    "@capacitor/status-bar": "9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "9.2.0"
+  }
+}

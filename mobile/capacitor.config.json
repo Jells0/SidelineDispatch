@@ -1,0 +1,23 @@
+{
+  "appId": "com.sidelinedispatch.app",
+  "appName": "Sideline Dispatch",
+  "webDir": "www",
+  "server": {
+    "url": "https://sidelinedispatch.com/?source=app",
+    "errorPath": "index.html",
+    "allowNavigation": ["sidelinedispatch.com", "*.sidelinedispatch.com", "*.supabase.co", "*.youtube-nocookie.com", "*.youtube.com", "*.ytimg.com"]
+  },
+  "ios": {
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#0b1f3a", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0b1f3a", "overlaysWebView": false },
+    "PushNotifications": { "presentationOptions": ["badge", "sound", "alert"] }
+  }
+}
