@@ -36,6 +36,10 @@ jobs:
           npx cap add android
           npx capacitor-assets generate --android --iconBackgroundColor '#1F7A3E' --splashBackgroundColor '#0b1f3a'
           npx cap sync android
+          # push alerts: Firebase settings file (added as the GOOGLE_SERVICES_JSON secret once Firebase is set up)
+          if [ -n "$GSJ" ]; then printf '%s' "$GSJ" > android/app/google-services.json; echo 'Firebase on'; else echo 'No Firebase file yet: push alerts off in this build'; fi
+        env:
+          GSJ: ${{ secrets.GOOGLE_SERVICES_JSON }}
 
       - name: Build the test app
         working-directory: mobile/android
