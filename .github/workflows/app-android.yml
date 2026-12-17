@@ -1,6 +1,10 @@
-# Builds the Sideline Dispatch Android app (alpha) in the cloud.
+# Builds the Sideline Dispatch Android app in the cloud.
 # Runs when anything in mobile/ changes, or by hand from the Actions tab ("Run workflow").
-# The finished test app (APK) is attached to the run under "Artifacts".
+#  - sideline-dispatch-android-alpha: a test app (APK) you can install directly on an Android phone
+#  - sideline-dispatch-play-upload:   the signed bundle (AAB) to upload to Google Play (needs the signing secrets)
+# Secrets used (Settings > Secrets and variables > Actions):
+#   GOOGLE_SERVICES_JSON                    - Firebase settings file, turns on push alerts
+#   ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD - Play upload key
 name: App - Android build
 
 on:
@@ -16,6 +20,13 @@ jobs:
     defaults:
       run:
         working-directory: mobile
+    env:
+      VERSION_CODE: ${{ github.run_number }}
+      GSJ: ${{ secrets.GOOGLE_SERVICES_JSON }}
+      KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+      KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,10 +47,9 @@ jobs:
           npx cap add android
           npx capacitor-assets generate --android --iconBackgroundColor '#1F7A3E' --splashBackgroundColor '#0b1f3a'
           npx cap sync android
-          # push alerts: Firebase settings file (added as the GOOGLE_SERVICES_JSON secret once Firebase is set up)
+          node scripts/patch-android.mjs
+          # push alerts: Firebase settings file
           if [ -n "$GSJ" ]; then printf '%s' "$GSJ" > android/app/google-services.json; echo 'Firebase on'; else echo 'No Firebase file yet: push alerts off in this build'; fi
-        env:
-          GSJ: ${{ secrets.GOOGLE_SERVICES_JSON }}
 
       - name: Build the test app
         working-directory: mobile/android
@@ -52,4 +62,24 @@ jobs:
         with:
           name: sideline-dispatch-android-alpha
           path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
+
+      - name: Build the Google Play bundle
+        if: env.KS_B64 != ''
+        working-directory: mobile/android
+        run: |
+          printf '%s' "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          ./gradlew bundleRelease --no-daemon \
+            -Pandroid.injected.signing.store.file="$RUNNER_TEMP/upload.jks" \
+            -Pandroid.injected.signing.store.password="$KS_PASS" \
+            -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
+            -Pandroid.injected.signing.key.password="$KEY_PASS"
+          rm -f "$RUNNER_TEMP/upload.jks"
+
+      - name: Save the Google Play bundle
+        if: env.KS_B64 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: sideline-dispatch-play-upload
+          path: mobile/android/app/build/outputs/bundle/release/app-release.aab
           retention-days: 30
