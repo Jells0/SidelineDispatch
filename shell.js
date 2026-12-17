@@ -213,6 +213,31 @@
     };
   }
   window.SD_feedback = { open: openFeedback };
+  window.SD_user = username;
+  window.SD_ensureClient = ensureClient;
+
+  // ---------- Alerts (score alerts, replies, messages): the sheet lives in push.js, loaded when needed ----------
+  let pushLoad = null;
+  const loadPush = () => pushLoad || (pushLoad = loadScript(root + "push.js?v=1"));
+  window.SD_alerts = { open() { loadPush().then(() => window.SD_push && SD_push.open()).catch(() => {}); } };
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href$="#alerts"],[data-alerts]'); if (!a) return;
+    e.preventDefault(); SD_alerts.open();
+  });
+  if (location.hash === "#alerts") window.addEventListener("load", () => SD_alerts.open());
+  try {   // alerts already on: keep this device's settings in step after signing in or out
+    const t = localStorage.getItem("sd_push_token"), was = (localStorage.getItem("sd_push_user") || "").split("|")[0];
+    if (t && was !== (username || "")) window.addEventListener("load", () => loadPush().then(() => SD_push.sync()).catch(() => {}));
+  } catch (e) {}
+  // store app: tapping an alert opens the right page
+  try {
+    const C = window.Capacitor;
+    if (C && C.isNativePlatform && C.isNativePlatform() && C.Plugins && C.Plugins.PushNotifications) {
+      C.Plugins.PushNotifications.addListener("pushNotificationActionPerformed", a => {
+        const d = (a && a.notification && a.notification.data) || {}; if (d.url) location.href = d.url;
+      });
+    }
+  } catch (e) {}
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href$="#feedback"],[data-feedback]'); if (!a) return;
     e.preventDefault(); openFeedback();

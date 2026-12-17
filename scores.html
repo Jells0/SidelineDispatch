@@ -38,6 +38,7 @@
   .sc-empty{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:26px;text-align:center;color:var(--ink2)}
   .livepill{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);margin-right:6px;animation:pulse 1.4s infinite}
   @keyframes pulse{50%{opacity:.25}}
+  .sc-alerts{margin-left:auto;background:#0b1f3a;color:#fff;border:0;border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
 </style>
 <script src="config.js?v=9"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1572815419846598" crossorigin="anonymous"></script>
@@ -46,7 +47,7 @@
 <header class="site-header" id="site-header"></header>
 <nav class="chips" id="tabs" aria-label="Leagues"></nav>
 <main class="wrap" style="padding-bottom:60px">
-  <div class="sc-top"><h1 id="sc-title">Live scores</h1><span class="sc-upd" id="sc-upd"></span></div>
+  <div class="sc-top"><h1 id="sc-title">Live scores</h1><span class="sc-upd" id="sc-upd"></span><button type="button" class="sc-alerts" data-alerts>🔔 Alerts</button></div>
   <div class="days" id="days"></div>
   <div class="ad-slot ad-leaderboard" data-ad-slot="top"></div>
   <div id="board"><p class="muted">Loading scores…</p></div>
