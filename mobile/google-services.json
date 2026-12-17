@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806274650450",
+    "project_id": "sideline-dispatch",
+    "storage_bucket": "sideline-dispatch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806274650450:android:9bc5f97923bf91f16fea8b",
+        "android_client_info": {
+          "package_name": "com.sidelinedispatch.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgLphcZtbp6hA_R-69fVGvKtCD4p-Rlmg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
