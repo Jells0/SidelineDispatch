@@ -31,6 +31,9 @@ if (!p.includes("CODE_SIGN_ENTITLEMENTS")) {
   p = p.replace(/(\s*)(PRODUCT_BUNDLE_IDENTIFIER = [^;]+;)/g, "$1$2$1CODE_SIGN_ENTITLEMENTS = App/App.entitlements;");
   fs.writeFileSync(proj, p);
 }
+// 5. iPhone only (no iPad), so App Store review needs no iPad screenshots.
+p = fs.readFileSync(proj, "utf8").replace(/TARGETED_DEVICE_FAMILY = "?[0-9,]+"?;/g, "TARGETED_DEVICE_FAMILY = 1;");
+fs.writeFileSync(proj, p);
 console.log("entitlements set in", (p.match(/CODE_SIGN_ENTITLEMENTS/g) || []).length, "build configs");
 
 // 4. Hand the push token to the Capacitor push plugin.
