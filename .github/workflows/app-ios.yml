@@ -1,5 +1,6 @@
 # Builds the Sideline Dispatch iPhone app and sends it to TestFlight.
 # Run it by hand: GitHub > Actions > "App - iPhone build (TestFlight)" > Run workflow.
+# Before the Apple secrets are added it still runs: it builds the app for the iPhone simulator to check it compiles.
 # Needs these repository secrets (Settings > Secrets and variables > Actions):
 #   APPLE_TEAM_ID   - your 10-character Team ID (developer.apple.com > Account > Membership)
 #   ASC_KEY_ID      - App Store Connect API key ID
@@ -9,6 +10,9 @@ name: App - iPhone build (TestFlight)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["mobile/**", ".github/workflows/app-ios.yml"]
 
 jobs:
   ios:
@@ -29,9 +33,13 @@ jobs:
           node-version: 24
 
       - name: Check the Apple details are set
+        id: apple
         run: |
-          for v in TEAM KEY_ID ISSUER; do [ -n "${!v}" ] || { echo "Missing secret for $v"; exit 1; }; done
-          [ -n "${{ secrets.ASC_KEY_P8 }}" ] || { echo "Missing secret ASC_KEY_P8"; exit 1; }
+          ok=yes
+          for v in TEAM KEY_ID ISSUER; do [ -n "${!v}" ] || { echo "No secret for $v yet"; ok=no; }; done
+          [ -n "${{ secrets.ASC_KEY_P8 }}" ] || { echo "No secret ASC_KEY_P8 yet"; ok=no; }
+          [ "$ok" = yes ] || echo "Apple secrets not added yet: doing a simulator check build only"
+          echo "ready=$ok" >> "$GITHUB_OUTPUT"
 
       - name: Use the newest Xcode
         run: |
@@ -46,15 +54,23 @@ jobs:
           npx cap add ios
           npx capacitor-assets generate --ios --iconBackgroundColor '#1F7A3E' --splashBackgroundColor '#0b1f3a'
           npx cap sync ios
-          # no special encryption (only standard HTTPS), so TestFlight doesn't ask every build
-          /usr/libexec/PlistBuddy -c "Add :ITSAppUsesNonExemptEncryption bool false" ios/App/App/Info.plist
+          node scripts/patch-ios.mjs
+
+      - name: Check build (iPhone simulator, no signing)
+        if: steps.apple.outputs.ready != 'yes'
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' build CODE_SIGNING_ALLOWED=NO | tail -n 25
+          exit ${PIPESTATUS[0]}
 
       - name: Apple signing key
+        if: steps.apple.outputs.ready == 'yes'
         run: |
           mkdir -p "$RUNNER_TEMP/keys"
           printf '%s' "${{ secrets.ASC_KEY_P8 }}" > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
 
       - name: Build
+        if: steps.apple.outputs.ready == 'yes'
         run: |
           xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release \
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive \
@@ -64,6 +80,7 @@ jobs:
             -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER"
 
       - name: Upload to TestFlight
+        if: steps.apple.outputs.ready == 'yes'
         run: |
           cat > "$RUNNER_TEMP/export.plist" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
