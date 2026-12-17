@@ -30,6 +30,10 @@
   .tap-layer{position:absolute;inset:0;z-index:2;cursor:pointer}
   .reel:not(.active) .tap-layer::after,.reel:not(.active) .paused::after{display:none}
   .reel.held .tap-layer::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:64px;color:rgba(255,255,255,.85);text-shadow:0 2px 12px rgba(0,0,0,.5)}
+  #ptr{position:fixed;left:50%;top:calc(var(--top-h) + var(--chips-h) - 44px);transform:translate(-50%,0);opacity:0;z-index:40;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.75);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;pointer-events:none;backdrop-filter:blur(6px)}
+  #ptr .ptr-ico{display:inline-block;font-size:18px;line-height:1}
+  #ptr.spin .ptr-ico{animation:ptrspin .8s linear infinite}
+  @keyframes ptrspin{to{transform:rotate(360deg)}}
   #sound-hint{position:fixed;left:50%;top:calc(var(--top-h) + var(--chips-h) + 16px);transform:translateX(-50%);z-index:30;background:rgba(0,0,0,.7);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;backdrop-filter:blur(6px)}
   .vtools .icon-btn{width:36px;height:36px;font-size:15px;background:rgba(0,0,0,.45)}
 
@@ -219,6 +223,6 @@
 
 <script src="shell.js?v=9" data-page="clips"></script>
 <script src="share.js?v=7"></script>
-<script src="clips.js?v=31"></script>
+<script src="clips.js?v=32"></script>
 </body>
 </html>

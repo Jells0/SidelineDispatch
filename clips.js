@@ -83,6 +83,7 @@
   };
   let myVotes = store.get("sd_votes", {});   // key -> 1 | -1
   let seen = store.get("sd_seen", {});       // key -> timestamp first watched
+  let shown = store.get("sd_shown", {});     // key -> last time it was on screen (even for a second)
   let totals = {};                           // key -> { likes, dislikes }
   const meta = {};                           // key -> { league, src }
 
@@ -119,8 +120,9 @@
           (net >= 0 ? 0.5 * Math.log1p(net) : -0.7 * Math.log1p(-net)) +        // crowd favourites rise
           1.2 * (aff["L:" + m.league] || 0) +                                   // sports they like
           0.8 * (aff["S:" + m.src] || 0) +                                      // channels/posters they like
-          (seen[it.key] ? -0.6 : 0) +                                           // already watched sinks
-          Math.random() * 0.15;                                                 // a little variety
+          (seen[it.key] ? -0.9 : 0) +                                           // already watched sinks
+          (shown[it.key] ? -0.7 / (1 + (now - shown[it.key]) / 432e5) : 0) +    // just scrolled past: sinks, recovers over a day
+          Math.random() * 0.45;                                                 // variety: a different mix every time you open
         return { it, score };
       })
       .sort((a, b) => b.score - a.score)
@@ -172,6 +174,12 @@
     setTimeout(() => t.remove(), 3500);
   }
 
+  function markShown(key) {
+    shown[key] = Date.now();
+    const keys = Object.keys(shown);
+    if (keys.length > 2000) keys.sort((a, b) => shown[a] - shown[b]).slice(0, 800).forEach(k => delete shown[k]);
+    store.set("sd_shown", shown);
+  }
   function markSeen(key) {
     if (seen[key]) return;
     seen[key] = Date.now();
@@ -307,11 +315,50 @@
     startFeed(want);
   }
 
+  // ---------- pull to refresh: at the first clip, drag down to get a fresh mix ----------
+  let refreshing = false;
+  async function refreshFeed() {
+    if (refreshing) return; refreshing = true;
+    try { if (location.hash) history.replaceState(null, "", location.pathname + location.search); } catch (x) {}
+    await loadFeed().catch(() => {});
+    $("feed").scrollTop = 0;
+    refreshing = false;
+  }
+  (function pullToRefresh() {
+    const feed = $("feed"); if (!feed) return;
+    const ptr = document.createElement("div"); ptr.id = "ptr"; ptr.innerHTML = '<span class="ptr-ico">↻</span><span class="ptr-txt">Pull to refresh</span>';
+    document.body.appendChild(ptr);
+    const LIMIT = 70;
+    let y0 = null, dy = 0;
+    const set = (d, txt, spin) => {
+      ptr.style.transform = "translate(-50%," + Math.min(d, LIMIT + 30) + "px)"; ptr.style.opacity = Math.min(1, d / LIMIT);
+      ptr.querySelector(".ptr-txt").textContent = txt; ptr.classList.toggle("spin", !!spin);
+      ptr.querySelector(".ptr-ico").style.transform = spin ? "" : "rotate(" + Math.min(d, LIMIT) * 4 + "deg)";
+    };
+    const reset = () => { ptr.style.transition = "transform .25s, opacity .25s"; set(0, "Pull to refresh"); setTimeout(() => ptr.style.transition = "", 260); };
+    feed.addEventListener("touchstart", e => { y0 = feed.scrollTop <= 2 && !refreshing ? e.touches[0].clientY : null; dy = 0; }, { passive: true });
+    feed.addEventListener("touchmove", e => {
+      if (y0 == null) return;
+      dy = (e.touches[0].clientY - y0) * 0.5;
+      if (dy <= 0 || feed.scrollTop > 2) { if (dy < 0) y0 = null; return; }
+      set(dy, dy >= LIMIT ? "Release to refresh" : "Pull to refresh");
+    }, { passive: true });
+    feed.addEventListener("touchend", async () => {
+      if (y0 == null) return; y0 = null;
+      if (dy < LIMIT) { reset(); return; }
+      set(LIMIT, "Getting new clips…", true);
+      await refreshFeed();
+      reset();
+    });
+    // desktop: re-clicking the sport you're on gives a fresh mix too
+    document.addEventListener("click", e => { const b = e.target.closest("#clip-chips [data-g].on"); if (b && b.dataset.g === group) refreshFeed(); }, true);
+  })();
+
   // one set of watchers for every clip, including ones added as you scroll
   const seenTimers = new Map();
   const seenIO = new IntersectionObserver(entries => entries.forEach(e => {
     const key = e.target.dataset.key;
-    if (e.isIntersecting) seenTimers.set(key, setTimeout(() => markSeen(key), 3000));   // watched 3+ seconds
+    if (e.isIntersecting) { if (key) markShown(key); seenTimers.set(key, setTimeout(() => markSeen(key), 3000)); }   // watched 3+ seconds
     else clearTimeout(seenTimers.get(key));
   }), { root: $("feed"), threshold: 0.6 });
 
