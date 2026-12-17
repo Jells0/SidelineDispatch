@@ -81,6 +81,7 @@
   // iPhone app: no web ads until Google's in-app ad setup for iPhone is added (AdSense rules for apps)
   if (storeApp && window.Capacitor.getPlatform && window.Capacitor.getPlatform() === "ios") {
     const st2 = document.createElement("style"); st2.textContent = ".ad-slot,ins.adsbygoogle,.google-auto-placed{display:none!important}"; document.head.appendChild(st2);
+    window.adsbygoogle = window.adsbygoogle || []; window.adsbygoogle.pauseAdRequests = 1;   // no ad requests at all, so no ad data leaves the iPhone app
   }
   if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); window.__sdInstall = e; window.dispatchEvent(new Event("sd-installable")); });
