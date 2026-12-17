@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-17T05:26:19+00:00",
+ "updated": "2026-12-17T06:05:04+00:00",
  "items": [
+  {
+   "id": "we24DmRJPos",
+   "title": "Last play of the game \ud83d\udc40",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-17T05:46:33+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qynLVm0AVA8",
+   "title": "The ULTIMATE Fake Dump-In! \ud83e\udd2f",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-17T05:46:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "3wdkMkyY_IU",
+   "title": "Jason Kidd with high praise for Austin Reaves \ud83d\ude4c",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-17T05:45:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "EXp2Ezf9FL0",
+   "title": "how bout that PASS from Mikel! \ud83d\udd25 #brooklynnets #nba #basketball",
+   "league": "nba",
+   "channel": "Brooklyn Nets",
+   "published": "2026-12-17T05:39:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "W9eEE6Y9u2M",
+   "title": "Luka said Austin Reaves took over for the Lakers win",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-17T05:38:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "eLSQTI_963I",
+   "title": "JULIUS RANDLE THROWDOWN #brooklynnets #nba #dunk",
+   "league": "nba",
+   "channel": "Brooklyn Nets",
+   "published": "2026-12-17T05:37:34+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "aCszo7ID670",
+   "title": "The Lakers were swarming on defense to seal the win \ud83d\udd10",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-17T05:32:07+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "L72abfgfaUI",
+   "title": "LaMelo Ball with a new career-high in assists (17)",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-17T05:30:47+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "L-xiQgdRcWg",
    "title": "MELO IN THE CLUTCH \ud83c\udfaf",
@@ -10728,78 +10800,6 @@
    "published": "2026-12-07T15:00:19+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "nl2uGRMWqYw",
-   "title": "The half volley \ud83d\ude31",
-   "league": "facup",
-   "channel": "The Emirates FA Cup",
-   "published": "2026-12-07T14:00:34+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "P2S5pS7kdao",
-   "title": "The manager with the sixth-most wins in @MLB history is now a member of the @baseballhall",
-   "league": "mlb",
-   "channel": "San Francisco Giants",
-   "published": "2026-12-07T01:32:31+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "5YCH1TXRSYM",
-   "title": "Dusty Baker, @baseballhall class of 2027",
-   "league": "mlb",
-   "channel": "San Francisco Giants",
-   "published": "2026-12-07T01:31:13+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "OXTUQa1KEhE",
-   "title": "Darius Cooper with the Toe-Tap TD #shorts",
-   "league": "nfl",
-   "channel": "Philadelphia Eagles",
-   "published": "2026-12-06T23:23:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "FF7duhalgks",
-   "title": "Cooper DeJean takes down the QB #shorts",
-   "league": "nfl",
-   "channel": "Philadelphia Eagles",
-   "published": "2026-12-06T23:04:46+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "rFkIXOKgys8",
-   "title": "SAQUON ALL THE WAY #shorts",
-   "league": "nfl",
-   "channel": "Philadelphia Eagles",
-   "published": "2026-12-06T22:13:58+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "GI7s4FQFhNM",
-   "title": "Saquon Barkley squeezes in for the touchdown #shorts",
-   "league": "nfl",
-   "channel": "Philadelphia Eagles",
-   "published": "2026-12-06T22:03:02+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "jEAJyCsETvg",
-   "title": "A terrific solo goal for Josh Bowler \ud83c\udf4a",
-   "league": "facup",
-   "channel": "The Emirates FA Cup",
-   "published": "2026-12-06T19:41:42+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -10872,6 +10872,7 @@
   "1iBXwex6qg4",
   "1qEn77rPkH0",
   "1qkDLrQPi2M",
+  "1spaRRJSMa0",
   "1sqhHq5oPZg",
   "1yzWbEMf88E",
   "20uTsRCH1Ms",
@@ -10936,6 +10937,7 @@
   "4BzhHlbPtQ8",
   "4GIyjlXGlYY",
   "4Hx3fQpCr2w",
+  "4I7c0d2BRvo",
   "4JRstcFk0R8",
   "4JxHadcOJNo",
   "4KbrMQmQ4Jw",
@@ -10956,6 +10958,7 @@
   "557tHDbx65g",
   "55Gr1uoR-ng",
   "598OjR_vGow",
+  "5CwYeMUfYj4",
   "5FQjm74ucIU",
   "5FvJg3yKRwc",
   "5GdcobimqJw",
@@ -11128,12 +11131,15 @@
   "BaqD1vZulEk",
   "Bc2wMwtQScs",
   "BhJqqTtbFdk",
+  "BhQOruO8_5A",
   "Bkaf7_kloQs",
   "Bl1hZH410XU",
   "BnkRMwL7nvg",
   "BqI6ZqDBF2Q",
+  "Brrk_2YeTcU",
   "Btd0JJSmri0",
   "Bukhe0S4TEc",
+  "BzD2BeU381g",
   "Bzv1UpnIh7I",
   "C-j46j7sP5o",
   "C06-IUHlqOA",
@@ -11196,6 +11202,7 @@
   "EH4jsmYbc9s",
   "EJUvPde1glw",
   "EOLwFg4_NF8",
+  "EQiPKRdjy4s",
   "EY05qPLr0PE",
   "EYI2oqKvPts",
   "E_4zFDDHXcI",
@@ -11308,6 +11315,7 @@
   "JIMJ1425mQo",
   "JL1Zi0R0cjw",
   "JLppYwmyH5g",
+  "JMoNoWjLWDM",
   "JSlRu2K_ypo",
   "JU5AoGKM5vg",
   "JVn57YJMT38",
@@ -11476,6 +11484,7 @@
   "Q8jryRI7MyM",
   "QCIW_NveR8Y",
   "QD7JfyjAOps",
+  "QEPDvGqY2-g",
   "QFvZHenYGZg",
   "QKCdTrSjON4",
   "QKD9y69w4yY",
@@ -12039,6 +12048,7 @@
   "k1B5pOu8WVM",
   "k2FPYYqnYac",
   "k2bGUx6deqs",
+  "k335WJWOLKo",
   "k4GByFf2GhE",
   "k4ihQV8syzA",
   "k8rwJ9611eA",
@@ -12082,6 +12092,7 @@
   "lxp3-pcvzWU",
   "lz4sg57a3Tk",
   "m-HEA6hRc5M",
+  "m0JjnwOphxo",
   "m0OML6SR0NU",
   "m0vvNYxWoQc",
   "m18xUe8PVLM",
@@ -12132,6 +12143,7 @@
   "oLQ7drxQiCA",
   "oMsf7STu7L4",
   "oRtj7tVGhzI",
+  "oSeIRxZuH5o",
   "oTQoSEpVvSE",
   "o_7O0l4Zfts",
   "oager9TY8zo",
@@ -12339,6 +12351,7 @@
   "wXu-f4dulI0",
   "wa--4zmq2Q0",
   "wad8JPWlBMM",
+  "wcur0zY76p4",
   "wfmjKNGvZtU",
   "wndN5ZtF7KE",
   "woWYbzVd0PU",
@@ -12401,6 +12414,7 @@
   "ys7ag3Mrr-w",
   "ysgC9606PdA",
   "ytBYJ5RQX1g",
+  "yy7zZE63yC0",
   "yz7yCRwGMJw",
   "z8GiaTBUYr0",
   "z8gbDr3GrIA",
