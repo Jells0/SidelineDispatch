@@ -3,7 +3,7 @@
 window.SITE_CONFIG = {
   siteName: "Sideline Dispatch",
   siteUrl: "https://sidelinedispatch.com",
-  contactEmail: "hello@sidelinedispatch.com",
+  contactEmail: "sidelinedispatch.app@gmail.com",
 
   // Google AdSense: paste your publisher ID once approved, e.g. "ca-pub-1234567890123456"
   adsenseClient: "ca-pub-1572815419846598",
