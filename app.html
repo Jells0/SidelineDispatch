@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the app (alpha) — Sideline Dispatch</title>
+<meta name="description" content="Put Sideline Dispatch on your home screen: full-screen clips, live scores and news in one tap. Free alpha for iPhone and Android.">
+<link rel="canonical" href="https://sidelinedispatch.com/app.html">
+<link rel="stylesheet" href="styles.css?v=9">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1572815419846598" crossorigin="anonymous"></script>
+<style>
+  .app-hero{display:flex;gap:18px;align-items:center;margin:8px 0 18px}
+  .app-hero img{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .app-hero h1{margin:0 0 4px}
+  .alpha-pill{display:inline-block;background:#d7263d;color:#fff;font-size:11px;font-weight:800;letter-spacing:.8px;border-radius:999px;padding:3px 9px;vertical-align:middle}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 8px}
+  .steps li{counter-increment:s;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid rgba(0,0,0,.08);line-height:1.4}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:#0b1f3a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .install-btn{background:#d7263d;color:#fff;border:0;border-radius:999px;padding:14px 28px;font-size:17px;font-weight:800;cursor:pointer;margin:6px 0 14px}
+  .install-card{background:#f4f6f9;border-radius:14px;padding:16px 18px;margin:14px 0}
+  .ios-share{display:inline-block;width:18px;height:18px;vertical-align:-3px}
+  [data-os]{display:none}
+  body.os-ios [data-os~="ios"], body.os-android [data-os~="android"], body.os-desktop [data-os~="desktop"], body.os-app [data-os~="app"]{display:block}
+  body.os-app [data-os~="ios"], body.os-app [data-os~="android"], body.os-app [data-os~="desktop"]{display:none}
+</style>
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="page">
+  <div class="app-hero">
+    <img src="icon-192.png" alt="Sideline Dispatch app icon">
+    <div>
+      <h1>Sideline Dispatch app <span class="alpha-pill">ALPHA</span></h1>
+      <p class="muted" style="margin:0">Clips, live scores and news, one tap from your home screen. Free.</p>
+    </div>
+  </div>
+
+  <div data-os="app" class="install-card">
+    <b>You're in the app.</b> Thanks for testing the alpha! Spot a bug or have an idea? <a href="#feedback">Send feedback</a>. It goes straight to us.
+  </div>
+
+  <div data-os="ios">
+    <h2>Install on iPhone or iPad</h2>
+    <ol class="steps">
+      <li>Open <b>sidelinedispatch.com</b> in <b>Safari</b>.</li>
+      <li>Tap the <b>Share</b> button <svg class="ios-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 11v9h14v-9"/></svg> at the bottom of the screen.</li>
+      <li>Scroll down and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+      <li>Open <b>Sideline</b> from your home screen. It runs full screen, with no browser bars.</li>
+    </ol>
+  </div>
+
+  <div data-os="android">
+    <h2>Install on Android</h2>
+    <button class="install-btn" id="install-btn" hidden>Install the app</button>
+    <ol class="steps">
+      <li>Open <b>sidelinedispatch.com</b> in <b>Chrome</b>.</li>
+      <li>Tap the <b>⋮</b> menu in the top corner.</li>
+      <li>Tap <b>Install app</b> (or <b>Add to Home screen</b>), then <b>Install</b>.</li>
+      <li>Open <b>Sideline</b> from your home screen or app drawer.</li>
+    </ol>
+  </div>
+
+  <div data-os="desktop">
+    <h2>Install it on your phone</h2>
+    <p>The app is made for phones. On your iPhone or Android phone, go to <b>sidelinedispatch.com/app.html</b> and follow the steps there.</p>
+    <p>On a computer, you can install it too: in Chrome or Edge, click the install icon at the right end of the address bar.</p>
+    <button class="install-btn" id="install-btn-d" hidden>Install on this computer</button>
+  </div>
+
+  <h2>What's in the alpha</h2>
+  <ul>
+    <li>Full-screen clips feed, live scores, news, Playbook, Community, Groups and Messages, all with the same account as the website.</li>
+    <li>Opens straight to clips with your home-screen icon, and long-press the icon for quick links to scores, news and community (Android).</li>
+    <li>Always up to date: the app loads the latest version every time, so there's nothing to update.</li>
+  </ul>
+  <h2>Good to know</h2>
+  <ul>
+    <li>This is an early test version. Some things may look or work differently from the final App Store and Google Play apps.</li>
+    <li>On iPhone, the app keeps its own sign-in, separate from Safari, so sign in once inside the app with your email and password.</li>
+    <li>Found a problem? Use <a href="#feedback">Feedback</a> and tell us what phone you're on.</li>
+  </ul>
+</main>
+<script src="shell.js?v=9"></script>
+<script>
+(function () {
+  const ua = navigator.userAgent;
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  document.body.classList.add(standalone ? "os-app" : ios ? "os-ios" : android ? "os-android" : "os-desktop");
+  // Android/desktop Chrome: offer a one-tap install button when the browser allows it
+  function wire() {
+    const p = window.__sdInstall; if (!p) return;
+    ["install-btn", "install-btn-d"].forEach(id => {
+      const b = document.getElementById(id); if (!b) return;
+      b.hidden = false;
+      b.onclick = async () => { p.prompt(); try { await p.userChoice; } catch (x) {} window.__sdInstall = null; b.hidden = true; };
+    });
+  }
+  wire(); window.addEventListener("sd-installable", wire);
+})();
+</script>
+</body>
+</html>

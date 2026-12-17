@@ -63,6 +63,21 @@
   if (!document.querySelector('link[rel="icon"]')) addHead("link", { rel: "icon", type: "image/svg+xml", href: root + "favicon.svg" });
   addHead("link", { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&display=swap" });
 
+  // ---- app (alpha): lets phones install the site as a full-screen home-screen app ----
+  addHead("link", { rel: "manifest", href: "/manifest.webmanifest" });
+  const meta = (name, content) => { if (!document.querySelector('meta[name="' + name + '"]')) addHead("meta", { name, content }); };
+  meta("theme-color", "#0b1f3a");
+  meta("apple-mobile-web-app-capable", "yes");
+  meta("mobile-web-app-capable", "yes");
+  meta("apple-mobile-web-app-title", "Sideline");
+  meta("apple-mobile-web-app-status-bar-style", "black");
+  const ati = document.querySelector('link[rel="apple-touch-icon"]');
+  if (ati) ati.href = "/apple-touch-icon.png"; else addHead("link", { rel: "apple-touch-icon", href: "/apple-touch-icon.png" });
+  const inApp = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  if (inApp) document.documentElement.classList.add("in-app");
+  if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); window.__sdInstall = e; window.dispatchEvent(new Event("sd-installable")); });
+
   const header = document.getElementById("site-header");
   if (header) {
     header.innerHTML =
@@ -95,6 +110,13 @@
     const ft = document.createElement("footer"); ft.className = "site-footer";
     ft.innerHTML = '<div class="wrap"><p><a href="' + root + 'about.html">About</a> · <a href="' + root + 'privacy.html">Privacy Policy</a> · <a href="' + root + 'terms.html">Terms &amp; Community Rules</a> · <a href="' + root + 'about.html#contact">Contact</a> · <a href="#feedback">Feedback</a></p><p class="muted">© ' + new Date().getFullYear() + ' Sideline Dispatch</p></div>';
     const bb = document.querySelector(".bottom-bar"); document.body.insertBefore(ft, bb || null);
+  }
+  const fp = document.querySelector(".site-footer p");
+  if (fp && !fp.querySelector('a[href$="app.html"]')) fp.insertAdjacentHTML("beforeend", ' · <a href="' + root + 'app.html">Get the app</a>');
+  // inside the installed app, a small ALPHA tag next to the logo
+  if (inApp) {
+    const lt = document.querySelector(".logo-text");
+    if (lt) lt.insertAdjacentHTML("afterend", '<span class="alpha-tag" style="background:#d7263d;color:#fff;font-size:9px;font-weight:800;letter-spacing:.6px;border-radius:999px;padding:2px 6px;margin-left:6px;align-self:center">ALPHA</span>');
   }
 
   function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }

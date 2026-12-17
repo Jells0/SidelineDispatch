@@ -89,6 +89,7 @@
           '<button data-s="sports">🏈 My sports<span class="sub">' + (picks ? picks.length + " selected" : "All sports") + "</span></button>" +
           '<button data-s="edit">✏️ Edit profile & messaging privacy</button>' +
           '<button data-s="feedback">💬 Send feedback</button>' +
+          '<a href="app.html">📲 Get the app<span class="sub">Alpha</span></a>' +
           (isAdmin ? '<a href="admin.html#inbox">🛡️ Admin inbox</a>' : "") +
           '<a href="terms.html">📜 Community rules</a><a href="privacy.html">🔒 Privacy policy</a><a href="about.html">ℹ️ About</a>' +
           '<button data-s="out" class="danger">Sign out</button></div></div>';
