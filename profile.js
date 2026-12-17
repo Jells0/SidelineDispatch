@@ -93,7 +93,7 @@
           '<a href="app.html">📲 Get the app<span class="sub">Alpha</span></a>' +
           (isAdmin ? '<a href="admin.html#inbox">🛡️ Admin inbox</a>' : "") +
           '<a href="terms.html">📜 Community rules</a><a href="privacy.html">🔒 Privacy policy</a><a href="about.html">ℹ️ About</a>' +
-          '<button data-s="out" class="danger">Sign out</button></div></div>';
+          '<button data-s="out" class="danger">Sign out</button><a href="delete-account.html" class="danger">Delete account</a></div></div>';
         document.body.appendChild(w);
         w.addEventListener("click", e => {
           if (e.target === w || e.target.closest(".sp-x")) return w.remove();

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account — Sideline Dispatch</title>
+<meta name="description" content="How to delete your Sideline Dispatch account and the data linked to it.">
+<link rel="canonical" href="https://sidelinedispatch.com/delete-account.html">
+<link rel="stylesheet" href="styles.css?v=9">
+<style>
+  .del-card{background:#f4f6f9;border-radius:14px;padding:16px 18px;margin:16px 0}
+  .del-btn{background:#b91c1c;color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:800;cursor:pointer}
+  .del-btn[disabled]{opacity:.5}
+  #del-note{margin-top:10px;font-weight:600}
+</style>
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="page">
+  <h1>Delete your account</h1>
+  <p>You can delete your Sideline Dispatch account at any time, on the website or in the app. Deleting it is permanent.</p>
+  <h2>What gets deleted</h2>
+  <ul>
+    <li>Your sign-in (email and password) and your profile (username, bio, favorite team, sports picks)</li>
+    <li>Your takes and replies, clip comments, reactions and likes</li>
+    <li>Your messages and group posts, and your group memberships</li>
+    <li>Fan clips you uploaded</li>
+    <li>Alerts sent to your devices for replies and messages</li>
+  </ul>
+  <p>Feedback you sent us is kept without your name attached. Copies in our backups are removed within 30 days.</p>
+
+  <div class="del-card" id="del-box">
+    <p id="del-state">Checking if you're signed in…</p>
+    <button class="del-btn" id="del-go" hidden>Delete my account</button>
+    <div id="del-note"></div>
+  </div>
+
+  <h2>Can't sign in?</h2>
+  <p>Email <a href="mailto:sidelinedispatch.app@gmail.com?subject=Delete%20my%20account">sidelinedispatch.app@gmail.com</a> from the email address on your account with the subject "Delete my account", and include your username. We'll delete it within 7 days and reply to confirm.</p>
+</main>
+<script src="shell.js?v=9"></script>
+<script>
+(async function () {
+  const state = document.getElementById("del-state"), go = document.getElementById("del-go"), note = document.getElementById("del-note");
+  const c = window.SD_ensureClient ? await SD_ensureClient() : null;
+  if (!c) { state.textContent = "Couldn't connect right now. Try again, or email us below."; return; }
+  const { data } = await c.auth.getSession();
+  const user = data && data.session && data.session.user;
+  if (!user) { state.innerHTML = 'To delete your account here, <a href="profile.html">sign in</a> first, then come back to this page.'; return; }
+  state.innerHTML = "Signed in as <b>" + (user.email || "your account").replace(/</g, "&lt;") + "</b>.";
+  go.hidden = false;
+  go.onclick = async () => {
+    if (!confirm("Delete your Sideline Dispatch account and everything linked to it? This can't be undone.")) return;
+    go.disabled = true; note.textContent = "Deleting…";
+    const { error } = await c.rpc("delete_my_account");
+    if (error) { go.disabled = false; note.textContent = "That didn't work: " + error.message + ". Try again or email us."; return; }
+    try { await c.auth.signOut(); } catch (e) {}
+    try { ["sd_username", "sd_push_token", "sd_push_prefs", "sd_push_user", "sd_votes"].forEach(k => localStorage.removeItem(k)); } catch (e) {}
+    go.hidden = true; state.textContent = "";
+    note.textContent = "Your account has been deleted. Thanks for being part of Sideline Dispatch.";
+  };
+})();
+</script>
+</body>
+</html>
