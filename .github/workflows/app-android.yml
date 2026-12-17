@@ -4,7 +4,7 @@
 #  - sideline-dispatch-play-upload:   the signed bundle (AAB) to upload to Google Play (needs the signing secrets)
 # Secrets used (Settings > Secrets and variables > Actions):
 #   GOOGLE_SERVICES_JSON                    - Firebase settings file, turns on push alerts
-#   ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD - Play upload key
+#   ANDROID_SIGNING                         - Play upload key, all in one value (from ANDROID_SIGNING.txt)
 name: App - Android build
 
 on:
@@ -23,10 +23,7 @@ jobs:
     env:
       VERSION_CODE: ${{ github.run_number }}
       GSJ: ${{ secrets.GOOGLE_SERVICES_JSON }}
-      KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
-      KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-      KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-      KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+      SIGN: ${{ secrets.ANDROID_SIGNING }}
     steps:
       - uses: actions/checkout@v4
 
@@ -49,7 +46,9 @@ jobs:
           npx cap sync android
           node scripts/patch-android.mjs
           # push alerts: Firebase settings file
-          if [ -n "$GSJ" ]; then printf '%s' "$GSJ" > android/app/google-services.json; echo 'Firebase on'; else echo 'No Firebase file yet: push alerts off in this build'; fi
+          if [ -n "$GSJ" ]; then printf '%s' "$GSJ" > android/app/google-services.json; echo 'Firebase on (secret)';
+          elif [ -f google-services.json ]; then cp google-services.json android/app/google-services.json; echo 'Firebase on (file)';
+          else echo 'No Firebase file yet: push alerts off in this build'; fi
 
       - name: Build the test app
         working-directory: mobile/android
@@ -65,19 +64,22 @@ jobs:
           retention-days: 30
 
       - name: Build the Google Play bundle
-        if: env.KS_B64 != ''
+        if: env.SIGN != ''
         working-directory: mobile/android
         run: |
-          printf '%s' "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          printf '%s' "$SIGN" | tr -d ' \n\r' | base64 -d > "$RUNNER_TEMP/s.json"
+          jq -r .ks "$RUNNER_TEMP/s.json" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          KS_PASS=$(jq -r .pass "$RUNNER_TEMP/s.json"); KEY_ALIAS=$(jq -r .alias "$RUNNER_TEMP/s.json")
+          echo "::add-mask::$KS_PASS"
           ./gradlew bundleRelease --no-daemon \
             -Pandroid.injected.signing.store.file="$RUNNER_TEMP/upload.jks" \
             -Pandroid.injected.signing.store.password="$KS_PASS" \
             -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
-            -Pandroid.injected.signing.key.password="$KEY_PASS"
-          rm -f "$RUNNER_TEMP/upload.jks"
+            -Pandroid.injected.signing.key.password="$KS_PASS"
+          rm -f "$RUNNER_TEMP/upload.jks" "$RUNNER_TEMP/s.json"
 
       - name: Save the Google Play bundle
-        if: env.KS_B64 != ''
+        if: env.SIGN != ''
         uses: actions/upload-artifact@v4
         with:
           name: sideline-dispatch-play-upload
