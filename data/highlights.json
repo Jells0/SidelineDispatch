@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-17T14:28:49+00:00",
+ "updated": "2026-12-17T15:15:44+00:00",
  "items": [
+  {
+   "id": "Y0YBi4OCOaU",
+   "title": "We love a supportive teammate #nfl #detroitlions",
+   "league": "nfl",
+   "channel": "Detroit Lions",
+   "published": "2026-12-17T15:00:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "X0hgZmS0tkI",
+   "title": "The HOF sees growth \ud83d\ude80",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
+   "published": "2026-12-17T15:00:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "T3Eq2HHHTLA",
+   "title": "Leadership from KB \ud83d\udde3\ufe0f #micdup #patriots #nfl #shorts",
+   "league": "nfl",
+   "channel": "New England Patriots",
+   "published": "2026-12-17T15:00:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "1yAGcW4TRMI",
+   "title": "Adam Schefter isn't counting out Patrick Mahomes and the Chiefs just yet \ud83d\udde3\ufe0f",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-17T14:53:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "BTyO-yVInD0",
+   "title": "they grow up so fast \ud83e\udd79 #nyjets #nfl #shorts",
+   "league": "nfl",
+   "channel": "New York Jets",
+   "published": "2026-12-17T14:40:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "3wCf6DBgBSE",
+   "title": "Milinkovi\u0107-Savi\u0107\u2018s penalties are INSANE \ud83e\udd2f",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-17T14:37:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ulVWMyG_SPU",
+   "title": "Joe hit the spin move \ud83d\udd04Next up: #CINatCAR Dec 20 at 1:00 PM on Fox",
+   "league": "nfl",
+   "channel": "Cincinnati Bengals",
+   "published": "2026-12-17T14:30:17+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KdY9NE5sPlA",
+   "title": "Odier Ocampo Mic'd Up for Vancouver Cup week is hilarious \ud83d\ude02",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-17T14:24:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "RxQpHueUcak",
    "title": "Luka wasn't backing down \ud83d\ude05",
@@ -10728,78 +10800,6 @@
    "published": "2026-12-08T23:45:34+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "1KWNS0LE5YA",
-   "title": "A season high performance for Brandon Ingram \ud83d\udcc8 #shorts",
-   "league": "nba",
-   "channel": "LA Clippers",
-   "published": "2026-12-08T23:06:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "vZrve1LjNb4",
-   "title": "a checkpoint to relax while you scroll \u263a\ufe0f",
-   "league": "nascar",
-   "channel": "NASCAR",
-   "published": "2026-12-08T23:00:09+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "_SO3Ib1jI_c",
-   "title": "two legends \ud83d\ude33",
-   "league": "nfl",
-   "channel": "NFL Films",
-   "published": "2026-12-08T22:00:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "lQZQbyLARKQ",
-   "title": "Sunday\u2019s matinee \ud83d\udcfd\ufe0f | \ud83d\udcf2 more on the Arizona Cardinals #nfl #arizonacardinals #win",
-   "league": "nfl",
-   "channel": "Arizona Cardinals",
-   "published": "2026-12-08T21:37:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "n2UWR2zWNv4",
-   "title": "Max Bobblehead Giveaway",
-   "league": "nba",
-   "channel": "Sacramento Kings",
-   "published": "2026-12-08T20:00:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "J0VMO-fESRQ",
-   "title": "well that doesn't belong there",
-   "league": "nascar",
-   "channel": "NASCAR",
-   "published": "2026-12-08T20:00:10+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "DxztUesF-MU",
-   "title": "The Founding Nutcrackers: What Tchaikovsky Would Have Wanted",
-   "league": "mlb",
-   "channel": "Washington Nationals",
-   "published": "2026-12-08T19:00:38+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "xfh0yPUkmD0",
-   "title": "What Klay Thompson Said After Passing Ray Allen Hits Different \ud83d\ude33\ud83d\udd25 #Shorts",
-   "league": "nba",
-   "channel": "Miami HEAT",
-   "published": "2026-12-08T19:00:28+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -11381,6 +11381,7 @@
   "LhN_4NxXGYY",
   "LkgnaunzMCI",
   "LnxqyMNSFEk",
+  "LoKun9QGnvs",
   "LoYdn68O2Vc",
   "LsMwZlFcJN0",
   "Lsf90j8rKos",
@@ -11470,6 +11471,7 @@
   "PCRZ6dsJkw8",
   "PEjH71ArGg0",
   "PGiHBlLsji4",
+  "PHReLP9ey8A",
   "PJ1e8g6i0Xg",
   "PKCprQSbIUA",
   "PPae0V5sJy8",
@@ -12006,6 +12008,7 @@
   "hRsKuGZNN3g",
   "hTTEU0dy03U",
   "hVPoNZ2lUsg",
+  "hVjoTm9dLyk",
   "hZcOiARkc94",
   "hZzde4JYtrI",
   "hb3jAro1VD8",
@@ -12073,6 +12076,7 @@
   "jlowNTixlK8",
   "joDPWeA3Ufo",
   "joNw46SQfzM",
+  "joy8roUmymE",
   "js0IupI5M90",
   "jsQCTJqdtH8",
   "judmQJIirtU",
@@ -12156,6 +12160,7 @@
   "nK9-hQm-ig4",
   "nQhIGE3FtRU",
   "nUW0SEmg8ZA",
+  "nXb2kzLv3Cg",
   "naYH0_eJCsY",
   "nbFpyigAoxY",
   "nflsDzvV_2k",
@@ -12345,6 +12350,7 @@
   "uoVfSdtpekY",
   "uohGhl4jMN8",
   "ura3XTyLDz0",
+  "us97Og-BvMw",
   "uu2UUj_zN_w",
   "v-0jb560kcs",
   "v-3XQQHdgkI",
