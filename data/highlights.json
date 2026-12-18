@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T10:27:43+00:00",
+ "updated": "2026-12-18T11:08:28+00:00",
  "items": [
+  {
+   "id": "fk6w4ikHQBQ",
+   "title": "Whose pre-match routine is like this one? \ud83d\udc40\ud83d\udd3d",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-18T11:00:33+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "ePfQIRuxsIY",
    "title": "\u201cLet\u2019s get to that end goal.\u201d",
@@ -10791,15 +10800,6 @@
    "published": "2026-12-14T04:15:11+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "6HH-tXEQMOU",
-   "title": "On to Denver",
-   "league": "nfl",
-   "channel": "Las Vegas Raiders",
-   "published": "2026-12-14T04:14:07+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -12006,6 +12006,7 @@
   "aUTDvQ41Yok",
   "aWIMiVZxGh8",
   "aWnq0rUfuRI",
+  "a_rDDLZWOt8",
   "abYDTmidIYM",
   "acr8hNA5Qn4",
   "aduz1K-KXWg",
@@ -12267,6 +12268,7 @@
   "hlKcOpPlU5k",
   "hmCDqptUBbc",
   "hnPCnT93foI",
+  "hpuBq8z41mc",
   "hwx-jKwxe9A",
   "hx_KOwjEy78",
   "i186tZrtNRM",
