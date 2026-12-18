@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:27:07+00:00",
+ "updated": "2026-12-18T06:05:33+00:00",
  "items": [
   {
    "id": "ZXYgpOHJ5E8",
@@ -16,6 +16,15 @@
    "league": "nhl",
    "channel": "Edmonton Oilers",
    "published": "2026-12-18T05:17:15+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "B6GleG5ulMM",
+   "title": "Nylander gives defense a go \ud83d\udc40",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-18T05:16:13+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10791,15 +10800,6 @@
    "published": "2026-12-14T02:29:49+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "B1j6zSl4SvI",
-   "title": "The Bench Was UP Tonight In Our Win Over the Pistons \ud83e\udd23\ud83d\udd25 #nba #pacers #celly",
-   "league": "nba",
-   "channel": "Indiana Pacers",
-   "published": "2026-12-14T02:29:37+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
@@ -11302,6 +11302,7 @@
   "EzwCoYWxtj4",
   "F-4E1O4nJd0",
   "F-K-6jwfLfY",
+  "F0WxRq69FDU",
   "F1OolSBi8uo",
   "F2abcz0KaA8",
   "F3fDlWMjud8",
@@ -11431,6 +11432,7 @@
   "JZKwiNTvjiY",
   "JaJy1gEIdQc",
   "JfXCFdG7xG0",
+  "JjpmqhbbEHs",
   "JoDn-PmZg2Y",
   "JpABKP6ofJQ",
   "JsoG1zVXiYU",
@@ -11870,6 +11872,7 @@
   "XfZuZuk1DDs",
   "XgFNYFdAE0M",
   "XgN167sMNKo",
+  "XhCrRxzyiDY",
   "Xi11d672-g0",
   "Xi6NiSYb4S8",
   "XlRef4PkRrY",
