@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-18T13:39:04+00:00",
+ "updated": "2026-12-18T14:30:40+00:00",
  "items": [
+  {
+   "id": "4bKYrgt39NY",
+   "title": "Take a bow Rafa Jodar! \ud83d\udc4f",
+   "league": "tennis",
+   "channel": "ATP Tour",
+   "published": "2026-12-18T14:02:59+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "9iGgAqYsC44",
+   "title": "ROCK, PAPER, SCISSORS! \ud83d\ude02",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-18T14:00:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qADz4iT1t5s",
+   "title": "Ready for another NFC South showdown this Sunday \ud83d\ude24\ud83d\udd1c #NOvsTB Dec. 20 @ 1 p.m. ET on FOX #nfl #bucs",
+   "league": "nfl",
+   "channel": "Tampa Bay Buccaneers",
+   "published": "2026-12-18T14:00:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "H7FmEpa5D6Y",
+   "title": "Where's Malkin's cake?! \ud83c\udf82",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-18T14:00:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "HvS0-9Tt-kw",
+   "title": "Peter Schrager has a message for Matthew McConaughey \ud83d\udc40",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2026-12-18T13:56:16+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "A-HRYDnqn4E",
+   "title": "The story behind Grant Hill's SportsCenter commercial",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-18T13:47:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Al01aQTj7Wo",
+   "title": "Is this the year for the 49ers? \ud83c\udfc6",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-18T13:37:45+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KfKRkZlIIQc",
+   "title": "How will Texas Tech play against Miami?",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2026-12-18T13:28:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "aWsjM5Hhzls",
    "title": "Can Andy Dalton Sustain Drake London's Production? #nfl",
@@ -10728,84 +10800,9 @@
    "published": "2026-12-14T15:55:13+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "guLw6HWJakw",
-   "title": "Interception for the hometown kid!Next up: #CINatCAR Dec 20 at 1:00 PM on Fox",
-   "league": "nfl",
-   "channel": "Cincinnati Bengals",
-   "published": "2026-12-14T15:44:59+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "tJlsygYBQmk",
-   "title": "Holiday Magic via JBB \ud83c\udf81",
-   "league": "ncaab",
-   "channel": "Duke Basketball",
-   "published": "2026-12-14T15:01:07+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "2zEC_aZqe8E",
-   "title": "When your birthday falls on Victory Monday, we celebrate. #CINatCAR on Dec 20 at 1:00 pm on Fox",
-   "league": "nfl",
-   "channel": "Cincinnati Bengals",
-   "published": "2026-12-14T14:40:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "5SURGnau2rU",
-   "title": "It\u2019s DUB DAY \ud83e\udd73 #broncos #win #denver #celly",
-   "league": "nfl",
-   "channel": "Denver Broncos",
-   "published": "2026-12-14T14:36:42+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "qm6IDYDGkTI",
-   "title": "Gloves off. Game over. \ud83d\udd25",
-   "league": "nfl",
-   "channel": "NFL Network",
-   "published": "2026-12-14T14:11:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "CNAEXfiWArc",
-   "title": "Fighting right along them",
-   "league": "nhl",
-   "channel": "Toronto Maple Leafs",
-   "published": "2026-12-14T14:00:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "UGNvMrytA6k",
-   "title": "VICTORY MONDAY VIBES \ud83d\udcc8\ud83e\udd73 #victory #celebration #dance #buccaneers #nfl",
-   "league": "nfl",
-   "channel": "Tampa Bay Buccaneers",
-   "published": "2026-12-14T14:00:36+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "pl6QkdmIKt8",
-   "title": "All about the Smiles",
-   "league": "nhl",
-   "channel": "Toronto Maple Leafs",
-   "published": "2026-12-14T14:00:16+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "-Eep_LuOeVw",
-  "-GRW3f_JVFg",
-  "-KNwn4yuTdA",
   "-LekrNAwEoU",
   "-N-BGDa2Z5w",
   "-NjYiLKCU5U",
@@ -11579,6 +11576,7 @@
   "OkjnD8cLlfY",
   "Olbo1pLc4Oo",
   "OlmPqM5pL4g",
+  "OpKQ37Tw9jY",
   "OrDNeHSjPrI",
   "Orgix5Y1wdg",
   "OspoGMHV1ZE",
@@ -11834,6 +11832,7 @@
   "WBxG0kV6mP4",
   "WHb4nWG0J3Q",
   "WKQKLdDsO6I",
+  "WLZIR18WcsA",
   "WMMVBquAcIk",
   "WMUlc7hjttA",
   "WOoBM_tAURo",
@@ -12190,6 +12189,7 @@
   "fXLuKdmczXk",
   "fco6grcUBHE",
   "fdSa5XI3HHQ",
+  "ffTEoK2SAy0",
   "fgpCs9HHG2M",
   "fhvinRoBqtM",
   "fkmEOxOxtq8",

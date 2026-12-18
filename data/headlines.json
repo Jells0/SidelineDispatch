@@ -1,19 +1,369 @@
 {
- "updated": "2026-12-18T13:34:48+00:00",
+ "updated": "2026-12-18T14:26:37+00:00",
  "items": [
   {
-   "title": "The unusual routine Barcelona forward Anthony Gordon uses to prepare for matches \u2013 report",
-   "link": "https://sports.yahoo.com/soccer/articles/unusual-routine-barcelona-forward-anthony-132000665.html",
+   "title": "\u2018I\u2019d be scared to have him back\u2019: Urban Meyer weighs in on Jeremiah Smith\u2019s possible return to Ohio State",
+   "link": "https://sports.yahoo.com/college-football/articles/d-scared-him-back-urban-142014599.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:20:14+00:00"
+  },
+  {
+   "title": "Michigan Could Hire Former Michigan State Defensive Coordinator",
+   "link": "https://sports.yahoo.com/college-football/articles/michigan-could-hire-former-michigan-142000142.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:20:00+00:00"
+  },
+  {
+   "title": "UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash",
+   "link": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash/",
+   "source": "CBS Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:15:30+00:00"
+  },
+  {
+   "title": "Barry's 'still got a lot to improve on' - Moyes",
+   "link": "https://sports.yahoo.com/soccer/articles/barrys-still-got-lot-improve-141329541.html",
    "source": "Yahoo Sports",
    "league": "epl",
-   "published": "2026-12-18T13:20:00+00:00"
+   "published": "2026-12-18T14:13:29+00:00"
+  },
+  {
+   "title": "Overachieving Boise State gets another shot in the CFP, this time against Texas on Saturday",
+   "link": "https://sports.yahoo.com/college-football/articles/overachieving-boise-state-gets-another-141100743.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:11:00+00:00"
+  },
+  {
+   "title": "Newspaper highlights Amorim\u2019s two Italian words on Milan and transfer market",
+   "link": "https://sports.yahoo.com/soccer/articles/newspaper-highlights-amorim-two-italian-141100381.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:11:00+00:00"
+  },
+  {
+   "title": "Kansas City Royals news: The Royals build houses for the community",
+   "link": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-royals-140939994.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T14:09:39+00:00"
+  },
+  {
+   "title": "Frick on defensive boost, 'special' Celtic game & shutting up",
+   "link": "https://sports.yahoo.com/soccer/articles/frick-defensive-boost-special-celtic-140407359.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:04:07+00:00"
+  },
+  {
+   "title": "Jaguars games as Christmas movies",
+   "link": "https://sports.yahoo.com/nfl/articles/jaguars-games-christmas-movies-140400026.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T14:04:00+00:00"
+  },
+  {
+   "title": "Bobcats ready for playoff rematch with Lumberjacks",
+   "link": "https://sports.yahoo.com/college-football/articles/bobcats-ready-playoff-rematch-lumberjacks-140300358.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:03:00+00:00"
+  },
+  {
+   "title": "College football bowl games today: TV schedule for Friday, including CFP opener",
+   "link": "https://sports.yahoo.com/college-football/articles/college-football-bowl-games-today-140210535.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:02:10+00:00"
+  },
+  {
+   "title": "Gophers football: Which Minnesota players are coming back and who is still to be determined?",
+   "link": "https://sports.yahoo.com/college-football/articles/gophers-football-minnesota-players-coming-140200570.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:02:00+00:00"
+  },
+  {
+   "title": "\ud83c\udfa7 Fulham preview - plus what will January bring?",
+   "link": "https://sports.yahoo.com/soccer/articles/fulham-preview-plus-january-bring-140144091.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:01:44+00:00"
+  },
+  {
+   "title": "How many kickers will Rams use against Cowboys?",
+   "link": "https://sports.yahoo.com/nfl/articles/many-kickers-rams-against-cowboys-140100845.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T14:01:00+00:00"
+  },
+  {
+   "title": "Orediggers have heavy Flathead Valley influence",
+   "link": "https://sports.yahoo.com/college-football/articles/orediggers-heavy-flathead-valley-influence-140100831.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:01:00+00:00"
+  },
+  {
+   "title": "Friday Flakes: Nebraska Football Finds Itself in Quite a Scheduling Pickle for the 2027 Season",
+   "link": "https://sports.yahoo.com/college-football/articles/friday-flakes-nebraska-football-finds-140100939.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:01:00+00:00"
+  },
+  {
+   "title": "Clarke-Reid explains why Agyemang\u2019s ACL recovery has taken so long",
+   "link": "https://sports.yahoo.com/womens-college-basketball/articles/clarke-reid-explains-why-agyemang-140100387.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:01:00+00:00"
+  },
+  {
+   "title": "Bills news: Key matchups to know and players to watch vs. Bears",
+   "link": "https://sports.yahoo.com/nfl/articles/bills-news-key-matchups-know-140047307.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T14:00:47+00:00"
+  },
+  {
+   "title": "Buckeyes' 2027 Schedule Highlighted By Historic Early Season Matchup",
+   "link": "https://sports.yahoo.com/college-football/articles/buckeyes-2027-schedule-highlighted-historic-140039499.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:00:39+00:00"
+  },
+  {
+   "title": "Vance Joseph and Broncos\u2019 defense preparing for rematch versus Raiders",
+   "link": "https://sports.yahoo.com/nfl/articles/vance-joseph-broncos-defense-preparing-140000632.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "The strange failure despite a historic Cowboys offense",
+   "link": "https://sports.yahoo.com/nfl/articles/strange-failure-despite-historic-cowboys-140000483.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "What is the most drastic, yet realistic move that the Phillies can still make?",
+   "link": "https://sports.yahoo.com/mlb/articles/most-drastic-yet-realistic-move-140000028.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Let\u2019s Remember Some Orioles: Dick Hall",
+   "link": "https://sports.yahoo.com/mlb/articles/let-remember-orioles-dick-hall-140000398.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Detroit Tigers News: MLB lockout, CBA negotiations, Hall of Fame, Paul Skenes",
+   "link": "https://sports.yahoo.com/mlb/articles/detroit-tigers-news-mlb-lockout-140000972.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Is it vacation time yet?",
+   "link": "https://sports.yahoo.com/general/articles/vacation-time-yet-140000155.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Jake Dickert\u2019s best quotes from introductory press conference",
+   "link": "https://sports.yahoo.com/college-football/articles/jake-dickert-best-quotes-introductory-140000713.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Mountaintop View 12-18-26: Boise State/Texas, Fresno State, Wyoming, New Mexico Coach, Hauss Hejny",
+   "link": "https://sports.yahoo.com/college-football/articles/mountaintop-view-12-18-26-140000586.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "AC MILAN vs. COMO: OPPONENT REVIEW",
+   "link": "https://sports.yahoo.com/soccer/articles/ac-milan-vs-como-opponent-140000431.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "Gasperini: \u2018Harsh\u2019 two-game ban, Hermoso doubt for Juventus clash",
+   "link": "https://sports.yahoo.com/soccer/articles/gasperini-harsh-two-game-ban-135600746.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:56:00+00:00"
+  },
+  {
+   "title": "Save the Caps: How Vancouver Whitecaps supporters are fighting to preserve 50 years of soccer history",
+   "link": "https://www.cbssports.com/soccer/news/save-the-caps-how-vancouver-whitecaps-supporters-are-fighting-to-preserve-50-years-of-soccer-history/",
+   "source": "CBS Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:54:57+00:00"
+  },
+  {
+   "title": "Exploring transfer portal quarterback options for Purdue football's 2027 roster",
+   "link": "https://sports.yahoo.com/college-football/articles/exploring-transfer-portal-quarterback-options-135346495.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T13:53:46+00:00"
+  },
+  {
+   "title": "Wilder keen for Blades to strengthen in January",
+   "link": "https://sports.yahoo.com/college-football/articles/wilder-keen-blades-strengthen-january-125757895.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:51:31+00:00"
+  },
+  {
+   "title": "Everton considering January move for Manchester United star",
+   "link": "https://sports.yahoo.com/soccer/articles/everton-considering-january-move-manchester-135000475.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:50:00+00:00"
+  },
+  {
+   "title": "Liverpool set to agree huge deal with forward",
+   "link": "https://sports.yahoo.com/soccer/articles/liverpool-set-agree-huge-deal-135000228.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:50:00+00:00"
   },
   {
    "title": "West Ham a game Birmingham are ready for - Davies",
    "link": "https://sports.yahoo.com/college-football/articles/west-ham-game-birmingham-ready-131901386.html",
    "source": "Yahoo Sports",
    "league": "epl",
-   "published": "2026-12-18T13:19:01+00:00"
+   "published": "2026-12-18T13:49:25+00:00"
+  },
+  {
+   "title": "Spanish journalist explains how Real Madrid could restructure Mbappe\u2019s contract: \u2018He wants to get closer to \u20ac50 million per season\u2019",
+   "link": "https://sports.yahoo.com/sports-business/articles/spanish-journalist-explains-real-madrid-134900611.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:49:00+00:00"
+  },
+  {
+   "title": "Glasgow City's Gibson announces Scotland retirement",
+   "link": "https://sports.yahoo.com/womens-college-basketball/articles/glasgow-citys-gibson-announces-scotland-134803975.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:48:03+00:00"
+  },
+  {
+   "title": "Braves News: Another MLB, MLBPA meeting, Mauricio Dub\u00f3n, and more",
+   "link": "https://sports.yahoo.com/mlb/articles/braves-news-another-mlb-mlbpa-134802804.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T13:48:02+00:00"
+  },
+  {
+   "title": "Ainsworth deserves 'collective' response - Albarus",
+   "link": "https://sports.yahoo.com/general/articles/ainsworth-deserves-collective-response-albarus-130238495.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:47:11+00:00"
+  },
+  {
+   "title": "Arsenal to face PSG in Champions League play-off",
+   "link": "https://sports.yahoo.com/womens-college-basketball/articles/arsenal-face-psg-champions-league-125723365.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:44:04+00:00"
+  },
+  {
+   "title": "Boateng hoping Argyle fans 'scream and shout'",
+   "link": "https://sports.yahoo.com/college-football/articles/boateng-hoping-argyle-fans-scream-130719780.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:43:59+00:00"
+  },
+  {
+   "title": "Packers\u2019 familiarity with Dolphins cuts both ways",
+   "link": "https://sports.yahoo.com/nfl/articles/packers-familiarity-dolphins-cuts-both-134000870.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T13:40:00+00:00"
+  },
+  {
+   "title": "Sporting Gijon CEO reacts to drawing Barcelona in Copa del Rey: \u2018They are the team in best form in Spanish football\u2019",
+   "link": "https://sports.yahoo.com/soccer/articles/sporting-gijon-ceo-reacts-drawing-134000029.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:40:00+00:00"
+  },
+  {
+   "title": "Maswanhise in the middle - is that Motherwell's answer?",
+   "link": "https://sports.yahoo.com/soccer/articles/maswanhise-middle-motherwells-answer-133905489.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:39:05+00:00"
+  },
+  {
+   "title": "College football upset watch features Iowa, FAU among six underdogs on CFP weekend",
+   "link": "https://sports.yahoo.com/college-football/articles/college-football-upset-watch-features-133827117.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T13:38:27+00:00"
+  },
+  {
+   "title": "Why Thomas Castellanos is allowed to play for Texas Tech in College Football Playoff",
+   "link": "https://sports.yahoo.com/college-football/articles/why-thomas-castellanos-allowed-play-133531029.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T13:35:31+00:00"
+  },
+  {
+   "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+   "link": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-18T13:35:13+00:00"
+  },
+  {
+   "title": "Browns schedule, playoffs: Week 15 versus Giants important, but least important game left",
+   "link": "https://sports.yahoo.com/nfl/articles/browns-schedule-playoffs-week-15-133331334.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T13:33:31+00:00"
+  },
+  {
+   "title": "Chiefs News: George Karlaftis leads the NFL in QB pressures",
+   "link": "https://sports.yahoo.com/nfl/articles/chiefs-news-george-karlaftis-leads-133000001.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-18T13:30:00+00:00"
+  },
+  {
+   "title": "Mets Morning News: Will it still be called Citi Field?",
+   "link": "https://sports.yahoo.com/mlb/articles/mets-morning-news-still-called-133000336.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-18T13:30:00+00:00"
+  },
+  {
+   "title": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
+   "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
+   "source": "CBS Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:23:37+00:00"
+  },
+  {
+   "title": "The unusual routine Barcelona forward Anthony Gordon uses to prepare for matches \u2013 report",
+   "link": "https://sports.yahoo.com/soccer/articles/unusual-routine-barcelona-forward-anthony-132000665.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-18T13:20:00+00:00"
   },
   {
    "title": "Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution",
@@ -58,13 +408,6 @@
    "published": "2026-12-18T13:09:00+00:00"
   },
   {
-   "title": "Boateng hoping Argyle fans 'scream and shout'",
-   "link": "https://sports.yahoo.com/college-football/articles/boateng-hoping-argyle-fans-scream-130719780.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T13:07:19+00:00"
-  },
-  {
    "title": "A key selection decision may help Manchester City unlock Hull City",
    "link": "https://sports.yahoo.com/soccer/articles/key-selection-decision-may-help-130600317.html",
    "source": "Yahoo Sports",
@@ -84,13 +427,6 @@
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2026-12-18T13:03:19+00:00"
-  },
-  {
-   "title": "Ainsworth deserves 'collective' response - Albarus",
-   "link": "https://sports.yahoo.com/general/articles/ainsworth-deserves-collective-response-albarus-130238495.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T13:02:38+00:00"
   },
   {
    "title": "Colorado football DL Sedrick Smith plans to enter transfer portal",
@@ -140,6 +476,13 @@
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2026-12-18T13:00:36+00:00"
+  },
+  {
+   "title": "BYU vs. Indiana radio coverage: Station, channel, streaming to listen live to CFP playoff game broadcast",
+   "link": "https://sports.yahoo.com/college-football/articles/byu-vs-indiana-radio-coverage-130001123.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-18T13:00:01+00:00"
   },
   {
    "title": "Question of the Day: Would you rather the Bears be the 2-seed or 5-seed?",
@@ -268,20 +611,6 @@
    "published": "2026-12-18T12:58:00+00:00"
   },
   {
-   "title": "Wilder keen for Blades to strengthen in January",
-   "link": "https://sports.yahoo.com/college-football/articles/wilder-keen-blades-strengthen-january-125757895.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T12:57:57+00:00"
-  },
-  {
-   "title": "Arsenal to face PSG in Champions League play-off",
-   "link": "https://sports.yahoo.com/womens-college-basketball/articles/arsenal-face-psg-champions-league-125723365.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T12:57:23+00:00"
-  },
-  {
    "title": "BYU's Kalani Sitake sought Curt Cignetti's wisdom. Now he must beat him",
    "link": "https://sports.yahoo.com/college-football/articles/byus-kalani-sitake-sought-curt-125357690.html",
    "source": "Yahoo Sports",
@@ -373,7 +702,7 @@
    "published": "2026-12-18T12:34:00+00:00"
   },
   {
-   "title": "Arsenal women learn Champions League playoff opponents",
+   "title": "Arsenal women learn Champions League playoff opponents with tough run to final ahead",
    "link": "https://sports.yahoo.com/womens-college-basketball/articles/arsenal-women-learn-champions-league-123300921.html",
    "source": "Yahoo Sports",
    "league": "epl",
@@ -548,13 +877,6 @@
    "published": "2026-12-18T12:02:29+00:00"
   },
   {
-   "title": "Manchester United facing defensive injury crisis ahead of Arsenal game",
-   "link": "https://sports.yahoo.com/soccer/articles/manchester-united-facing-defensive-injury-120100163.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T12:01:00+00:00"
-  },
-  {
    "title": "The Commanders defense has a 3rd down problem - Daily Slop",
    "link": "https://sports.yahoo.com/nfl/articles/commanders-defense-3rd-down-problem-120000877.html",
    "source": "Yahoo Sports",
@@ -587,6 +909,20 @@
    "link": "https://sports.yahoo.com/nfl/articles/postpulpit-mailbag-patriots-upset-chiefs-120000020.html",
    "source": "Yahoo Sports",
    "league": "nfl",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "Despite rumors, Celtics should not pursue an Anthony Davis trade",
+   "link": "https://sports.yahoo.com/nba/articles/despite-rumors-celtics-not-pursue-120000335.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "title": "The Suns are operating on two timelines and prioritizing only one",
+   "link": "https://sports.yahoo.com/nba/articles/suns-operating-two-timelines-prioritizing-120000348.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
    "published": "2026-12-18T12:00:00+00:00"
   },
   {
@@ -653,20 +989,6 @@
    "published": "2026-12-18T12:00:00+00:00"
   },
   {
-   "title": "Journalist urges Real Madrid to sell fringe duo to fund move for new midfielder",
-   "link": "https://sports.yahoo.com/soccer/articles/journalist-urges-real-madrid-sell-115900689.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:59:00+00:00"
-  },
-  {
-   "title": "Motherwell v Dundee: Pick of the stats",
-   "link": "https://sports.yahoo.com/soccer/articles/motherwell-v-dundee-pick-stats-115824644.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:58:24+00:00"
-  },
-  {
    "title": "Thomas Castellanos\u2019 triumphant post after CFP clearance says it all",
    "link": "https://sports.yahoo.com/college-football/articles/thomas-castellanos-triumphant-post-cfp-115719004.html",
    "source": "Yahoo Sports",
@@ -681,18 +1003,11 @@
    "published": "2026-12-18T11:56:00+00:00"
   },
   {
-   "title": "Millwall in a better place - Neil",
-   "link": "https://sports.yahoo.com/soccer/articles/millwall-better-place-neil-115243850.html",
+   "title": "Preview: Wizards host Knicks on Friday",
+   "link": "https://sports.yahoo.com/nba/articles/preview-wizards-host-knicks-friday-115534957.html",
    "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:52:43+00:00"
-  },
-  {
-   "title": "Man Utd boss Pochettino happy with Rashford talks",
-   "link": "https://sports.yahoo.com/soccer/articles/man-utd-boss-pochettino-happy-114028946.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:52:37+00:00"
+   "league": "nba",
+   "published": "2026-12-18T11:55:34+00:00"
   },
   {
    "title": "Game 36 \u2013 Canadiens vs. Sabres: Big Game Against Divisional Rival",
@@ -700,41 +1015,6 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-18T11:52:21+00:00"
-  },
-  {
-   "title": "Augsburg\u2019s Michael Gregoritsch cracks another Bundesliga record and approaches 300-match milestone",
-   "link": "https://sports.yahoo.com/soccer/articles/augsburg-michael-gregoritsch-cracks-another-115200141.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:52:00+00:00"
-  },
-  {
-   "title": "Marseille receive points deduction by Ligue 1\u2019s financial watchdog",
-   "link": "https://sports.yahoo.com/sports-business/articles/marseille-receive-points-deduction-ligue-115043316.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:50:43+00:00"
-  },
-  {
-   "title": "Chelsea injury latest: Moises Caicedo, Joao Pedro and more",
-   "link": "https://sports.yahoo.com/soccer/articles/chelsea-injury-latest-moises-caicedo-115000716.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:50:00+00:00"
-  },
-  {
-   "title": "Hugo Ekitike has Liverpool fans excited after latest fitness hint",
-   "link": "https://sports.yahoo.com/soccer/articles/hugo-ekitike-liverpool-fans-excited-115000183.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:50:00+00:00"
-  },
-  {
-   "title": "Ravanelli: Fearful Juventus players are \u2018betraying\u2019 Spalletti",
-   "link": "https://sports.yahoo.com/soccer/articles/ravanelli-fearful-juventus-players-betraying-115000352.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:50:00+00:00"
   },
   {
    "title": "4 Iowa football stars among ESPN's top 50 players in CFP field",
@@ -751,32 +1031,11 @@
    "published": "2026-12-18T11:44:32+00:00"
   },
   {
-   "title": "End of an era: Valencia CF confirm sale of Mestalla site \ud83c\udfdf\ufe0f",
-   "link": "https://sports.yahoo.com/sports-business/articles/end-era-valencia-cf-confirm-114200179.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:42:00+00:00"
-  },
-  {
-   "title": "Pochettino on team news, transfer involvement and Rashford video",
-   "link": "https://sports.yahoo.com/soccer/articles/pochettino-team-news-transfer-involvement-114033668.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:40:33+00:00"
-  },
-  {
    "title": "Where the St. Louis Cardinals 40-man roster stands today",
    "link": "https://sports.yahoo.com/mlb/articles/where-st-louis-cardinals-40-114000221.html",
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-18T11:40:00+00:00"
-  },
-  {
-   "title": "McLeish on Sule, embracing interest & search for consistency",
-   "link": "https://sports.yahoo.com/college-sports/articles/mcleish-sule-embracing-interest-search-113139589.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-18T11:37:45+00:00"
   },
   {
    "title": "Pop-Tarts Bowl? More like Cool Kids Bowl. Why it matters for Oklahoma State football",
@@ -807,59 +1066,10 @@
    "published": "2026-12-18T11:30:00+00:00"
   },
   {
-   "title": "Josh Pate Reveals Which Team He Trusts In Tennessee-Iowa Playoff Game",
-   "link": "https://sports.yahoo.com/college-football/articles/josh-pate-reveals-team-trusts-113000326.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:30:00+00:00"
-  },
-  {
-   "title": "Michigan\u2019s Jake Dickert Leaves College Football Fans Divided With Recycled Speech at Introductory Press Conference",
-   "link": "https://sports.yahoo.com/college-football/articles/michigan-jake-dickert-leaves-college-113000360.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:30:00+00:00"
-  },
-  {
-   "title": "OU football bowl practices offer Jason Witten opportunity to implement offense",
-   "link": "https://sports.yahoo.com/college-football/articles/ou-football-bowl-practices-offer-111612162.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:16:12+00:00"
-  },
-  {
-   "title": "CBS shares Iowa football, CFP QB power rankings",
-   "link": "https://sports.yahoo.com/college-football/articles/cbs-shares-iowa-football-cfp-111605267.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:16:05+00:00"
-  },
-  {
-   "title": "The question Luke Fickell wants answered by every player Wisconsin attempts to retain",
-   "link": "https://sports.yahoo.com/college-football/articles/luke-fickell-wants-answered-every-111558009.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:15:58+00:00"
-  },
-  {
    "title": "Swanson: Justin Herbert and Chargers don't need wins amid lost season. They need Jeremiah Smith",
    "link": "https://sports.yahoo.com/nfl/articles/swanson-justin-herbert-chargers-dont-111500617.html",
    "source": "Yahoo Sports",
    "league": "nfl",
-   "published": "2026-12-18T11:15:00+00:00"
-  },
-  {
-   "title": "New Mexico State poaches Kentucky analyst Adam Kleffner, proving Will Stein\u2019s blueprint is working",
-   "link": "https://sports.yahoo.com/college-football/articles/mexico-state-poaches-kentucky-analyst-111500210.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:15:00+00:00"
-  },
-  {
-   "title": "How to watch Boise State vs Texas: TV info, kickoff time, preview, storylines for 2026-27 CFP first round",
-   "link": "https://sports.yahoo.com/college-football/articles/watch-boise-state-vs-texas-111500478.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
    "published": "2026-12-18T11:15:00+00:00"
   },
   {
@@ -891,46 +1101,11 @@
    "published": "2026-12-18T11:06:54+00:00"
   },
   {
-   "title": "Where 'College GameDay' is headed in the first-round of the CFP",
-   "link": "https://sports.yahoo.com/college-football/articles/where-college-gameday-headed-first-110623556.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:06:23+00:00"
-  },
-  {
    "title": "Chicago Bears about to find out if they're contender or pretender | Opinion",
    "link": "https://sports.yahoo.com/nfl/articles/chicago-bears-theyre-contender-pretender-110610765.html",
    "source": "Yahoo Sports",
    "league": "nfl",
    "published": "2026-12-18T11:06:10+00:00"
-  },
-  {
-   "title": "Who is calling plays for Alabama in Gasparilla Bowl vs Cincinnati?",
-   "link": "https://sports.yahoo.com/college-football/articles/calling-plays-alabama-gasparilla-bowl-110508500.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:05:08+00:00"
-  },
-  {
-   "title": "Is Jay Hill coaching in Gasparilla Bowl? Who is coaching Cincinnati vs Alabama?",
-   "link": "https://sports.yahoo.com/college-football/articles/jay-hill-coaching-gasparilla-bowl-110422503.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:04:22+00:00"
-  },
-  {
-   "title": "Why is Indiana playing BYU on road? CFP committee unimpressed with Big Ten champion",
-   "link": "https://sports.yahoo.com/college-football/articles/why-indiana-playing-byu-road-110415934.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:04:15+00:00"
-  },
-  {
-   "title": "Why is Alabama playing in Gasparilla Bowl, not CFP? Here's what happened",
-   "link": "https://sports.yahoo.com/college-football/articles/why-alabama-playing-gasparilla-bowl-110407935.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:04:07+00:00"
   },
   {
    "title": "What is the NFL Saturday schedule? Matchups, TV channels for Week 15 games",
@@ -940,39 +1115,11 @@
    "published": "2026-12-18T11:04:00+00:00"
   },
   {
-   "title": "Wisconsin defensive lineman accepts invite to 2027 American Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/wisconsin-defensive-lineman-accepts-invite-110320898.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:03:20+00:00"
-  },
-  {
    "title": "NBA teams facing the most pressure two months before trade deadline",
    "link": "https://sports.yahoo.com/nba/articles/nba-teams-facing-most-pressure-110250006.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-18T11:02:50+00:00"
-  },
-  {
-   "title": "Can Miami Hurricanes win the national championship? 3 reasons why they could",
-   "link": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-win-national-championship-110217148.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:02:17+00:00"
-  },
-  {
-   "title": "Is Alabama's Ryan Coleman-Williams playing in Gasparilla Bowl? What to know",
-   "link": "https://sports.yahoo.com/college-football/articles/alabamas-ryan-coleman-williams-playing-110144118.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:01:44+00:00"
-  },
-  {
-   "title": "Who Georgia Should Be Rooting for in Friday Night Showdown Between Indiana and BYU",
-   "link": "https://sports.yahoo.com/college-football/articles/georgia-rooting-friday-night-showdown-110036898.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-18T11:00:36+00:00"
   },
   {
    "title": "\"Nice, Calming Effect\": Red Wings Benefit From Michal Postava In Second Straight Win",
@@ -1101,25 +1248,11 @@
    "published": "2026-12-18T10:00:00+00:00"
   },
   {
-   "title": "6 teams, 6 flaws: Where Shedeur Sanders' Browns and NFL's wild-card hopefuls could fall short",
-   "link": "https://sports.yahoo.com/nfl/article/6-teams-6-flaws-where-shedeur-sanders-browns-and-nfls-wild-card-hopefuls-could-fall-short-095446774.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T09:54:46+00:00"
-  },
-  {
    "title": "Blues visit the Capitals following McTavish's 2-goal performance",
    "link": "https://sports.yahoo.com/nhl/articles/blues-visit-capitals-following-mctavishs-091034252.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-18T09:10:34+00:00"
-  },
-  {
-   "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-   "link": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T09:00:00+00:00"
   },
   {
    "title": "'We Are All Together': Mammoth Shut Out Defending Stanley Cup Champions",
@@ -1136,20 +1269,6 @@
    "published": "2026-12-18T08:26:09+00:00"
   },
   {
-   "title": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football",
-   "link": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T08:19:00+00:00"
-  },
-  {
-   "title": "49ers\u2019 fan invasion of Chargers on another level: \u2018Even stronger\u2019 than vs. Rams",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-fan-invasion-chargers-another-080924346.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T08:09:24+00:00"
-  },
-  {
    "title": "Game Preview: San Antonio Spurs vs. Chicago Bulls",
    "link": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000358.html",
    "source": "Yahoo Sports",
@@ -1157,46 +1276,11 @@
    "published": "2026-12-18T08:00:00+00:00"
   },
   {
-   "title": "Roob's Observations: Reasons to think Saquon Barkley has a lot of football left",
-   "link": "https://sports.yahoo.com/nfl/articles/roobs-observations-reasons-think-saquon-070000550.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T07:00:00+00:00"
-  },
-  {
-   "title": "Eagles notebook: Joe Milton plans on learning all he can from Tom Brady",
-   "link": "https://sports.yahoo.com/nfl/articles/eagles-notebook-joe-milton-plans-070000439.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T07:00:00+00:00"
-  },
-  {
-   "title": "Does former Raiders QB Derek Carr have future as a coach? What to know",
-   "link": "https://sports.yahoo.com/high-school-sports/articles/does-former-raiders-qb-derek-055710996.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T05:57:10+00:00"
-  },
-  {
    "title": "Utah Jazz vs Boston Celtics: Preview, Injury Report, How to Watch",
    "link": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-053347019.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-18T05:33:47+00:00"
-  },
-  {
-   "title": "49ers fans take over SoFi Stadium, watch Niners roll Chargers: TNF winners, losers",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-fans-over-sofi-stadium-051902835.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T05:19:02+00:00"
-  },
-  {
-   "title": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
-   "link": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-top-50-big-board-features-6-qbs-including-a-pair-in-the-top-10-050911091.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T05:09:11+00:00"
   },
   {
    "title": "Joel Embiid responds to trade rumors \u2014 on and off the court",
@@ -1232,20 +1316,6 @@
    "source": "CBS Sports",
    "league": "nfl",
    "published": "2026-12-18T04:53:33+00:00"
-  },
-  {
-   "title": "49ers were brilliant yet maddening in win over Chargers",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T04:46:36+00:00"
-  },
-  {
-   "title": "The 49ers are in first in the NFC playoff picture, but how big is their lead now?",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-first-nfc-playoff-picture-043328696.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-18T04:46:28+00:00"
   },
   {
    "title": "'He Gave Us A Chance To Win': Murashov Outstanding In Otherwise Lackluster Penguins' Overtime Loss To Kings",
@@ -1505,6 +1575,13 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-18T00:00:11+00:00"
+  },
+  {
+   "title": "49ers continue to look like the NFL's team to beat as they blast Chargers",
+   "link": "https://sports.yahoo.com/nfl/live/49ers-continue-to-look-like-the-nfls-team-to-beat-as-they-blast-chargers-140624385.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-17T23:50:50+00:00"
   },
   {
    "title": "What would you think of a designated free agency signing period?",
@@ -1941,32 +2018,11 @@
    "published": "2026-12-17T18:31:24+00:00"
   },
   {
-   "title": "Knicks Bulletin: \u2018It\u2019s like standing in front of a train\u2019",
-   "link": "https://sports.yahoo.com/nba/articles/knicks-bulletin-standing-front-train-183000685.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-17T18:30:00+00:00"
-  },
-  {
-   "title": "VOTE: Does Kevin Durant need more shot attempts?",
-   "link": "https://sports.yahoo.com/nba/articles/vote-does-kevin-durant-more-182521171.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-17T18:25:21+00:00"
-  },
-  {
    "title": "LLockout Diaries: A baseball reading list",
    "link": "https://sports.yahoo.com/collectibles/articles/llockout-diaries-baseball-reading-list-181903291.html",
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-17T18:19:03+00:00"
-  },
-  {
-   "title": "Boston Celtics extend Brad Steven's contract to remain as head of basketball operations",
-   "link": "https://sports.yahoo.com/nba/articles/boston-celtics-extend-brad-stevens-181808297.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-17T18:18:08+00:00"
   },
   {
    "title": "Indiana vs. BYU weather forecast: What to expect from cold field conditions in CFP first-round clash",
@@ -2095,20 +2151,6 @@
    "published": "2026-12-17T16:30:17+00:00"
   },
   {
-   "title": "Yankees Potential Free Agent Target: Brock Burke",
-   "link": "https://sports.yahoo.com/mlb/articles/yankees-potential-free-agent-target-163000909.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:30:00+00:00"
-  },
-  {
-   "title": "Dodgers 2026 season reviews",
-   "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:23:08+00:00"
-  },
-  {
    "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
    "link": "https://www.cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl/",
    "source": "CBS Sports",
@@ -2130,46 +2172,11 @@
    "published": "2026-12-17T16:15:18+00:00"
   },
   {
-   "title": "Tigers sign LHP John Rooney to minor-league deal",
-   "link": "https://sports.yahoo.com/mlb/articles/tigers-sign-lhp-john-rooney-161254924.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:12:54+00:00"
-  },
-  {
-   "title": "2026 Dodgers season review: Chuckie Robinson",
-   "link": "https://sports.yahoo.com/mlb/articles/2026-dodgers-season-review-chuckie-160400529.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:04:00+00:00"
-  },
-  {
    "title": "Four Chicago Blackhawks Are Eligible For 2027 NHL All-Star Game Voting",
    "link": "https://sports.yahoo.com/nhl/articles/four-chicago-blackhawks-eligible-2027-160352917.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-17T16:03:52+00:00"
-  },
-  {
-   "title": "Triston Casas provides a glimmer of hope for Red Sox fans amid a dark baseball winter",
-   "link": "https://sports.yahoo.com/mlb/articles/triston-casas-provides-glimmer-hope-160000804.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "title": "LSB Offseason Community Prospect Rankings \u2014 #9",
-   "link": "https://sports.yahoo.com/mlb/articles/lsb-offseason-community-prospect-rankings-160000887.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "title": "Eric Wagaman tried to provide depth for the Mets in 2026",
-   "link": "https://sports.yahoo.com/mlb/articles/eric-wagaman-tried-depth-mets-160000092.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-17T16:00:00+00:00"
   },
   {
    "title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
@@ -2361,6 +2368,13 @@
    "published": "2026-12-16T21:02:00+00:00"
   },
   {
+   "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
+   "link": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-16T20:59:40+00:00"
+  },
+  {
    "title": "Tennessee vs. Iowa: Which offense has the edge ahead of an expected CFP defensive slugfest",
    "link": "https://www.cbssports.com/college-football/news/tennessee-iowa-which-offense-has-edge-cfp-defensive-slugfest/",
    "source": "CBS Sports",
@@ -2403,6 +2417,13 @@
    "published": "2026-12-16T17:38:06+00:00"
   },
   {
+   "title": "Texas Tech's Cody Campbell backs playing Thomas Castellanos as CFP mulls possible forfeiture",
+   "link": "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-forfeit-cody-campbell/",
+   "source": "CBS Sports",
+   "league": "ncaaf",
+   "published": "2026-12-16T17:02:10+00:00"
+  },
+  {
    "title": "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates",
    "link": "https://www.cbssports.com/mlb/news/paul-skenes-pirates-contract-extension-negotiations-free-agency/",
    "source": "CBS Sports",
@@ -2415,27 +2436,6 @@
    "source": "CBS Sports",
    "league": "nhl",
    "published": "2026-12-16T15:43:55+00:00"
-  },
-  {
-   "title": "UEFA Women's Champions League Matchday 6: How to watch, schedule, what to know as league phase concludes",
-   "link": "https://www.cbssports.com/soccer/news/uefa-womens-champions-league-matchday-6-how-to-watch-schedule-what-to-know-as-league-phase-concludes/",
-   "source": "CBS Sports",
-   "league": "epl",
-   "published": "2026-12-15T21:00:31+00:00"
-  },
-  {
-   "title": "Serie A hot takes: Inter should change tactics; Juventus to replace manager?",
-   "link": "https://www.cbssports.com/soccer/news/serie-a-hot-takes-inter-should-change-tactics-juventus-to-replace-manager/",
-   "source": "CBS Sports",
-   "league": "epl",
-   "published": "2026-12-15T17:59:48+00:00"
-  },
-  {
-   "title": "Where to watch Carabao Cup games: Live stream, TV, kickoff time, storylines as Man City host Bradford City",
-   "link": "https://www.cbssports.com/soccer/news/where-to-watch-carabao-cup-games-live-stream-tv-kickoff-time-storylines-as-man-city-host-bradford-city/",
-   "source": "CBS Sports",
-   "league": "epl",
-   "published": "2026-12-15T17:59:11+00:00"
   },
   {
    "title": "What rules would you institute as MLB commissioner? Full ABS, roster expansion and more changes we want to see",
