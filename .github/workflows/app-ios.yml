@@ -1,7 +1,8 @@
 # Builds the Sideline Dispatch iPhone app and sends it to TestFlight.
 # Run it by hand: GitHub > Actions > "App - iPhone build (TestFlight)" > Run workflow.
 # Before the Apple secrets are added it still runs: it builds the app for the iPhone simulator to check it compiles.
-# Needs these repository secrets (Settings > Secrets and variables > Actions):
+# Team ID, API Key ID and Issuer ID are filled in below (not secret).
+# Needs one repository secret (Settings > Secrets and variables > Actions):
 #   APPLE_TEAM_ID   - your 10-character Team ID (developer.apple.com > Account > Membership)
 #   ASC_KEY_ID      - App Store Connect API key ID
 #   ASC_ISSUER_ID   - App Store Connect API issuer ID
@@ -22,9 +23,9 @@ jobs:
       run:
         working-directory: mobile
     env:
-      TEAM: ${{ secrets.APPLE_TEAM_ID }}
-      KEY_ID: ${{ secrets.ASC_KEY_ID }}
-      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+      TEAM: ${{ secrets.APPLE_TEAM_ID || 'PLRMD63SV7' }}
+      KEY_ID: ${{ secrets.ASC_KEY_ID || 'TW4Y5V3CDG' }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID || 'e5ad2231-d9c1-4aea-9da4-c4bad9ef9240' }}
     steps:
       - uses: actions/checkout@v4
 
