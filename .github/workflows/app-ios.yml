@@ -66,9 +66,14 @@ jobs:
 
       - name: Apple signing key
         if: steps.apple.outputs.ready == 'yes'
+        env:
+          P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
           mkdir -p "$RUNNER_TEMP/keys"
-          printf '%s' "${{ secrets.ASC_KEY_P8 }}" > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
+          # rebuild the key file cleanly, whatever line breaks the copy-paste left
+          body=$(printf '%s' "$P8" | tr -d '\r' | sed -e 's/-----[A-Z ]*-----//g' | tr -d ' \n\t')
+          { echo "-----BEGIN PRIVATE KEY-----"; printf '%s' "$body" | fold -w 64; echo; echo "-----END PRIVATE KEY-----"; } > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
+          if openssl pkey -in "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" -noout 2>/dev/null; then echo "Key file looks right"; else echo "::error::The ASC_KEY_P8 secret is not a complete Apple key file (${#body} key characters found; a full one has about 200)"; exit 1; fi
 
       - name: Build
         if: steps.apple.outputs.ready == 'yes'
