@@ -1,12 +1,75 @@
 {
- "updated": "2026-12-19T19:44:31+00:00",
+ "updated": "2026-12-19T20:11:52+00:00",
  "items": [
+  {
+   "id": "UjHsH8VeMa8",
+   "title": "WILD GAME \ud83d\udd25",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-19T20:00:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "1wAJFn3eI34",
+   "title": "Can't Have TWO Fashion Icons! \ud83d\udc85",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-19T19:49:41+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ERx__3Ljsqs",
+   "title": "Jack Hughes with a Short Goal vs. Boston Bruins",
+   "league": "nhl",
+   "channel": "New Jersey Devils",
+   "published": "2026-12-19T19:46:36+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "nROwrTmsiBo",
+   "title": "Alexander Meyer digs the ball with a brilliant reaction \ud83d\ude2e\u200d\ud83d\udca8\ud83e\udde4",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-19T19:43:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "4gS77Qer3c8",
+   "title": "The crossbar isn\u2019t a strikers best friend \ud83e\udee0\ud83d\ude33",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-19T19:43:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "XOx1Eg9bI1g",
    "title": "Keeping a positive mindset. #jackdoyle #anthonyrichardsonsr @LittleCaesarsPizza",
    "league": "nfl",
    "channel": "Indianapolis Colts",
    "published": "2026-12-19T19:37:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "o7RUCResPAE",
+   "title": "11 out of 10.",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-19T19:35:38+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "rVQ0BZNBCK8",
+   "title": "Seth Jones with a Goal vs. Calgary Flames",
+   "league": "nhl",
+   "channel": "Florida Panthers",
+   "published": "2026-12-19T19:32:39+00:00",
    "short": true,
    "us_ok": true
   },
@@ -34,6 +97,15 @@
    "league": "ncaaf",
    "channel": "ESPN College Football",
    "published": "2026-12-19T19:28:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "HY22lZIkU-8",
+   "title": "Jonathan Brooks TD gave us all the feels \ud83e\udd79\ud83d\ude4c",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-19T19:23:02+00:00",
    "short": true,
    "us_ok": true
   },
@@ -3620,19 +3692,19 @@
    "us_ok": true
   },
   {
-   "id": "lzcQXlWQ_OI",
-   "title": "Herbo was soo happy \ud83d\ude0a",
+   "id": "9Lhn2tIXIoE",
+   "title": "let's bring it up another notch this Sunday \ud83d\udcc8 #nfl #football #commanders #raisehail",
    "league": "nfl",
-   "channel": "NFL",
+   "channel": "Washington Commanders",
    "published": "2026-12-18T19:00:20+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "9Lhn2tIXIoE",
-   "title": "let's bring it up another notch this Sunday \ud83d\udcc8 #nfl #football #commanders #raisehail",
+   "id": "lzcQXlWQ_OI",
+   "title": "Herbo was soo happy \ud83d\ude0a",
    "league": "nfl",
-   "channel": "Washington Commanders",
+   "channel": "NFL",
    "published": "2026-12-18T19:00:20+00:00",
    "short": true,
    "us_ok": true
@@ -10728,86 +10800,9 @@
    "published": "2026-12-16T06:20:13+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "2BYgotfkP-A",
-   "title": "BTS @WhitecapsFC training with Yohei Takaoka\ud83c\udfa4 | MLS Cup pres by. @AudiUSA",
-   "league": "mls",
-   "channel": "MLS",
-   "published": "2026-12-16T05:47:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "k0RhkPoJBjA",
-   "title": "ANOTHER one for Cole Hutson!",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-16T05:45:27+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "4coSrLGUtCs",
-   "title": "Last year\u2019s defeat = motivation as Brian White and @WhitecapsFC chase MLS Cup pres. by @AudiUSA \ud83d\udc4f",
-   "league": "mls",
-   "channel": "MLS",
-   "published": "2026-12-16T05:42:18+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "rtawGVA-OJE",
-   "title": "The Glass Did NOTHING Wrong! \ud83d\ude2d\ud83d\udca5",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-16T05:29:57+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "b2F2ou7MMMw",
-   "title": "Carter Bryant on his first career start - Wemby tells him \u201cyou\u2019re an NBA starter now\u201d",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-16T05:27:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7IN9W7SmUFQ",
-   "title": "TUCK THAT CHAINNN #nba #basketball #denvernuggets #nbahighlights #demarderozan #friday",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-16T05:18:43+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Y6m1Gttjo78",
-   "title": "Ja Morant CREATES SPACE with a NASTY Double Cross & Knocks Down the Pull-Up",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-16T05:10:53+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "1zrvxegNLTQ",
-   "title": "OT penalty shot = DENIED; Every Shootout Attempt ALSO DENIED",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-16T04:58:06+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "BEVuf-0Kir8",
-  "BFJ4wH5rVKg",
-  "BGEwpMkCM9E",
-  "BIe7ArgHuaI",
-  "BKHYLb0J--0",
   "BMYuZNj9Omw",
   "BOVWgjOGGPo",
   "BO_tEXBoKYc",
@@ -10908,6 +10903,7 @@
   "DsZmP3aPepM",
   "DtG6wphjqSo",
   "DuJB4-zxdYM",
+  "DuVU47HWPFw",
   "E-FNEi-4WwI",
   "E1kILunTiLc",
   "E3Mj5aHQk6Y",
@@ -11026,6 +11022,7 @@
   "H0_DgDL3T8o",
   "H0bBdW9zWEE",
   "H3HwlCE3mcM",
+  "H3kD1u3iwk4",
   "H5aKV5mlXEc",
   "HB0yuAbBXCk",
   "HD28xBK8mGs",
@@ -11760,6 +11757,7 @@
   "_KVE-XJQZ3s",
   "_Kkxdj0Rhu8",
   "_M20UinGyhY",
+  "_PB4Dn1l_1E",
   "_Q8MniRGT3I",
   "_QjYzOKYIp4",
   "_RF5F7Mp5Fs",
@@ -11940,6 +11938,7 @@
   "dC_eY6jzOkg",
   "dF9hcOK2iKY",
   "dKHoVeTphLk",
+  "dMrTW9FQYvQ",
   "dURh1HbAWlY",
   "dUnwTPwYa28",
   "dV_PagRgBuI",
@@ -12698,6 +12697,7 @@
   "wshX4udye4E",
   "wvjmQu6qOBU",
   "wwf2tXtI0uY",
+  "x-60PtVXA_U",
   "x159C4dmLrA",
   "x5Bp4NoFm4o",
   "x627AEYSITQ",
