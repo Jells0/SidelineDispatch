@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T13:19:15+00:00",
+ "updated": "2026-12-19T13:54:01+00:00",
  "items": [
+  {
+   "id": "sQ4LmPt65bU",
+   "title": "season's greetings \ud83c\udf85",
+   "league": "nascar",
+   "channel": "NASCAR",
+   "published": "2026-12-19T13:15:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "NFspKfUcI94",
    "title": "Tour D\u00fcsseldorf's Christmas Market with the Ottawa Senators \ud83c\udde9\ud83c\uddea\ud83c\udf84",
@@ -10791,19 +10800,9 @@
    "published": "2026-12-16T01:00:29+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "WeFKsUTmuGo",
-   "title": "you love to see it",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-16T01:00:06+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "A5O0pyv38TE",
   "A63yuo8fXhM",
   "A84UHIlVJoc",
   "ACgkgk1d9_0",
@@ -11648,6 +11647,7 @@
   "WUXlbMbucFI",
   "WXci6ygRMYA",
   "WcfZWucO0JU",
+  "WddbcnOdwII",
   "We6Hus3SM-8",
   "WfM3bjnwXEU",
   "WfzvfcpmKP0",
