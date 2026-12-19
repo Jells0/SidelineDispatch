@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-19T07:34:19+00:00",
+ "updated": "2026-12-19T08:14:24+00:00",
  "items": [
+  {
+   "id": "G3kbeRfgFhI",
+   "title": "Thomas M\u00fcller and @WhitecapsFC have done it!!\ud83c\udfc6 // MLS Cup pres. by Audi",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-19T06:36:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "mZ9e0eSO46o",
+   "title": "@WhitecapsFC champagne showers!\ud83c\udfc6\ud83c\udf7e // MLS Cup pres. by Audi",
+   "league": "mls",
+   "channel": "MLS",
+   "published": "2026-12-19T06:34:25+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "LFfZEiR3Sak",
+   "title": "\"GET HOME SAFE\" \ud83e\udd76",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-19T06:27:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "acmqMSA6bN4",
    "title": "Taking note for the next #RamsHouse movie night \ud83c\udfa5\ud83c\udf7f #rams #shorts",
@@ -29,6 +56,15 @@
    "us_ok": true
   },
   {
+   "id": "x6ZjQ35OgdU",
+   "title": "THREE STRAIGHT 30+ GAMES FOR BOOK \ud83d\udd25",
+   "league": "nba",
+   "channel": "Phoenix Suns",
+   "published": "2026-12-19T05:38:53+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "VeBtq_V1_0I",
    "title": "M\u00fcller EMOTIONAL\ud83d\ude0d seeing young Whitecaps develop // MLS Cup Playoffs pres. by @AudiUSA",
    "league": "mls",
@@ -38,11 +74,29 @@
    "us_ok": true
   },
   {
+   "id": "txyCFft5Fjk",
+   "title": "MAN MAN DOUBLE-DOUBLE \ud83d\ude24",
+   "league": "nba",
+   "channel": "Phoenix Suns",
+   "published": "2026-12-19T05:37:51+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "7Pmq5JKEqtM",
    "title": "\u201cWhat is this\u201d \ud83d\ude2d New Strat Unlocked | #shorts",
    "league": "nba",
    "channel": "Golden State Warriors",
    "published": "2026-12-19T05:32:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "PTIg3c2o8iM",
+   "title": "Jarvo's feeling GOOD after that one \ud83e\udee8",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-19T05:30:28+00:00",
    "short": true,
    "us_ok": true
   },
@@ -88,6 +142,15 @@
    "league": "mls",
    "channel": "MLS",
    "published": "2026-12-19T05:12:38+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ASaa239P0gw",
+   "title": "That Backhand Takes Some SERIOUS Core! \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-19T05:12:09+00:00",
    "short": true,
    "us_ok": true
   },
@@ -187,6 +250,15 @@
    "league": "ncaaf",
    "channel": "ESPN College Football",
    "published": "2026-12-19T04:42:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "QWN-cQUdT9o",
+   "title": "BENNY OT WINNER!!!!!!! #nhl #hockey #buffalosabres",
+   "league": "nhl",
+   "channel": "Buffalo Sabres",
+   "published": "2026-12-19T04:42:17+00:00",
    "short": true,
    "us_ok": true
   },
@@ -1568,19 +1640,19 @@
    "us_ok": true
   },
   {
-   "id": "STvPjFNTsLg",
-   "title": "tidjane to tie \ud83d\udde3\ufe0f #highlight #charlottehornets #hivementality",
+   "id": "nLxor6-EojI",
+   "title": "MERRILL FOR THREE! #LetEmKnow",
    "league": "nba",
-   "channel": "Charlotte Hornets",
+   "channel": "Cleveland Cavaliers",
    "published": "2026-12-19T00:55:55+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "nLxor6-EojI",
-   "title": "MERRILL FOR THREE! #LetEmKnow",
+   "id": "STvPjFNTsLg",
+   "title": "tidjane to tie \ud83d\udde3\ufe0f #highlight #charlottehornets #hivementality",
    "league": "nba",
-   "channel": "Cleveland Cavaliers",
+   "channel": "Charlotte Hornets",
    "published": "2026-12-19T00:55:55+00:00",
    "short": true,
    "us_ok": true
@@ -10728,87 +10800,9 @@
    "published": "2026-12-16T00:29:38+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "euwTlP885Zs",
-   "title": "REINO PPG GETS US GOING",
-   "league": "nhl",
-   "channel": "Florida Panthers",
-   "published": "2026-12-16T00:26:33+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "d2dWmWwpbco",
-   "title": "Arseny Gritsyuk with a Short Goal vs. New York Rangers",
-   "league": "nhl",
-   "channel": "New Jersey Devils",
-   "published": "2026-12-16T00:23:04+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ARE37B_gIO4",
-   "title": "Declan Chisholm with a Short Goal vs. New York Rangers",
-   "league": "nhl",
-   "channel": "New Jersey Devils",
-   "published": "2026-12-16T00:21:44+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "6AdFJ5_ARJA",
-   "title": "Pregame in Detroit \ud83e\udee1 \ud83e\udee1 #lakings #hockey",
-   "league": "nhl",
-   "channel": "LA Kings",
-   "published": "2026-12-16T00:17:34+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "9oOkFr-7_wI",
-   "title": "Santa\u2019s got flow, and there\u2019s something you should know \ud83d\udc40",
-   "league": "nfl",
-   "channel": "Kansas City Chiefs",
-   "published": "2026-12-16T00:12:53+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "PB7exSGcXBI",
-   "title": "Shedeur knows: part of being \"him\" is acting like it. #nfl #football #cleveland #browns",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-16T00:04:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "_uPV0lpkNm4",
-   "title": "Why Jaxon Smith-Njigba Is ALWAYS Open",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-16T00:00:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "-syQVIJpFuE",
-   "title": "Chiefs and Bengals. best out of division rivalry?",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-16T00:00:11+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "8V938_fB16A",
-  "8WTMhsW6sck",
-  "8YjzWLB0zoY",
-  "8Z2U0edjQJ4",
-  "8aqAC0fB3_0",
-  "8cHN1bTGuZo",
   "8cx0clnc0YM",
   "8doOmi3ndq8",
   "8f6g-banZhA",
@@ -10831,6 +10825,7 @@
   "8xzzhJP0EGs",
   "9-Lv5VlDS20",
   "9-gvjrI6Jck",
+  "90hRBKtNcdg",
   "90qIxzfhujU",
   "932J6S93i8A",
   "96uBtxLwinA",
@@ -10919,6 +10914,7 @@
   "BKHYLb0J--0",
   "BMYuZNj9Omw",
   "BOVWgjOGGPo",
+  "BO_tEXBoKYc",
   "BOiUWBpgEZ8",
   "BW_O-9MzxEA",
   "BWoaLR0QUtw",
@@ -11432,6 +11428,7 @@
   "PlEuDqbqouA",
   "Pmhmv4XWtb8",
   "PrFtbtIxI_g",
+  "Ps3DD7u-I_s",
   "PtVSkxV_gtA",
   "PtXhTyYM_0Y",
   "PtxpkYfSSTg",
@@ -11573,6 +11570,7 @@
   "TR0BN2PFxTA",
   "TUWs5uIcdYs",
   "TYFpMMWmD30",
+  "TZFDwWHNLw0",
   "TZz4ycT8wHI",
   "TbJymtPEwiw",
   "Tbo-ikPODPA",
@@ -12408,6 +12406,7 @@
   "oSeIRxZuH5o",
   "oTQoSEpVvSE",
   "oTZ5QYOWVXU",
+  "oXjkehIqj_I",
   "o_7O0l4Zfts",
   "oager9TY8zo",
   "of_2r095RE4",
@@ -12538,6 +12537,7 @@
   "sVcR_XefHdE",
   "sW249GW6zNg",
   "sWk4WZMWLxs",
+  "sX91lt3ft9Y",
   "sXPXvGBeSMo",
   "sY0PGNpsPcY",
   "saWyQEHxkRE",
