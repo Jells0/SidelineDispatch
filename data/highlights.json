@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-20T05:57:38+00:00",
+ "updated": "2026-12-20T06:35:49+00:00",
  "items": [
+  {
+   "id": "o_YNvMYOzt8",
+   "title": "Devin Haney Masterclass",
+   "league": "boxing",
+   "channel": "Top Rank Boxing",
+   "published": "2026-12-20T06:08:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "5iFDQKdC9t4",
    "title": "12-2 and a W in the red helmets. \ud83e\udd73 #bills #nfl",
    "league": "nfl",
    "channel": "Buffalo Bills",
    "published": "2026-12-20T05:53:06+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "0nU_Xssmm68",
+   "title": "ANOTHER clutch-time TAKEOVER for the squad #lakers",
+   "league": "nba",
+   "channel": "Los Angeles Lakers",
+   "published": "2026-12-20T05:52:27+00:00",
    "short": true,
    "us_ok": true
   },
@@ -34,6 +52,15 @@
    "league": "ncaaf",
    "channel": "ESPN College Football",
    "published": "2026-12-20T05:32:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "m-1KB71u7OM",
+   "title": "DJ Moore delivers against his former team #NFL #buffalobills",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-20T05:25:54+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10773,39 +10800,9 @@
    "published": "2026-12-17T01:10:30+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "Xi3MsPudLSo",
-   "title": "Quinn Buckner HILARIOUS Reaction to Pascal Siakam Block Leading to Kelly Oubre Jr. Three \ud83e\udd23\ud83d\udd25",
-   "league": "nba",
-   "channel": "Indiana Pacers",
-   "published": "2026-12-17T01:08:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "dRe4HuJORSk",
-   "title": "Great Ball Movement Leads to the Kelly Oubre Jr. Three \ud83d\udc4f",
-   "league": "nba",
-   "channel": "Indiana Pacers",
-   "published": "2026-12-17T01:06:07+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "FJS9-7CCJBk",
-   "title": "Looks like an All-Star starter to us \ud83e\udd29 #nba #spurs #wemby",
-   "league": "nba",
-   "channel": "San Antonio Spurs",
-   "published": "2026-12-17T01:05:38+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "EH4jsmYbc9s",
-  "EJUvPde1glw",
-  "EMeTE8XLgHg",
   "ENYrZPV5ddM",
   "EOLwFg4_NF8",
   "EPqDlW_csC8",
@@ -11293,6 +11290,7 @@
   "QTCsuA7ZH7Q",
   "QTkLa49FvIg",
   "QTtVEVTNsL4",
+  "QUKWeOWsrtc",
   "QX3xSkGHQ9Q",
   "QXR35hKqJG0",
   "QZ8r00_OeKE",
@@ -11319,6 +11317,7 @@
   "R55G0059RKE",
   "R7RTp4kDBBQ",
   "R8H_iXlAHpI",
+  "R9b4PBQqrEQ",
   "RBPrQqDSkWA",
   "REyin4mw8LY",
   "RFTyavoMseY",
@@ -11599,6 +11598,7 @@
   "Xjt28JqYw90",
   "XlRef4PkRrY",
   "XmtIaLHXKC8",
+  "Xn48C0RtOcs",
   "XpA-YzXwhwA",
   "Xqww-zn02uw",
   "Xtddu3Woh8c",
