@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-21T04:42:45+00:00",
+ "updated": "2026-12-21T05:45:30+00:00",
  "items": [
+  {
+   "id": "gHUgkaWRdIY",
+   "title": "Pascal Siakam Beats the Shot Clock \ud83d\udc4c",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T05:12:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "VdZRkrlHSB0",
+   "title": "Blake Wesley's Swat Leads to Obi Toppin's Fastbreak Flush \ud83d\udca5",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T05:00:49+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "VS8LYERZ9rc",
+   "title": "MacKinnon Is BACK for the Comeback! \ud83d\udd25",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-21T04:46:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "14fnARN7E3A",
+   "title": "let him hear it!!! | #DetroitLions #NFL",
+   "league": "nfl",
+   "channel": "Detroit Lions",
+   "published": "2026-12-21T04:45:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "8QB79sNxa7Q",
+   "title": "Flamethrower \ud83d\udd25 Aaron Nesmith is Now 8th in Franchise History in Threes Made with 488",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T04:44:53+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KstQFhge5hc",
+   "title": "There's Always Next Time! \ud83e\udd1e\ud83e\udd45",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-21T04:39:20+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "GLBmwlifUac",
+   "title": "The Lions defense forces the Kirk Cousins turnover and seals the win #NFL #detroitlions",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-21T04:36:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "myIsErJgF_k",
+   "title": "LIONS BRING PRESSURE AND FORCE AN INT TO SEAL THE WIN!",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-21T04:31:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "XSKBNxODxGk",
+   "title": "Find out who gets the \ud83e\ude96 & \ud83d\udc26\u200d\u2b1b\ud83c\udf6b after the Oilers beat the Ducks",
+   "league": "nhl",
+   "channel": "Edmonton Oilers",
+   "published": "2026-12-21T04:29:50+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "t-5ivCJ7JgQ",
+   "title": "Goodnight \u270c\ufe0f you #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2026-12-21T04:28:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "ABfZoEP2aFE",
    "title": "Stephen Curry Clutch 4th Quarter Performance at Bucks | #shorts",
@@ -16,6 +106,51 @@
    "league": "nba",
    "channel": "NBA on ESPN",
    "published": "2026-12-21T04:14:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "W1hcTlrYg4I",
+   "title": "TOUCHDOWN T.J. HOCKENSON \ud83d\udcaa | \ud83d\udcfa: SNF on NBC",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-21T04:12:46+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "zMwbz5mqVvI",
+   "title": "took the INT all the way for 6\ufe0f\u20e3",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-21T04:06:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "0f-luuNwJOs",
+   "title": "Blake Wesley Knocks Down the Three",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T04:04:58+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Jdfo4sFisQI",
+   "title": "we have a tie game in Minnesota \ud83d\ude24",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-21T04:04:22+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "DSzLQopO5b8",
+   "title": "Kelly Oubre Jr. Sprints Back for the REJECTION",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T04:03:35+00:00",
    "short": true,
    "us_ok": true
   },
@@ -38,6 +173,51 @@
    "us_ok": true
   },
   {
+   "id": "buPb5R9IyAA",
+   "title": "That\u2019s just what Justin Jefferson does #NFL #Minnesotavikings #justinjefferson",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-21T03:46:00+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "u92cyMUJN_Q",
+   "title": "Spinning Siakam \ud83c\udf2a\ufe0f Pascal Siakam for Two",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T03:42:07+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "FIwfU_FwFPM",
+   "title": "T.J. McConnell FOOLED THEM on the Fake",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T03:37:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Hx1KpWA8byM",
+   "title": "JUSTIN JEFFERSON PRIMETIME TOUCHDOWN \u203c\ufe0f | \ud83d\udcfa: SNF on NBC",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-21T03:37:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "m6Zv6XGI0MA",
+   "title": "T.J. McConnell with the FAKE Behind the Back Pass \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T03:35:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "cer4YJbkED8",
    "title": "Tatum Drains the CLUTCH 3 to Give Boston a 4-Point Lead Late\ud83d\ude24",
    "league": "nba",
@@ -47,11 +227,74 @@
    "us_ok": true
   },
   {
+   "id": "aBYAsVM1ey8",
+   "title": "skol \ud83d\udde3\ufe0f\ud83d\udc9c",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-21T03:32:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "22dpovd1gg4",
    "title": "Steph Dances, Drops the Stepback 3 & Gets a Young Warriors Fan HYPED",
    "league": "nba",
    "channel": "NBA",
    "published": "2026-12-21T03:31:22+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "iaWixipoDyw",
+   "title": "Smiling before he was even in the end zone \ud83d\ude04",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-21T03:30:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ClDXRxZBNuQ",
+   "title": "Vie(W)s from the hardwood postgame \ud83e\udd33 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2026-12-21T03:28:23+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "0c-QnyerePc",
+   "title": "Devon Levi On-Ice Interview at Rogers Place After Sunday's Win",
+   "league": "nhl",
+   "channel": "Edmonton Oilers",
+   "published": "2026-12-21T03:25:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "TwWI7Mvto2A",
+   "title": "Andrew Nembhard Hits a Three and is Up to 11 in the First Quarter \ud83d\udd25",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T03:25:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "9LkE5PqNN_s",
+   "title": "Jahmyr Gibbs doing what he does best #NFL #detroitlions",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-21T03:25:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "948W6KLTFMs",
+   "title": "Andrew Nembhard Too Tough \ud83d\ude24",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-21T03:23:18+00:00",
    "short": true,
    "us_ok": true
   },
@@ -236,6 +479,24 @@
    "us_ok": true
   },
   {
+   "id": "Ccy_AkpuKUU",
+   "title": "First time that's happened \ud83d\ude02 #nba #spurs",
+   "league": "nba",
+   "channel": "San Antonio Spurs",
+   "published": "2026-12-21T02:53:11+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "AtG124zahic",
+   "title": "Packers-Bears on Christmas Day \ud83d\udc40\ud83c\udf7f (via KarlWinterTV/X)",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-21T02:53:11+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "GE8ZeLeGehA",
    "title": "Jahmyr Gibbs is on another level \ud83d\udcc8 #nfl #football \ud83d\udcfa NBC",
    "league": "nfl",
@@ -259,6 +520,15 @@
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-21T02:51:57+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "GWrih9OYiXs",
+   "title": "Dylan with the EXCLAMATION POINT \u203c\ufe0f #nba #spurs #dylanharper",
+   "league": "nba",
+   "channel": "San Antonio Spurs",
+   "published": "2026-12-21T02:48:29+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10530,299 +10800,9 @@
    "published": "2026-12-18T22:09:46+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "YUT1dBHJGsg",
-   "title": "Chess \u265f\ufe0f Spaghetti \ud83c\udf5d Cold showers \ud83d\udebfWe\u2019ve all got our unique pre-game rituals \ud83d\ude02 #buccaneers #nfl",
-   "league": "nfl",
-   "channel": "Tampa Bay Buccaneers",
-   "published": "2026-12-18T22:00:40+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "uOpohwxZ33g",
-   "title": "Wearing Captain America\u2019s shield comes with pressure",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-18T22:00:17+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "e_CFoo9vD_g",
-   "title": "Surprising the guys with RARE glitter dumplings \ud83e\udd23 #jets #mysterydumpling #fidgettoys #nfl",
-   "league": "nfl",
-   "channel": "New York Jets",
-   "published": "2026-12-18T22:00:06+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "uqpIJKr-bQA",
-   "title": "Who's Taking the CFP? \ud83c\udfc8",
-   "league": "nfl",
-   "channel": "Minnesota Vikings",
-   "published": "2026-12-18T22:00:04+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Eb6KeZZjPRw",
-   "title": "George Kittle is a character \ud83d\ude05",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-18T22:00:00+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "KemnCjkeJ-M",
-   "title": "Sonny \"Absolute Unit\" Styles #nfl #commanders #football #shorts #raisehail",
-   "league": "nfl",
-   "channel": "Washington Commanders",
-   "published": "2026-12-18T21:52:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7KhYrliNepQ",
-   "title": "Kawhi The Biggest What If Ever?",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-18T21:49:48+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "eWr6T2PCCBc",
-   "title": "Ja\u2019Marr Chase is the \u201cmost chillest vet ever\u201d \u2013 except when it comes to snacks #nfl #football",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-18T21:42:11+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "-7a-ihxr1cc",
-   "title": "Luka Don\u010di\u0107 Reacts to his Banner at Crypto #Lakers",
-   "league": "nba",
-   "channel": "Los Angeles Lakers",
-   "published": "2026-12-18T21:36:42+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "2xnodvsPQ8E",
-   "title": "Biggest NFL Playoff Stakes of the Weekend? It's Browns at Giants! | Leaguewide",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-18T21:32:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "k98xKYwI6jA",
-   "title": "Ja'Marr Chase loves this route #nfl #football #cincinnati #bengals #jamarrchase #joeburrow",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-18T21:31:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "28iEuiM_niY",
-   "title": "Sami Zayn returns to #SmackDown tonight STILL your WWE Champion! \ud83d\udc40",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-18T21:30:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "wraoXGibrzw",
-   "title": "Will the Sixers trade their big man? \ud83e\udd14",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-18T21:29:49+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "1mjVFXg5pqw",
-   "title": "Chuba Hubbard speaks on the impact his coach has had \ud83c\udfc8",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-18T21:26:15+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kyHRSpxUOeg",
-   "title": "Tyrese Haliburton will miss extended time with a re-aggravated strain of his left hamstring \ud83e\udd7a",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-18T21:24:53+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "z7L4ZfTYwWU",
-   "title": "Racing against the clock. \u23f0 #hockey #sharks #nhl",
-   "league": "nhl",
-   "channel": "San Jose Sharks",
-   "published": "2026-12-18T21:12:10+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "B96QTNH3VyY",
-   "title": "McCaffrey had to give credit where its due \ud83d\ude05",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-18T21:00:38+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "oE7YfXihmRU",
-   "title": "Erik Haula's Olympic experience \ud83e\udd49 #lakings #hockey #nhl",
-   "league": "nhl",
-   "channel": "LA Kings",
-   "published": "2026-12-18T21:00:17+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "oi5dLfdXcD4",
-   "title": "Happy Doomsday, everyone \ud83e\udd1d #nba #trailblazers #marvel #avengers #doomsday",
-   "league": "nba",
-   "channel": "Portland Trail Blazers",
-   "published": "2026-12-18T20:52:12+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "xmX7__opH1U",
-   "title": "The Next Level Shedeur Needs To MASTER",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-18T20:51:32+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "l2Xzt9t88Fo",
-   "title": "Ja\u2019Marr and Tee debate subject colors. Part 2.",
-   "league": "nfl",
-   "channel": "Cincinnati Bengals",
-   "published": "2026-12-18T20:47:11+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "TizWsMy_boQ",
-   "title": "Hapy DUNESDAY to all who celebrate! \ud83e\uddb8\u200d\u2642\ufe0f\ud83c\udfa5\ud83c\udfdc\ufe0f #Spurs #nba #avengers #avengersdoomsday #dune",
-   "league": "nba",
-   "channel": "San Antonio Spurs",
-   "published": "2026-12-18T20:30:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "gC2i9pQNlxk",
-   "title": "Trick Williams had an early Christmas gift for Damian Priest! \ud83d\udc4a",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-18T20:30:35+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "XmnUD-pw_ok",
-   "title": "Eli Raridon\u2019s CFB bracket\u203c\ufe0f\ud83d\udc40 #patriots #cfb #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-18T20:30:08+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "nYyaR6hmr-g",
-   "title": "A special bond \ud83e\udd1d",
-   "league": "nfl",
-   "channel": "Las Vegas Raiders",
-   "published": "2026-12-18T20:27:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "dyjnb8XlK6M",
-   "title": "Mutter St\u00fctzle reads Senators' starting lineup",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-18T20:17:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "gJHIZqG0fLY",
-   "title": "Tim St\u00fctzle receives MASSIVE ovation from the home crowd in D\u00fcsseldorf",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-18T20:17:13+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "pgKrLmhsBD0",
-   "title": "\"Gotta play our best ball.\" #CINatCAR on Dec 20 at 1:00 pm on Foc",
-   "league": "nfl",
-   "channel": "Cincinnati Bengals",
-   "published": "2026-12-18T20:13:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "nveTeXloZ74",
-   "title": "The Pistons\u2019 Specter Edition jersey pays homage to generations of Detroit basketball \ud83d\udc40",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-18T20:09:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "15OO1glUZe8",
-   "title": "The Bengals and Ja'Marr Chase have been there before \u2013 what will it take to get back? #nfl #football",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-18T20:09:20+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "KPHRi98gXcQ",
-  "KSPxN1WvWUw",
-  "KTLJt_IVdhQ",
-  "KU0rote6L4s",
-  "K__w-Wzb8nc",
-  "K_s6lpSgCAE",
-  "KamZmr49xc4",
-  "KbAQdR1wByw",
-  "KbHo8xhr5p4",
-  "KbY1vdkwits",
-  "KbaGmKDV1fY",
-  "Kd4Vsl5-jnA",
-  "KdMf2aNC3ug",
-  "KjbUA9E_Mjs",
-  "KlEpkgfZQnE",
-  "KmhR0JtcVWw",
-  "Kmw8YfHj06U",
-  "Knw31-PNNkQ",
-  "Kr0UrFeupa8",
-  "KrOMFhWs1RI",
   "KsFmR0Qkrz4",
   "Kv0UV2ZXAdY",
   "Kvb5-UcGtcA",
@@ -11110,6 +11090,7 @@
   "QsbmkXRDWro",
   "QtSYe_OL3H8",
   "QuIw5d8OJRg",
+  "QvY57qRYHF4",
   "QwmTW6gh-oc",
   "QxFm3IAXOl0",
   "Qz9GjeiJUCA",
@@ -11120,6 +11101,7 @@
   "R7RTp4kDBBQ",
   "R8H_iXlAHpI",
   "R9b4PBQqrEQ",
+  "R9hguVzQuHE",
   "RBPrQqDSkWA",
   "RBQar8mJQMc",
   "REyin4mw8LY",
@@ -11174,6 +11156,7 @@
   "SCE4ww-xAwc",
   "SCM4NcxGy7Q",
   "SDDoXvTzJl8",
+  "SEeBw_FLEbE",
   "SEvPc02_w6M",
   "SFPSkUy7T-Y",
   "SH1_GFBacjg",
@@ -11410,6 +11393,7 @@
   "XJQ-kTVss2k",
   "XK3gkibsfDg",
   "XQ5u3caMp9Q",
+  "XQMUVIZYcYs",
   "XR_lrJMkTzU",
   "XSpy2Cfafe8",
   "XWBoR-_TqN4",
@@ -11427,6 +11411,7 @@
   "XfZuZuk1DDs",
   "XgFNYFdAE0M",
   "XgN167sMNKo",
+  "XgXEe7cesRA",
   "XhCrRxzyiDY",
   "Xi11d672-g0",
   "Xi6NiSYb4S8",
@@ -11587,6 +11572,7 @@
   "_xJbR0Vt4Mk",
   "_xV_fJpb5lo",
   "_xtBahMqvY0",
+  "_zZAquAUCBY",
   "a-aOBVBygV0",
   "a-p1OqXi6X0",
   "a3NmDsi1Lv0",
@@ -11769,9 +11755,11 @@
   "dURh1HbAWlY",
   "dUnwTPwYa28",
   "dV_PagRgBuI",
+  "dVoU8TbmQOg",
   "dWfqDNTc2hQ",
   "dXm_ZVDrpeY",
   "dZDXqty6mD8",
+  "d_Wk1DsyWmk",
   "d_pl2Unuj18",
   "dccceGWy9fU",
   "dd-CXGHNOFI",
@@ -11812,6 +11800,7 @@
   "eMg6jXHjYsM",
   "eP27n82vREc",
   "ePQqqrfod7Q",
+  "eP_kS0-FqNo",
   "eQWlwWfTu1Y",
   "eQvfsG-gdy4",
   "eST949JYh74",
@@ -11955,6 +11944,7 @@
   "hALYyI7mi6s",
   "hAcXHx5S08c",
   "hBO9vzhxk_Q",
+  "hCGYZNwyUwY",
   "hD2erDv6wI4",
   "hEVnk6FXP38",
   "hGYI6fdbQGg",
@@ -11991,6 +11981,7 @@
   "hpuBq8z41mc",
   "hwx-jKwxe9A",
   "hx_KOwjEy78",
+  "i-5Agt4MT_I",
   "i0BgNowKWjU",
   "i0sXfuRHelo",
   "i186tZrtNRM",
@@ -12329,6 +12320,7 @@
   "pRJl6xgDU8E",
   "pTwAKQY94Y8",
   "pUZyUhQgXNI",
+  "pW1iso_fVrg",
   "pYGTsDrwTCo",
   "pZZV_lPGFMU",
   "p_zYNnvaKGQ",
@@ -12383,6 +12375,7 @@
   "qanewmZTn10",
   "qbL7d_VxV9Y",
   "qbSL17Xx08I",
+  "qd5KuVo01ko",
   "qeryjDKnFgc",
   "qgPeRpr6e68",
   "qh7WDDwLVMI",
@@ -12436,6 +12429,7 @@
   "rcqH8uG7j5U",
   "rcrixqygrHo",
   "rdRd098fTg0",
+  "rhqSKuwglNg",
   "rjoZgfd3BFw",
   "rjvbgT0TY0Q",
   "rnFEqclNkHg",
@@ -12473,6 +12467,7 @@
   "saWyQEHxkRE",
   "sbAKGxr-VAE",
   "scLb-4tQZZk",
+  "scOfmLyzl-I",
   "sdfuAJeaa0k",
   "sek0xFBDN1c",
   "shjXnWTPwtA",
@@ -12481,6 +12476,7 @@
   "sm1Pxb1xKZM",
   "smY1eOgig-U",
   "snUTxD2peQk",
+  "soQeIjwVa44",
   "soSQdv5efUc",
   "soTvYFsJGyk",
   "sr2GlEU_SKY",
@@ -12547,6 +12543,7 @@
   "tw4IIcvaKzs",
   "twPzwbAOay0",
   "twR_wHsoyHY",
+  "tyaW_AiJKWA",
   "tzpIciACiEg",
   "u-BU8NeFU6Y",
   "u37FKpSP-dw",
@@ -12713,6 +12710,7 @@
   "xxrjMa8Wgsw",
   "xyPA82j3eGw",
   "xzAXJtyG6xM",
+  "y1zfIh3Y-Sw",
   "y2lfkYpNiDE",
   "y4PjcDK1G6w",
   "y4xTg2x4Yj4",
@@ -12744,6 +12742,7 @@
   "yWaJ9dDHWss",
   "yX6updZ9BFs",
   "yYyCSylJCpk",
+  "y_EQCXt68iE",
   "yaN-VEwk6Ug",
   "ybyWjiW4aV0",
   "ycMsrNKrXg4",
@@ -12769,6 +12768,7 @@
   "z1KkiJd44Wg",
   "z5OcjArB-9A",
   "z6Y-Cje4eco",
+  "z7Zh0jxuDcY",
   "z8GiaTBUYr0",
   "z8gbDr3GrIA",
   "zBkMhvXy-gY",
