@@ -130,6 +130,10 @@
     .clip-chips{position:fixed;left:0;right:0;top:var(--top-h);z-index:9;background:transparent;transition:opacity .25s,transform .25s}
     .reels{position:fixed;top:0;left:0;right:0;bottom:calc(var(--bot-h) + env(safe-area-inset-bottom));height:auto}
     .reel{--rh:calc(100dvh - var(--bot-h) - env(safe-area-inset-bottom));--bar:0px}
+    /* each clip is exactly the feed's height, so snapping can never land between two clips (iPhone jump fix) */
+    .reels{overscroll-behavior:contain}
+    .reels>.reel{height:100%}
+    html,body{height:100%;overflow:hidden;overscroll-behavior:none}
     .reel-inner{width:100%}
     .stage{border-radius:0}
     .bar{position:absolute;left:0;right:0;bottom:0;height:auto;padding:48px 76px 16px 14px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.7));z-index:4;align-items:flex-end;pointer-events:none;transition:background .25s}
