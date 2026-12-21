@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:02:40+00:00",
+ "updated": "2026-12-21T08:59:15+00:00",
  "items": [
   {
    "id": "lXoe5AessPY",
@@ -7,6 +7,51 @@
    "league": "nfl",
    "channel": "Detroit Lions",
    "published": "2026-12-21T06:59:57+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "F1YQIBCiEIY",
+   "title": "Will the Lions win the NFC North? \ud83e\udd14 #scoreboard",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-21T06:56:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "FGicDOTBJ2I",
+   "title": "Kirk Cousins continues to turn the ball over at a high clip \ud83d\ude2c #scoreboard",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-21T06:55:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "0L-Lox7UYXM",
+   "title": "Damien Harris is FIRED UP for Josh Allen and the opportunity he has against the Broncos #NFLPostgame",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-21T06:54:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ODMxtwmGg8U",
+   "title": "The Lions WR1 tried to gut it out before he was downgraded to out #nfl #lions",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-21T06:52:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Jv0rwoU_JYo",
+   "title": "The pressure continues to build in Pittsburgh \ud83d\ude2c #NFLPostgame",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-21T06:51:49+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10755,59 +10800,9 @@
    "published": "2026-12-18T23:28:25+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "o4gwXRLuROc",
-   "title": "Lock in for Gameday!\ud83c\udfb6\ud83c\udfb8 | MLS Cup pres. by @AudiUSA",
-   "league": "mls",
-   "channel": "MLS",
-   "published": "2026-12-18T23:22:16+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "CoRlEcC3z9w",
-   "title": "Throwback to when Golden Tate III called GAME | Detroit #Lions #shorts",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-18T23:04:36+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ouFIu4Ly_Wk",
-   "title": "Gabriel Landeskog Doesn't Score Pretty Goals?! \ud83d\ude02",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-18T23:00:34+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "b8wopTeEQck",
-   "title": "Charlie Woods is ELECTRIC \u26a1\ufe0f",
-   "league": "golf",
-   "channel": "PGA Tour",
-   "published": "2026-12-18T23:00:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "I3ccHbq22ec",
-   "title": "Khalil Mack saw an opportunity and took it \ud83d\ude24",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-18T23:00:14+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "L6zGmLJZxy8",
-  "L8Ce4FYElf8",
-  "LAlL95gX_LY",
-  "LBTJjjZFTk4",
-  "LFCMA9ySjXA",
   "LFFn5_M8LVU",
   "LFfFkrwKpYg",
   "LHSg2egUcxo",
@@ -11515,6 +11510,7 @@
   "_51rRshKogY",
   "_7O5FAOIU24",
   "_8uuiNgS1Gk",
+  "_948-SGqkwk",
   "_95G6hbH3D0",
   "_9ifBCK-YG0",
   "_AKIcQT8Xa4",
@@ -11524,6 +11520,7 @@
   "_FyA8xrrXDg",
   "_GZ0oVj6UHc",
   "_H3PSNlOIWk",
+  "_JEe7UdD_hg",
   "_K1qMa_Nuqo",
   "_KVE-XJQZ3s",
   "_Kkxdj0Rhu8",
@@ -11581,6 +11578,7 @@
   "aJArhTrd_DY",
   "aJEH4NE3aGY",
   "aKP2fFzok34",
+  "aNG6GnxN0A4",
   "aNyWfYWC_pI",
   "aQdC4fP_UWg",
   "aRH7DeqXhnE",
@@ -11678,6 +11676,7 @@
   "cBIfjyZHltk",
   "cCkLmUE1wUY",
   "cDsMxF31T0U",
+  "cE0rQHiPO7Y",
   "cF_hqW94L30",
   "cG5036EloZ8",
   "cHA1dsQReio",
@@ -11992,6 +11991,7 @@
   "iEqVz-Y5hPQ",
   "iFaM_suacOs",
   "iIjyxrtYT00",
+  "iJIGRnFjlJ4",
   "iJdtIJtVEY4",
   "iKUvIqeeC70",
   "iL88uJwMZCc",
