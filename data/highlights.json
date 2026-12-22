@@ -1,12 +1,57 @@
 {
- "updated": "2026-12-22T13:06:25+00:00",
+ "updated": "2026-12-22T14:13:17+00:00",
  "items": [
+  {
+   "id": "DX8syFOvNfc",
+   "title": "W \ud83e\udd3f\ud83e\udd3f\ud83e\udd3f\ud83d\ude08",
+   "league": "ncaab",
+   "channel": "Duke Basketball",
+   "published": "2026-12-22T13:48:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "l0PFGmjgjmg",
+   "title": "Are the Patriots a big AFC threat? \ud83e\udd28",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-22T13:15:06+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "44SjJSH0oWk",
+   "title": "David Silva, Gerrard, Kane, Drogba \ud83e\udd1d\ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-22T13:01:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "J0yhuS5Y2mY",
    "title": "91-YEAR-OLD Gary Player\u2019s swing \ud83d\udc4c",
    "league": "golf",
    "channel": "DP World Tour",
    "published": "2026-12-22T13:00:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "T4PVyVAaACo",
+   "title": "Happy holidays \ud83c\udf81\ud83d\ude08",
+   "league": "ncaab",
+   "channel": "Duke Basketball",
+   "published": "2026-12-22T13:00:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "IviBaKESNjQ",
+   "title": "December 21, 2026",
+   "league": "nba",
+   "channel": "Miami HEAT",
+   "published": "2026-12-22T13:00:14+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10755,55 +10800,9 @@
    "published": "2026-12-20T01:00:10+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "V4DuZGeD22w",
-   "title": "You see what EQ sees \ud83d\udc53 #nba #basketball #denvernuggets",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-20T00:58:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "e9Rsxk6XOtY",
-   "title": "\ud83d\udde3\ufe0f PLAY FOR EACH OTHER. #shorts #nfl",
-   "league": "nfl",
-   "channel": "Buffalo Bills",
-   "published": "2026-12-20T00:52:30+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "zFezc4_GGmg",
-   "title": "bmill gets \ud83c\udd99 #charlottehornets #nba #brandonmiller",
-   "league": "nba",
-   "channel": "Charlotte Hornets",
-   "published": "2026-12-20T00:51:07+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "IM4KVpsBFtA",
-   "title": "A moment for the red helmets. \ud83d\ude0d #shorts",
-   "league": "nfl",
-   "channel": "Buffalo Bills",
-   "published": "2026-12-20T00:51:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "tAdIzqd2uOc",
-   "title": "Ja Morant with the wildly athletic layup \ud83d\ude31",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-20T00:50:09+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "QBN7gUlIuZo",
   "QCIW_NveR8Y",
   "QD7JfyjAOps",
   "QD8tGGXsquY",
@@ -11929,6 +11928,7 @@
   "jDo7fqY7AxE",
   "jEAJyCsETvg",
   "jEyrGYAvqMM",
+  "jF8x30KhBEw",
   "jHH7Kn2mMas",
   "jHf69xD_ZUA",
   "jIDNkJJQhx0",
