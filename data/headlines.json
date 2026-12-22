@@ -1,6 +1,475 @@
 {
- "updated": "2026-12-22T04:18:54+00:00",
+ "updated": "2026-12-22T05:17:12+00:00",
  "items": [
+  {
+   "title": "Nike cuts ties with KD over competing youth circuit; Durant 'shocked and saddened'",
+   "link": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "Hart warns 'trades will be made' if struggling Knicks don't improve",
+   "link": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden",
+   "link": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
+   "link": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
+   "link": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "Bucks' Trent mum on probe, focused on career after league finds cap circumvention",
+   "link": "https://www.espn.com/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "\ud83d\udc40 Inside Kawhi's confidential deal with NBA that blindsided Clippers",
+   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T05:11:29+00:00"
+  },
+  {
+   "title": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
+   "link": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T05:10:24+00:00"
+  },
+  {
+   "title": "Rossi has a goal and an assist as the Canucks beat the Mammoth 5-1",
+   "link": "https://sports.yahoo.com/nhl/articles/rossi-goal-assist-canucks-beat-050805617.html",
+   "source": "Yahoo Sports",
+   "league": "nhl",
+   "published": "2026-12-22T05:08:05+00:00"
+  },
+  {
+   "title": "DE Felix Anudike-Uzomah dislocated his elbow in Monday night loss",
+   "link": "https://sports.yahoo.com/nfl/articles/felix-anudike-uzomah-dislocated-elbow-050003640.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T05:00:03+00:00"
+  },
+  {
+   "title": "Play calling questions as Commanders fall below .500 again \u2013 All aTwitter",
+   "link": "https://sports.yahoo.com/nfl/articles/play-calling-questions-commanders-fall-050000624.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T05:00:00+00:00"
+  },
+  {
+   "title": "Yankees news: What have teams been doing over the lockout?",
+   "link": "https://sports.yahoo.com/mlb/articles/yankees-news-teams-doing-over-050000112.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-22T05:00:00+00:00"
+  },
+  {
+   "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:59:47+00:00"
+  },
+  {
+   "title": "Tommy DeVito out-duels Patrick Mahomes: Winners and losers from Patriots-Chiefs",
+   "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-duels-patrick-mahomes-045746876.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:57:46+00:00"
+  },
+  {
+   "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:55:28+00:00"
+  },
+  {
+   "title": "Tommy DeVito\u2019s miracle Patriots pass sank the Chiefs \u2014 and the Jets",
+   "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-miracle-patriots-pass-045056236.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:50:56+00:00"
+  },
+  {
+   "title": "Here\u2019s where the Broncos stand in the AFC playoff picture after Week 15",
+   "link": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-005354768.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:49:45+00:00"
+  },
+  {
+   "title": "Neymar 'stays home', signs contract extension with Santos through 2027",
+   "link": "https://www.espn.com/soccer/story/_/id/50854876/neymar-stays-home-extends-santos-deal-2027",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "'A perfect fit': Roberto Mart\u00ednez named USMNT coach after Pochettino exit",
+   "link": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Emery Christmas for Unai: Villa boss says win at Chelsea is his 'present'",
+   "link": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Inter Miami to face Cartagin\u00e9s in Concacaf Champions Cup, with Cruz Azul awaiting",
+   "link": "https://www.espn.com/soccer/story/_/id/50853586/inter-miami-face-cartagines-2027-concacaf-champions-cup",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Sources: USWNT's Emma Sears trade saga nears end with $1.3M Denver deal",
+   "link": "https://www.espn.com/soccer/story/_/id/50853826/denver-summit-fc-nearing-13m-move-emma-sears",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Sources: Chelsea target January return for Sam Kerr from Gotham FC",
+   "link": "https://www.espn.com/soccer/story/_/id/50851646/chelsea-sam-kerr-return-gotham-six-months-exit",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
+   "link": "https://www.espn.com/soccer/story/_/id/50849048/barcelona-temporarily-move-camp-nou-2027",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "USL Super League approves new revenue-sharing plan to fuel growth",
+   "link": "https://www.espn.com/soccer/story/_/id/50852447/usl-super-league-adopts-new-revenue-sharing-plan",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "\ud83d\udcc8The 50 best women's soccer players in the world for 2026, ranked!",
+   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+   "source": "ESPN",
+   "league": "epl",
+   "published": "2026-12-22T04:49:16+00:00"
+  },
+  {
+   "title": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "link": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:46:45+00:00"
+  },
+  {
+   "title": "Bowl MVPs: Texas State's Torrance Burgess Jr. mashes WMU for 4 TDs in Potato Bowl",
+   "link": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:46:45+00:00"
+  },
+  {
+   "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+   "link": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:46:38+00:00"
+  },
+  {
+   "title": "'Hawks on (Rocky) Top': Iowa trolls Tennessee after first-round CFP win in Knoxville",
+   "link": "https://www.espn.com/college-football/story/_/id/50831190/iowa-tennessee-college-football-playoff-troll",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:46:38+00:00"
+  },
+  {
+   "title": "Thompson's impressive journey up the NBA's 3-point list",
+   "link": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+   "source": "ESPN",
+   "league": "nba",
+   "published": "2026-12-22T04:44:09+00:00"
+  },
+  {
+   "title": "NFL Power Rankings entering Week 16: Can anyone knock off the 49ers or Bills before Super Bowl LXI?",
+   "link": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-16-can-anyone-knock-off-the-49ers-or-bills-before-super-bowl-lxi-044343166.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:43:43+00:00"
+  },
+  {
+   "title": "Sources: QB recruit Lopati released from Michigan paperwork, will sign with Utah",
+   "link": "https://www.espn.com/college-football/story/_/id/50854889/granted-release-michigan-lopati-join-utah",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:15+00:00"
+  },
+  {
+   "title": "Georgia makes CFP adjustments before BYU matchup",
+   "link": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:15+00:00"
+  },
+  {
+   "title": "LSU's Benefield, top safety prospect, declares for NFL draft",
+   "link": "https://www.espn.com/nfl/story/_/id/50851834/top-safety-prospect-benefield-declares-nfl-draft",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:15+00:00"
+  },
+  {
+   "title": "Notre Dame gets defensive starters Bowen, McKinney back for CFP vs. Iowa",
+   "link": "https://www.espn.com/college-football/story/_/id/50850182/notre-dame-defensive-starters-lb-bowen-cb-mckinney-back-cfp",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:15+00:00"
+  },
+  {
+   "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
+   "link": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:14+00:00"
+  },
+  {
+   "title": "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
+   "link": "https://www.espn.com/college-football/story/_/id/50852413/texas-state-drops-65-points-wmu-potato-bowl-rout",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:14+00:00"
+  },
+  {
+   "title": "Northwestern secures more than $80M to boost football program",
+   "link": "https://www.espn.com/college-football/story/_/id/50849196/northwestern-secures-more-80m-boost-football-program",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:14+00:00"
+  },
+  {
+   "title": "Unbeaten D-II QB Bower to enter portal after 2 straight titles at Ferris State",
+   "link": "https://www.espn.com/college-football/story/_/id/50850532/ferris-state-qb-wyatt-bower-enter-portal-2-titles",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:14+00:00"
+  },
+  {
+   "title": "\ud83e\udd14 The Protect College Sports Act has passed. What does it actually do?",
+   "link": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+   "source": "ESPN",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:43:14+00:00"
+  },
+  {
+   "title": "Jeremy Ruckert served up a Jets tight end reminder with massive catch",
+   "link": "https://sports.yahoo.com/nfl/articles/jeremy-ruckert-served-jets-tight-044226755.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:42:26+00:00"
+  },
+  {
+   "title": "Patriots shock Chiefs with late TD, improve playoff chances",
+   "link": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:42:14+00:00"
+  },
+  {
+   "title": "Jets' NFL-worst playoff drought extends to 16 seasons",
+   "link": "https://sports.yahoo.com/nfl/articles/jets-nfl-worst-playoff-drought-044147781.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:41:47+00:00"
+  },
+  {
+   "title": "NFL playoff picture: Updated projections, chances to make the postseason",
+   "link": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:40:25+00:00"
+  },
+  {
+   "title": "Why the Raiders' offense went stagnant despite Fernando Mendoza delivering his best performance",
+   "link": "https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:40:20+00:00"
+  },
+  {
+   "title": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
+   "link": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:40:20+00:00"
+  },
+  {
+   "title": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
+   "link": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:40:20+00:00"
+  },
+  {
+   "title": "The Texans were eliminated from the AFC playoff standings Monday",
+   "link": "https://sports.yahoo.com/nfl/articles/texans-were-eliminated-afc-playoff-043957467.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:39:57+00:00"
+  },
+  {
+   "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers? Our reporters make sense of Week 15",
+   "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:39:52+00:00"
+  },
+  {
+   "title": "Debating Week 15 overreactions: Playoff win coming for Carolina?",
+   "link": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
+   "source": "ESPN",
+   "league": "nfl",
+   "published": "2026-12-22T04:39:52+00:00"
+  },
+  {
+   "title": "Where are the Steelers in the AFC playoff picture after Week 15?",
+   "link": "https://sports.yahoo.com/nfl/articles/where-steelers-afc-playoff-picture-043820680.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:38:20+00:00"
+  },
+  {
+   "title": "Monday Night Football: Tommy DeVito, Patriots pull out dramatic 23-20 win over Chiefs",
+   "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-tommy-devito-043804324.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:38:04+00:00"
+  },
+  {
+   "title": "The Hay Is In The Barn as the Ducks Prepare to Depart For San Antonio",
+   "link": "https://sports.yahoo.com/college-football/articles/hay-barn-ducks-prepare-depart-043800774.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:38:00+00:00"
+  },
+  {
+   "title": "Here\u2019s where the Patriots sit in the AFC standings after Week 15",
+   "link": "https://sports.yahoo.com/nfl/articles/where-patriots-sit-afc-standings-043614944.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:36:14+00:00"
+  },
+  {
+   "title": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
+   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "source": "CBS Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:30:47+00:00"
+  },
+  {
+   "title": "Chiefs-Patriots: 4 instant takeaways from another incredible collapse",
+   "link": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-4-instant-takeaways-043000750.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:30:00+00:00"
+  },
+  {
+   "title": "Patriots vs. Chiefs recap: Tommy DeVito leads Pats to 23-20 comeback win",
+   "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-chiefs-live-updates-010248322.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:27:38+00:00"
+  },
+  {
+   "title": "Mexico and Venezuela open roster spots for big leaguers while MLB is locked out",
+   "link": "https://sports.yahoo.com/mlb/articles/mexico-venezuela-open-roster-spots-042727774.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-22T04:27:27+00:00"
+  },
+  {
+   "title": "NFL playoff picture: What Patriots win over Chiefs means in Week 15",
+   "link": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-patriots-win-042648791.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:26:48+00:00"
+  },
+  {
+   "title": "Where do the Browns sit in the AFC playoff picture after Week 15?",
+   "link": "https://sports.yahoo.com/nfl/articles/where-browns-sit-afc-playoff-042627103.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:26:27+00:00"
+  },
+  {
+   "title": "Why the Jets believe they\u2019re better than their 5-9 record",
+   "link": "https://sports.yahoo.com/nfl/articles/why-jets-believe-better-5-042529764.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:25:29+00:00"
+  },
+  {
+   "title": "What happened behind the Bills in the AFC playoff standings Monday?",
+   "link": "https://sports.yahoo.com/nfl/articles/happened-behind-bills-afc-playoff-042431139.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:24:31+00:00"
+  },
+  {
+   "title": "George Pickens uses Boston tragedy to take shot at Cowboys coaches",
+   "link": "https://sports.yahoo.com/nfl/articles/george-pickens-uses-boston-tragedy-041822467.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-22T04:18:22+00:00"
+  },
+  {
+   "title": "Diving deeper into Cavs 107-100 win over Knicks: Sam Merrill transforms Cleveland\u2019s offense",
+   "link": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-107-100-041109206.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-22T04:11:09+00:00"
+  },
+  {
+   "title": "Michigan Loses Four-Star Quarterback Kamden Lopati to Utah",
+   "link": "https://sports.yahoo.com/college-football/articles/michigan-loses-four-star-quarterback-040612567.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:06:12+00:00"
+  },
+  {
+   "title": "Texas Tech Booster Cody Campbell Vows Strict Punishment After Identifying Person Behind Disturbing Post About His Family",
+   "link": "https://sports.yahoo.com/college-football/articles/texas-tech-booster-cody-campbell-040437588.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-22T04:04:37+00:00"
+  },
   {
    "title": "Chiefs DE Felix Anudike-Uzomah leaves with elbow injury",
    "link": "https://sports.yahoo.com/nfl/articles/chiefs-felix-anudike-uzomah-leaves-040324086.html",
@@ -9,15 +478,15 @@
    "published": "2026-12-22T04:03:24+00:00"
   },
   {
-   "title": "Patriots vs. Chiefs live updates: Score, news, discussion for Monday Night Football",
-   "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-chiefs-live-updates-010248322.html",
+   "title": "Miami Hurricanes Freshman Linebacker Reportedly Plans to Enter Transfer Portal",
+   "link": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-freshman-linebacker-reportedly-040011559.html",
    "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-22T04:00:59+00:00"
+   "league": "ncaaf",
+   "published": "2026-12-22T04:00:11+00:00"
   },
   {
-   "title": "76ers fall to Hornets for 5th loss in 6 games, get doubled up in rebounds in another tepid showing",
-   "link": "https://sports.yahoo.com/nba/breaking-news/article/76ers-fall-to-hornets-for-5th-loss-in-6-games-get-doubled-up-in-rebounds-in-another-tepid-showing-040627340.html",
+   "title": "76ers fall to Hornets for fifth loss in 6 games, get doubled up in rebounds in another tepid showing",
+   "link": "https://sports.yahoo.com/nba/breaking-news/article/76ers-fall-to-hornets-for-fifth-loss-in-6-games-get-doubled-up-in-rebounds-in-another-tepid-showing-041539609.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-22T03:58:50+00:00"
@@ -28,55 +497,6 @@
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-22T03:55:11+00:00"
-  },
-  {
-   "title": "Klay 3rd to reach 3,000 career 3s, joining Splash Brother Curry and Harden",
-   "link": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:45+00:00"
-  },
-  {
-   "title": "Nike cuts ties with KD over competing youth circuit; Durant 'shocked and saddened'",
-   "link": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:11+00:00"
-  },
-  {
-   "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
-   "link": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:11+00:00"
-  },
-  {
-   "title": "Bucks' Trent mum on probe, focused on career after league finds cap circumvention",
-   "link": "https://www.espn.com/nba/story/_/id/50843767/bucks-jenkins-details-difficult-day-wake-nba-probe",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:11+00:00"
-  },
-  {
-   "title": "\ud83d\udc40 Inside Kawhi's confidential deal with NBA that blindsided Clippers",
-   "link": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:11+00:00"
-  },
-  {
-   "title": "Brunson sits due to sore wrist as Knicks begin busy holiday week with loss",
-   "link": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:10+00:00"
-  },
-  {
-   "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-   "link": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-22T03:49:10+00:00"
   },
   {
    "title": "Instant Analysis: Blues Win Third Straight On Road, 7-5, In Game Filled With Penalties, Late-Game Heroics Again; McMichael Does It This Time",
@@ -142,8 +562,15 @@
    "published": "2026-12-22T03:26:50+00:00"
   },
   {
-   "title": "Patriots settle for FG vs. Chiefs after inexplicable whistle stops red-zone run, borderline OPI call negates TD pass",
-   "link": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-settle-for-fg-vs-chiefs-after-inexplicable-whistle-stops-red-zone-run-borderline-opi-call-negates-td-pass-032431948.html",
+   "title": "Kevin Durant releases statement in response to Nike terminating lifetime contract: 'Shocked and saddened'",
+   "link": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-22T03:26:39+00:00"
+  },
+  {
+   "title": "Patriots catch late officiating break in win over Chiefs after egregious call hurt them in first half",
+   "link": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-catch-late-officiating-break-in-win-over-chiefs-after-egregious-call-hurt-them-in-first-half-044421211.html",
    "source": "Yahoo Sports",
    "league": "nfl",
    "published": "2026-12-22T03:23:29+00:00"
@@ -324,69 +751,6 @@
    "published": "2026-12-22T02:49:05+00:00"
   },
   {
-   "title": "'A perfect fit': Roberto Mart\u00ednez named USMNT coach after Pochettino exit",
-   "link": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "Emery Christmas for Unai: Villa boss says win at Chelsea is his 'present'",
-   "link": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "Inter Miami to face Cartagin\u00e9s in Concacaf Champions Cup, with Cruz Azul awaiting",
-   "link": "https://www.espn.com/soccer/story/_/id/50853586/inter-miami-face-cartagines-2027-concacaf-champions-cup",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "Sources: USWNT's Emma Sears trade saga nears end with $1.3M Denver deal",
-   "link": "https://www.espn.com/soccer/story/_/id/50853826/denver-summit-fc-nearing-13m-move-emma-sears",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "Sources: Chelsea target January return for Sam Kerr from Gotham FC",
-   "link": "https://www.espn.com/soccer/story/_/id/50851646/chelsea-sam-kerr-return-gotham-six-months-exit",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
-   "link": "https://www.espn.com/soccer/story/_/id/50849048/barcelona-temporarily-move-camp-nou-2027",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "USL Super League approves new revenue-sharing plan to fuel growth",
-   "link": "https://www.espn.com/soccer/story/_/id/50852447/usl-super-league-adopts-new-revenue-sharing-plan",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "USMNT midfielder Berhalter suffers gruesome finger injury",
-   "link": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
-   "title": "\ud83d\udcc8The 50 best women's soccer players in the world for 2026, ranked!",
-   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-   "source": "ESPN",
-   "league": "epl",
-   "published": "2026-12-22T02:48:29+00:00"
-  },
-  {
    "title": "CFP power rankings: Can Iowa be a threat to Notre Dame?",
    "link": "https://sports.yahoo.com/college-football/articles/cfp-power-rankings-iowa-threat-024704552.html",
    "source": "Yahoo Sports",
@@ -408,6 +772,13 @@
    "published": "2026-12-22T02:45:38+00:00"
   },
   {
+   "title": "Cavaliers 107, Knicks 100: Scenes from the end of the road in Cleveland",
+   "link": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-scenes-024354987.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-22T02:43:54+00:00"
+  },
+  {
    "title": "Reports: Utah flips commitment of 4-star West QB Kamden Lopati, who originally signed with Michigan",
    "link": "https://sports.yahoo.com/college-football/articles/reports-utah-flips-commitment-4-024319865.html",
    "source": "Yahoo Sports",
@@ -427,6 +798,13 @@
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2026-12-22T02:34:50+00:00"
+  },
+  {
+   "title": "Rebounding woes continue as Sixers suffer another ugly loss vs. Hornets",
+   "link": "https://sports.yahoo.com/nba/articles/rebounding-woes-continue-sixers-suffer-023143087.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-22T02:31:43+00:00"
   },
   {
    "title": "Sam Merrill shoots the lights out in 107-100 win over Knicks",
@@ -506,69 +884,6 @@
    "published": "2026-12-22T01:53:59+00:00"
   },
   {
-   "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
-   "link": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "Georgia makes CFP adjustments before BYU matchup",
-   "link": "https://www.espn.com/college-football/story/_/id/50849680/georgia-makes-cfp-adjustments-byu-matchup",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "link": "https://www.espn.com/college-football/story/_/id/50852413/texas-state-drops-65-points-wmu-potato-bowl-rout",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "LSU's Benefield, top safety prospect, declares for NFL draft",
-   "link": "https://www.espn.com/nfl/story/_/id/50851834/top-safety-prospect-benefield-declares-nfl-draft",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "Notre Dame gets defensive starters Bowen, McKinney back for CFP vs. Iowa",
-   "link": "https://www.espn.com/college-football/story/_/id/50850182/notre-dame-defensive-starters-lb-bowen-cb-mckinney-back-cfp",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "Bicknell, legendary Boston College coach during Flutie era, dies at 88",
-   "link": "https://www.espn.com/college-football/story/_/id/50850716/former-boston-college-coach-jack-bicknell-dies-88",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "\ud83e\udd14 The Protect College Sports Act has passed. What does it actually do?",
-   "link": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:23+00:00"
-  },
-  {
-   "title": "Northwestern secures more than $80M to boost football program",
-   "link": "https://www.espn.com/college-football/story/_/id/50849196/northwestern-secures-more-80m-boost-football-program",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:22+00:00"
-  },
-  {
-   "title": "Unbeaten D-II QB Bower to enter portal after 2 straight titles at Ferris State",
-   "link": "https://www.espn.com/college-football/story/_/id/50850532/ferris-state-qb-wyatt-bower-enter-portal-2-titles",
-   "source": "ESPN",
-   "league": "ncaaf",
-   "published": "2026-12-22T01:53:22+00:00"
-  },
-  {
    "title": "Eagles issue estimated injury report ahead of Texans game",
    "link": "https://sports.yahoo.com/nfl/articles/eagles-issue-estimated-injury-report-015227867.html",
    "source": "Yahoo Sports",
@@ -646,6 +961,13 @@
    "published": "2026-12-22T01:38:39+00:00"
   },
   {
+   "title": "Knicks star Jalen Brunson misses loss to Cavaliers after reportedly receiving cortisone shot in injured left wrist",
+   "link": "https://sports.yahoo.com/nba/article/knicks-star-jalen-brunson-misses-loss-to-cavaliers-after-reportedly-receiving-cortisone-shot-in-injured-left-wrist-022934968.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2026-12-22T01:37:45+00:00"
+  },
+  {
    "title": "Wake Forest Interim Head Coach Justin Kramer Talks Rose Bowl Prep",
    "link": "https://sports.yahoo.com/college-football/articles/wake-forest-interim-head-coach-013728041.html",
    "source": "Yahoo Sports",
@@ -653,11 +975,11 @@
    "published": "2026-12-22T01:37:28+00:00"
   },
   {
-   "title": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
-   "link": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T01:37:01+00:00"
+   "title": "New York Jets Terrorize the Arizona Cardinals with Tight Ends",
+   "link": "https://sports.yahoo.com/nfl/articles/york-jets-terrorize-arizona-cardinals-013655275.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-22T01:36:55+00:00"
   },
   {
    "title": "\u2018Bryce Underwood Was Cursed With the Worst Coaching You Could Possibly Have\u2019 \u2014 Dave Portnoy Makes Feelings Clear on QB\u2019s Plan To Enter Transfer Portal",
@@ -779,6 +1101,13 @@
    "published": "2026-12-22T01:01:46+00:00"
   },
   {
+   "title": "New Potential Quarterback Target for Lincoln Riley, USC Enters Transfer Portal",
+   "link": "https://sports.yahoo.com/college-football/articles/potential-quarterback-target-lincoln-riley-010001083.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-22T01:00:01+00:00"
+  },
+  {
    "title": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning",
    "link": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
    "source": "ESPN",
@@ -842,13 +1171,6 @@
    "published": "2026-12-22T00:54:13+00:00"
   },
   {
-   "title": "Iowa\u2019s CFP upset over Tennessee was no surprise to Notre Dame coach Marcus Freeman",
-   "link": "https://sports.yahoo.com/college-football/articles/iowa-cfp-upset-over-tennessee-005355335.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:53:55+00:00"
-  },
-  {
    "title": "Bills designate rookie defensive lineman on IR to return to practice",
    "link": "https://sports.yahoo.com/nfl/articles/bills-designate-rookie-defensive-lineman-005309882.html",
    "source": "Yahoo Sports",
@@ -856,39 +1178,11 @@
    "published": "2026-12-22T00:53:09+00:00"
   },
   {
-   "title": "Texas HC Steve Sarkisian Drops Heated Response to Arch Manning Transfer Rumors",
-   "link": "https://sports.yahoo.com/college-football/articles/texas-hc-steve-sarkisian-drops-005206841.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:52:06+00:00"
-  },
-  {
-   "title": "Cincinnati Hires Former Michigan, Ohio State Coach",
-   "link": "https://sports.yahoo.com/college-football/articles/cincinnati-hires-former-michigan-ohio-005101340.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:51:01+00:00"
-  },
-  {
-   "title": "ESPN, TNT Sports reveal announcer assignments for College Football Playoff quarterfinals",
-   "link": "https://sports.yahoo.com/college-football/articles/espn-tnt-sports-reveal-announcer-005030376.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:50:30+00:00"
-  },
-  {
    "title": "Patriots game day roster: Kyle Williams returns vs. Chiefs",
    "link": "https://sports.yahoo.com/nfl/articles/patriots-game-day-roster-kyle-004955999.html",
    "source": "Yahoo Sports",
    "league": "nfl",
    "published": "2026-12-22T00:49:55+00:00"
-  },
-  {
-   "title": "Indiana Hoosiers Predicted to Poach Michigan Transfer QB to Replace Josh Hoover",
-   "link": "https://sports.yahoo.com/college-football/articles/indiana-hoosiers-predicted-poach-michigan-004546345.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:45:46+00:00"
   },
   {
    "title": "Kansas City Chiefs vs. New England Patriots, Week 15 \u2018MNF\u2019 game chat",
@@ -912,48 +1206,6 @@
    "published": "2026-12-22T00:44:37+00:00"
   },
   {
-   "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers? Our reporters make sense of Week 15",
-   "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T00:44:32+00:00"
-  },
-  {
-   "title": "Debating Week 15 overreactions: Playoff win coming for Carolina?",
-   "link": "https://www.espn.com/nfl/story/_/id/50838826/week-15-overreactions-2026-graziano-panthers-mayfield-jets",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T00:44:32+00:00"
-  },
-  {
-   "title": "Why the Raiders' offense went stagnant despite Fernando Mendoza delivering his best performance",
-   "link": "https://www.espn.com/nfl/story/_/id/50848644/las-vegas-raiders-broncos-mendoza-offense-fall-short",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T00:44:24+00:00"
-  },
-  {
-   "title": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
-   "link": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T00:44:24+00:00"
-  },
-  {
-   "title": "Despite Saints' Week 15 win at Bucs, it's too little, too late",
-   "link": "https://www.espn.com/nfl/story/_/id/50843044/new-orleans-saints-week-15-win-too-little-too-late",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-22T00:44:24+00:00"
-  },
-  {
-   "title": "Appalachian State Dominates in the Myrtle Beach Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/appalachian-state-dominates-myrtle-beach-004407732.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:44:07+00:00"
-  },
-  {
    "title": "Erros, bad luck and pressure; The crisis of Milan striker Goncalo Ramos continues",
    "link": "https://sports.yahoo.com/soccer/articles/erros-bad-luck-pressure-crisis-004300263.html",
    "source": "Yahoo Sports",
@@ -968,32 +1220,11 @@
    "published": "2026-12-22T00:42:00+00:00"
   },
   {
-   "title": "NFL Draft: Tracking declarations for 2027 prospects",
-   "link": "https://sports.yahoo.com/college-football/articles/nfl-draft-tracking-declarations-2027-005409392.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:41:00+00:00"
-  },
-  {
-   "title": "Michigan Linked to 6,800-Yard Big 12 QB to Replace Bryce Underwood",
-   "link": "https://sports.yahoo.com/college-football/articles/michigan-linked-6-800-yard-003828620.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:38:28+00:00"
-  },
-  {
    "title": "How Alex Ovechkin is being honored in Capitals star's farewell tour",
    "link": "https://sports.yahoo.com/nhl/articles/alex-ovechkin-being-honored-capitals-003813374.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-22T00:38:13+00:00"
-  },
-  {
-   "title": "Nation\u2019s Former No. 1 RB Makes Aggies Transfer Decision",
-   "link": "https://sports.yahoo.com/college-football/articles/nation-former-no-1-rb-003336488.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:33:36+00:00"
   },
   {
    "title": "It\u2019s time for Basketball: San Antonio Spurs vs Milwaukee Bucks",
@@ -1031,7 +1262,7 @@
    "published": "2026-12-22T00:17:27+00:00"
   },
   {
-   "title": "Chiefs-Patriots: Game Thread and Live Updates for Monday night",
+   "title": "Final Score: Chiefs let victory slip away in deflating loss to Patriots",
    "link": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-game-thread-live-001500431.html",
    "source": "Yahoo Sports",
    "league": "nfl",
@@ -1045,14 +1276,7 @@
    "published": "2026-12-22T00:15:00+00:00"
   },
   {
-   "title": "Wake Forest Loses Massive Roster Piece After Matt Entz Press Conference",
-   "link": "https://sports.yahoo.com/college-football/articles/wake-forest-loses-massive-roster-001441650.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-22T00:14:41+00:00"
-  },
-  {
-   "title": "Kevin Durant loses rare lifetime Nike partnership after joining rival youth basketball venture",
+   "title": "'Shocked and saddened': Kevin Durant loses lifetime Nike partnership after joining rival youth hoops venture",
    "link": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
    "source": "Yahoo Sports",
    "league": "nba",
@@ -1064,13 +1288,6 @@
    "source": "Yahoo Sports",
    "league": "nfl",
    "published": "2026-12-22T00:08:22+00:00"
-  },
-  {
-   "title": "Chiefs-Patriots Inactives: Tackle Jaylon Moore will not play",
-   "link": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-inactives-tackle-jaylon-000000699.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-22T00:00:00+00:00"
   },
   {
    "title": "LIVE DISCUSSION: Brooklyn Nets vs. Portland Trail Blazers, 7:30 p.m. ET",
@@ -1101,20 +1318,6 @@
    "published": "2026-12-21T23:59:48+00:00"
   },
   {
-   "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
-   "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-patriots-qb-235857971.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:58:57+00:00"
-  },
-  {
-   "title": "Monday Musings: Cardiac Canes deliver an all-time classic",
-   "link": "https://sports.yahoo.com/college-football/articles/monday-musings-cardiac-canes-deliver-235754475.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:57:54+00:00"
-  },
-  {
    "title": "Alysson inspires 10-man Aston Villa to superb win at Chelsea",
    "link": "https://sports.yahoo.com/soccer/articles/premier-league-chelsea-face-aston-190130109.html",
    "source": "Yahoo Sports",
@@ -1122,7 +1325,7 @@
    "published": "2026-12-21T23:50:33+00:00"
   },
   {
-   "title": "Patriots vs. Chiefs score, live updates: Kenneth Walker III becomes first 1K rusher in Patrick Mahomes era in Week 15 'Monday Night Football' showdown",
+   "title": "Patriots beat Chiefs, as Tommy DeVito has a clutch drive and game-winning TD in final seconds",
    "link": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
    "source": "Yahoo Sports",
    "league": "nfl",
@@ -1143,81 +1346,11 @@
    "published": "2026-12-21T23:42:20+00:00"
   },
   {
-   "title": "Source: Titans star rookie WR Tate has low-grade ankle sprain, is week-to-week",
-   "link": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:20+00:00"
-  },
-  {
-   "title": "\ud83d\ude3a 'Top Cats': Panthers resurface Ja'Marr Chase quote, troll Bengals multiple times",
-   "link": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:20+00:00"
-  },
-  {
-   "title": "Ravens' Bateman indicted by Georgia grand jury in domestic violence case",
-   "link": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:19+00:00"
-  },
-  {
-   "title": "Sources: Lions' St. Brown gets good news on injury, has chance to face Giants",
-   "link": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:19+00:00"
-  },
-  {
-   "title": "Cardinals to start Beck at QB vs. Saints with Slovis recovering from injury",
-   "link": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:19+00:00"
-  },
-  {
-   "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
-   "link": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-   "source": "ESPN",
-   "league": "nfl",
-   "published": "2026-12-21T23:42:19+00:00"
-  },
-  {
-   "title": "Von Miller being inactive a \u2018hard call\u2019 for Giants\u2019 coach John Harbaugh",
-   "link": "https://sports.yahoo.com/nfl/articles/von-miller-being-inactive-hard-233652259.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:36:52+00:00"
-  },
-  {
-   "title": "NFL Insider believes Chargers \u2018have to make a change\u2019 from Jim Harbaugh",
-   "link": "https://sports.yahoo.com/nfl/articles/nfl-insider-believes-chargers-change-233048648.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:30:48+00:00"
-  },
-  {
-   "title": "Arizona Cardinals will start Carson Beck against New Orleans Saints",
-   "link": "https://sports.yahoo.com/nfl/articles/arizona-cardinals-start-carson-beck-233000652.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:30:00+00:00"
-  },
-  {
    "title": "Game Discussion Thread: Knicks at Cavaliers, December 21, 2026",
    "link": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-cavaliers-233000080.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-21T23:30:00+00:00"
-  },
-  {
-   "title": "Banged up Seahawks could get one of their cornerbacks back this week",
-   "link": "https://sports.yahoo.com/nfl/articles/banged-seahawks-could-one-cornerbacks-232923821.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:29:23+00:00"
   },
   {
    "title": "2026 NHL Global Series: 4 Takeaways From Chicago Blackhawks Trip To Germany",
@@ -1234,39 +1367,11 @@
    "published": "2026-12-21T23:22:06+00:00"
   },
   {
-   "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-   "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:21:23+00:00"
-  },
-  {
-   "title": "Miami Dolphins playing to win on Sunday against Los Angeles Chargers; no talk of draft positioning with team",
-   "link": "https://sports.yahoo.com/nfl/articles/miami-dolphins-playing-win-sunday-231936439.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:19:36+00:00"
-  },
-  {
-   "title": "Ranking potential NFC playoff opponents for the 49ers",
-   "link": "https://sports.yahoo.com/nfl/articles/ranking-potential-nfc-playoff-opponents-231855162.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:18:55+00:00"
-  },
-  {
    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
    "link": "https://sports.yahoo.com/soccer/articles/man-utd-want-espanyols-fernandez-205151475.html",
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2026-12-21T23:14:47+00:00"
-  },
-  {
-   "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
-   "link": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:08:12+00:00"
   },
   {
    "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
@@ -1325,13 +1430,6 @@
    "published": "2026-12-21T23:07:11+00:00"
   },
   {
-   "title": "2027 Browns mock draft if Shedeur Sanders is unable to lock down \u201cQB of the Future\u201d",
-   "link": "https://sports.yahoo.com/nfl/articles/2027-browns-mock-draft-shedeur-230125548.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T23:01:25+00:00"
-  },
-  {
    "title": "Is the competition window for the Atlanta Braves closing?",
    "link": "https://sports.yahoo.com/mlb/articles/competition-window-atlanta-braves-closing-230000652.html",
    "source": "Yahoo Sports",
@@ -1339,25 +1437,11 @@
    "published": "2026-12-21T23:00:00+00:00"
   },
   {
-   "title": "Rams\u2019 playoff hopes may hinge on limping unsung hero against Seahawks",
-   "link": "https://sports.yahoo.com/nfl/articles/rams-playoff-hopes-may-hinge-225959169.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T22:59:59+00:00"
-  },
-  {
    "title": "Gary Trent likely to be bought out, Taylor Jenkins to gain more power?",
    "link": "https://sports.yahoo.com/nba/articles/gary-trent-likely-bought-taylor-225610441.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-21T22:56:10+00:00"
-  },
-  {
-   "title": "Report: Amon-Ra St. Brown gets good news, could play vs. Giants",
-   "link": "https://sports.yahoo.com/nfl/articles/dan-campbell-gives-promising-updates-213959245.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T22:54:11+00:00"
   },
   {
    "title": "Celtics star Jayson Tatum earns Eastern Conference Player of the Week honors",
@@ -1388,13 +1472,6 @@
    "published": "2026-12-21T22:51:21+00:00"
   },
   {
-   "title": "Seahawks designate rookie Julian Neal to return from IR",
-   "link": "https://sports.yahoo.com/nfl/articles/seahawks-designate-rookie-julian-neal-224952210.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T22:49:52+00:00"
-  },
-  {
    "title": "Why did Alysson escape red card against Chelsea but Joao Gomes was sent off?",
    "link": "https://sports.yahoo.com/soccer/articles/why-did-alysson-escape-red-224827447.html",
    "source": "Yahoo Sports",
@@ -1402,25 +1479,11 @@
    "published": "2026-12-21T22:48:27+00:00"
   },
   {
-   "title": "The Jets aren\u2019t dead yet \u2014 here\u2019s the crazy way they can still make the playoffs",
-   "link": "https://sports.yahoo.com/nfl/articles/jets-aren-t-dead-yet-224808375.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T22:48:08+00:00"
-  },
-  {
    "title": "Jalen Brunson gets shot in ailing wrist ahead of first DNP of season",
    "link": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-shot-ailing-224600307.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-21T22:46:00+00:00"
-  },
-  {
-   "title": "Ben Johnson was asked about Garrett Bradbury again",
-   "link": "https://sports.yahoo.com/nfl/articles/ben-johnson-asked-garrett-bradbury-224500457.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-21T22:45:00+00:00"
   },
   {
    "title": "'This Time There Was No More Talking': William Nylander Benched Entire Third Period By Jim Hiller In Maple Leafs Loss To Capitals",
@@ -1941,25 +2004,11 @@
    "published": "2026-12-21T19:00:39+00:00"
   },
   {
-   "title": "Game Preview: Can Devin Booker keep the Suns rolling in Minnesota?",
-   "link": "https://sports.yahoo.com/nba/articles/game-preview-devin-booker-keep-190000850.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-21T19:00:00+00:00"
-  },
-  {
    "title": "Amazing baseball trivia",
    "link": "https://sports.yahoo.com/mlb/articles/amazing-baseball-trivia-190000772.html",
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-21T19:00:00+00:00"
-  },
-  {
-   "title": "Spurs resting star center Victor Wembanyama Monday vs. Bucks",
-   "link": "https://sports.yahoo.com/nba/breaking-news/article/spurs-resting-star-center-victor-wembanyama-monday-vs-bucks-185942206.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-21T18:59:42+00:00"
   },
   {
    "title": "Dahlin Named NHL Third Star Of The Week",
@@ -1976,25 +2025,11 @@
    "published": "2026-12-21T18:43:45+00:00"
   },
   {
-   "title": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way with monster Week 8",
-   "link": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-high-score-perfect-lineup-cooper-flagg-leads-the-way-with-monster-week-8-184201197.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-21T18:42:01+00:00"
-  },
-  {
    "title": "Carolina Hurricanes @ Vegas Golden Knights: Lineups, Game Preview and How to Watch",
    "link": "https://sports.yahoo.com/nhl/articles/carolina-hurricanes-vegas-golden-knights-183823441.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-21T18:38:23+00:00"
-  },
-  {
-   "title": "Nike terminates relationship with Kevin Durant after nearly 20 years together",
-   "link": "https://sports.yahoo.com/sports-business/articles/nike-terminates-relationship-kevin-durant-183744985.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2026-12-21T18:37:44+00:00"
   },
   {
    "title": "Cincinnati Reds Opening Day roster projection, Volume 0.1",
@@ -2030,13 +2065,6 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-21T17:59:33+00:00"
-  },
-  {
-   "title": "Risers and fallers: Flagg finding new gear, Mobley stuck in neutral",
-   "link": "https://www.espn.com/fantasy/basketball/story/_/id/50849150/fantasy-basketball-risers-fallers-keep-cut-add-today",
-   "source": "ESPN",
-   "league": "nba",
-   "published": "2026-12-21T17:52:02+00:00"
   },
   {
    "title": "Antti Niemi\u2019s childhood friend opens up on \u2018deeply personal\u2019 loss after goalie\u2019s shocking death",
@@ -2093,13 +2121,6 @@
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-21T16:30:00+00:00"
-  },
-  {
-   "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-   "link": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
-   "source": "CBS Sports",
-   "league": "nba",
-   "published": "2026-12-21T16:06:50+00:00"
   },
   {
    "title": "Fantasy Baseball Relief Pitcher Breakdown: Bryan Baker, Louis Varland emerge amid turbulent closer landscape",
@@ -2361,20 +2382,6 @@
    "published": "2026-12-21T13:00:00+00:00"
   },
   {
-   "title": "12 Days of Pitchmas: What does Jake Bennett need to do to secure a spot in the Red Sox rotation?",
-   "link": "https://sports.yahoo.com/mlb/articles/12-days-pitchmas-does-jake-124043143.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-21T12:40:43+00:00"
-  },
-  {
-   "title": "In the lab: Right Field BPO",
-   "link": "https://sports.yahoo.com/mlb/articles/lab-field-bpo-122653592.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-21T12:26:53+00:00"
-  },
-  {
    "title": "Canadiens Xhekaj Wants More",
    "link": "https://sports.yahoo.com/nhl/articles/canadiens-xhekaj-wants-more-120030246.html",
    "source": "Yahoo Sports",
@@ -2506,13 +2513,6 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-21T03:01:21+00:00"
-  },
-  {
-   "title": "Shane Wright scores a third-period goal to lift the Predators to a 3-2 win over the Devils",
-   "link": "https://sports.yahoo.com/nhl/articles/shane-wright-scores-third-period-030009059.html",
-   "source": "Yahoo Sports",
-   "league": "nhl",
-   "published": "2026-12-21T03:00:09+00:00"
   }
  ]
 }
