@@ -48,8 +48,7 @@
     const id = esc(h.id);
     meta["y:" + h.id] = Object.assign(meta["y:" + h.id] || {}, { title: h.title });
     return '<section class="reel" data-yt="' + id + '" data-key="y:' + id + '"><div class="reel-inner' + (h.short ? "" : " wide") + '">' +
-      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div><div class="tap-layer" aria-hidden="true"></div>' +
-      '<div class="vtools"><button class="icon-btn" data-sound title="Sound">' + (muted ? "🔇" : "🔊") + '</button></div></div>' +
+      '<div class="stage"><div class="yt-holder">' + ytThumb(id, h.short) + '</div></div>' +   // YouTube rules: nothing on top of the player
       '<div class="bar"><div class="info"><div class="who">' + esc(h.channel) + ' <span class="verified" title="Official league channel">✓</span></div>' +
       '<div class="cap">' + esc(h.title) + '</div></div>' +
       '<div class="side">' + sideHTML("y:" + h.id) + "</div></div></div></section>";
@@ -194,7 +193,7 @@
     ["nhl", "NHL", ["nhl"]], ["college", "College", ["ncaaf", "ncaab"]], ["soccer", "Soccer", ["epl", "laliga", "bundesliga", "seriea", "ligue1", "ucl", "uel", "mls", "facup"]], ["fight", "UFC & Boxing", ["ufc", "boxing"]],
     ["wwe", "WWE", ["wwe"]], ["more", "Golf, Tennis & More", ["golf", "tennis", "nascar", "f1", "racing", "pbr"]], ["fans", "Fan Clips", ["@fans"]]
   ];
-  let pool = [], queue = [], shownCount = 0, recent = [], group = "all";
+  let pool = [], queue = [], shownCount = 0, fanShown = 0, recent = [], group = "all";
   try { group = localStorage.getItem("sd_clip_group") || "all"; } catch (e) {}
   if (!GROUPS.some(g => g[0] === group)) group = "all";
   const BATCH = 8;
@@ -246,16 +245,12 @@
     for (let i = 0; i < BATCH && queue.length; i++) {
       const it = queue.shift();
       html.push(it.render()); recent.push(it.key); shownCount++;
-      if (shownCount % AD_EVERY === 0) html.push(adReel());
+      if (it.key[0] === "c" && ++fanShown % AD_EVERY === 0) html.push(adReel());   // ads sit between fan clips only
     }
     if (!html.length) return;
     const feed = $("feed"), before = feed.children.length;
     feed.insertAdjacentHTML("beforeend", html.join(""));
     [...feed.children].slice(before).forEach(observeReel);
-    if (muted && wantSound && !document.getElementById("sound-hint")) {
-      const h = document.createElement("button"); h.id = "sound-hint"; h.type = "button"; h.textContent = "🔊 Tap for sound";
-      document.body.appendChild(h);
-    }
     if (window.__intro && feed.children.length > 2) {
       const intro = window.__intro; window.__intro = null;
       feed.insertBefore(intro, feed.children[2]);
@@ -271,7 +266,7 @@
   }), { root: $("feed"), threshold: 0.1 });
 
   function startFeed(firstKey) {
-    queue = []; shownCount = 0;
+    queue = []; shownCount = 0; fanShown = 0;
     const intro = $("intro");
     $("feed").innerHTML = "";
     // first visit: keep the welcome card on top (returning fans go straight to clips)
@@ -370,17 +365,16 @@
     let f = holder.querySelector("iframe");
     if (f) return f;
     f = document.createElement("iframe");
-    // clean player: no control bar or annotations, loops forever (Shorts loop on their own; others via playlist)
+    // YouTube's standard player with its own controls (YouTube API rules); loops (Shorts by themselves, others via playlist)
     const wide = sec.querySelector(".reel-inner.wide");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=0&mute=1&playsinline=1" + (wide ? "&loop=1&playlist=" + id : "") +
-      "&controls=0&disablekb=1&iv_load_policy=3&fs=0&rel=0&modestbranding=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
+      "&rel=0&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true; f.title = "Highlight";
     f.addEventListener("load", () => {   // subscribe to player events (ready, playing, errors)
       f.dataset.ready = "1";
       try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: id, channel: "widget" }), "*"); } catch (x) {}
       if (sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
-      else prime(f);
     });
     holder.appendChild(f);
     return f;
@@ -397,20 +391,17 @@
     muted = true;   // this clip couldn't start with sound; the next touch turns it back on
     document.querySelectorAll("[data-sound]").forEach(b => b.textContent = "🔇");
   }
-  // Pre-buffer the next clip: start it silently off-screen for a split second, then rewind and hold it at the
-  // first frame. When you swipe to it, it's already loaded and starts instantly instead of buffering.
-  function prime(f) {
-    if (f._primed || f._priming) return;
-    f._priming = true; ytCmd(f, "mute"); ytCmd(f, "playVideo");
-  }
   function ytUnload(sec) {
     const f = sec.querySelector(".yt-holder iframe"); if (f) f.remove();
   }
-  // load players one screen ahead and behind; drop ones far away to keep phones fast
-  const ytNearIO = new IntersectionObserver(entries => entries.forEach(e => {
-    e.target._near = e.isIntersecting;
-    if (e.isIntersecting) ytLoad(e.target); else if (!e.target.classList.contains("active")) ytUnload(e.target);
-  }), { root: $("feed"), rootMargin: "120% 0px 120% 0px", threshold: 0 });
+  // YouTube rules: a player exists only for the clip on screen; others show their picture until you reach them.
+  // Warm up the connection to YouTube once so each clip still starts quickly.
+  (function () {
+    ["https://www.youtube-nocookie.com", "https://www.google.com", "https://i.ytimg.com"].forEach(h => {
+      const l = document.createElement("link"); l.rel = "preconnect"; l.href = h; l.crossOrigin = ""; document.head.appendChild(l);
+    });
+  })();
+  const ytNearIO = { observe() {} };
   const ytIO = new IntersectionObserver(entries => {
     entries.forEach(e => {
       const sec = e.target;
@@ -425,8 +416,7 @@
         sec.classList.remove("active");
         clearTimeout(sec._show); clearTimeout(sec._retry);
         const f = sec.querySelector(".yt-holder iframe");
-        if (f) { f.classList.remove("on"); clearTimeout(f._reveal); f._reveal = 0; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); f._primed = true; }
-        if (!sec._near) ytUnload(sec);
+        if (f) { ytCmd(f, "pauseVideo"); ytUnload(sec); }
       }
     });
   }, { root: $("feed"), threshold: 0.5 });
@@ -441,10 +431,6 @@
     if (d.event === "onReady" && sec && sec.classList.contains("active")) { ytCmd(f, muted ? "mute" : "unMute"); ytCmd(f, "playVideo"); }
     const st = d.info && d.info.playerState;
     const state = st != null ? st : (d.event === "onStateChange" ? d.info : null);
-    if (state === 1 && f._priming && sec && !sec.classList.contains("active")) {   // buffered: hold at the start
-      f._priming = false; f._primed = true; ytCmd(f, "pauseVideo"); ytCmd(f, "seekTo", [0, true]); return;
-    }
-    if (state === 1 && f._priming) f._priming = false;
     if (state === 1 && sec && sec.classList.contains("active") && !f.classList.contains("on") && !f._reveal) {
       // YouTube flashes its own play/pause icon for a moment when a clip starts; reveal the video just after it
       clearTimeout(sec._show); clearTimeout(sec._retry);
@@ -643,7 +629,7 @@
         if (!document.querySelector("script[src*=adsbygoogle]")) {
           const s = document.createElement("script");
           s.async = true; s.crossOrigin = "anonymous";
-          s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + CFG.adsenseClient;
+          s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";   // no client param: no Auto ads on the clips page
           document.head.appendChild(s);
         }
         el.classList.add("live");
