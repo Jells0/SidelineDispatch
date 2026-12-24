@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T10:18:40+00:00",
+ "updated": "2026-12-24T11:04:46+00:00",
  "items": [
+  {
+   "id": "DTDekHzWdEc",
+   "title": "Arsenal\u2019s Football Is Just Different \ud83d\ude33",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-24T10:26:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "QSg5X_KQGMo",
    "title": "Aaron Gordon with the NASTY reverse #shorts",
@@ -10789,15 +10798,6 @@
    "league": "nhl",
    "channel": "NHL",
    "published": "2026-12-21T04:39:20+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "GLBmwlifUac",
-   "title": "The Lions defense forces the Kirk Cousins turnover and seals the win #NFL #detroitlions",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-21T04:36:31+00:00",
    "short": true,
    "us_ok": true
   }
