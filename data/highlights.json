@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25T07:40:25+00:00",
+ "updated": "2026-12-25T08:37:20+00:00",
  "items": [
+  {
+   "id": "0vlkgIZaNbs",
+   "title": "A Not So Silent Night.\ud83d\udcfa: #LARvsSEA on Friday at 5:15pm on @NFLonFOX",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-25T05:40:41+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "hplQyjlt-Z4",
    "title": "The best Christmas gift? A Texans W.",
@@ -16,6 +25,15 @@
    "league": "nfl",
    "channel": "Houston Texans",
    "published": "2026-12-25T05:23:34+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "GyR3k5Gb-n8",
+   "title": "Christmas is here. \ud83c\udf84 \ud83c\udfc8 #nfl #buffalobills",
+   "league": "nfl",
+   "channel": "Buffalo Bills",
+   "published": "2026-12-25T05:16:34+00:00",
    "short": true,
    "us_ok": true
   },
@@ -83,11 +101,38 @@
    "us_ok": true
   },
   {
+   "id": "GMyOdALNuSg",
+   "title": "Wait 'til the end for the final list \ud83c\udf81",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-25T04:25:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "SBbEym0_MG4",
+   "title": "Rams are coming to town \ud83c\udf85 #rams #nfl #shorts",
+   "league": "nfl",
+   "channel": "Los Angeles Rams",
+   "published": "2026-12-25T04:19:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "Y678R_uLOIc",
    "title": "Stroud finds Marv for the touchdown",
    "league": "nfl",
    "channel": "Houston Texans",
    "published": "2026-12-25T04:11:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "UKHUUrHaaAU",
+   "title": "The Steelers have been having fun with their QB's unofficial name change #pittsburgh #steelers #nfl",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-25T03:57:54+00:00",
    "short": true,
    "us_ok": true
   },
@@ -110,11 +155,56 @@
    "us_ok": true
   },
   {
+   "id": "JvmmTG_oWFI",
+   "title": "Brock Purdy knows how to treat his O-Linemen #brockpurdy #49ers #christmas #nfl #football #sf",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-25T02:53:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "RSXCnqMuQGQ",
+   "title": "This was too good \ud83d\ude06 (via @Chiefs/TT)",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-25T02:52:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "vUfGMda84m4",
+   "title": "And the rain keeps on coming",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-25T02:51:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "sLU2Bhx5NK4",
+   "title": "Lester's slam dunk over the crossbar \u2620\ufe0f",
+   "league": "nfl",
+   "channel": "Las Vegas Raiders",
+   "published": "2026-12-25T02:45:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "yciqWUg0c68",
    "title": "KD \ud83e\udd23",
    "league": "nba",
    "channel": "NBA on ESPN",
    "published": "2026-12-25T02:39:45+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "pp-4lDUxjmM",
+   "title": "Look good. Feel good. Play good. \ud83d\udc8e (via @leokhusro/IG)",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-25T02:38:16+00:00",
    "short": true,
    "us_ok": true
   },
@@ -186,6 +276,15 @@
    "title": "Steph Curry Gives the Christmas Gift of BUCKETS | #shorts",
    "league": "nba",
    "channel": "Golden State Warriors",
+   "published": "2026-12-25T02:00:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "BLV8CbpYlek",
+   "title": "they all wanted to be the star \ud83d\ude2d #nfl #commanders #football #shorts #raisehail",
+   "league": "nfl",
+   "channel": "Washington Commanders",
    "published": "2026-12-25T02:00:14+00:00",
    "short": true,
    "us_ok": true
@@ -2010,7 +2109,7 @@
   },
   {
    "id": "5NSyY0uYyAw",
-   "title": "All love \ud83d\udc9a\u2764\ufe0f #celtics #shorts #nba",
+   "title": "All love for Jrue \ud83d\udc9a\u2764\ufe0f #celtics #shorts #nba",
    "league": "nba",
    "channel": "Boston Celtics",
    "published": "2026-12-24T04:23:49+00:00",
@@ -2280,7 +2379,7 @@
   },
   {
    "id": "gfEG_DTq90o",
-   "title": "JAYSON TATUM OMG",
+   "title": "HOW DID JAYSON TATUM MAKE THIS \ud83e\udd2f #celtics #nba #shorts",
    "league": "nba",
    "channel": "Boston Celtics",
    "published": "2026-12-24T03:12:44+00:00",
@@ -2334,7 +2433,7 @@
   },
   {
    "id": "jyNUbgJyPH8",
-   "title": "JAYSON TATUM IS INEVITABLE",
+   "title": "JAYSON TATUM IS INEVITABLE #celtics #nba #shorts",
    "league": "nba",
    "channel": "Boston Celtics",
    "published": "2026-12-24T03:02:30+00:00",
@@ -2973,7 +3072,7 @@
   },
   {
    "id": "g3NK4rcL5_I",
-   "title": "3/3 THREEMI IN Q1 \ud83d\udc4c",
+   "title": "3/3 THREEMI IN Q1 \ud83d\udc4c #nba #celtics #shorts",
    "league": "nba",
    "channel": "Boston Celtics",
    "published": "2026-12-24T01:17:51+00:00",
@@ -4700,19 +4799,19 @@
    "us_ok": true
   },
   {
-   "id": "rXmGa5190Kg",
-   "title": "HOW did Becky Lynch kick out after all of that?! \ud83d\ude33",
-   "league": "wwe",
-   "channel": "WWE",
+   "id": "Ugloed1zyY0",
+   "title": "Pros, they're just like us! \ud83e\udd37\u200d\u2642\ufe0f",
+   "league": "golf",
+   "channel": "PGA Tour",
    "published": "2026-12-23T17:00:25+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "Ugloed1zyY0",
-   "title": "Pros, they're just like us! \ud83e\udd37\u200d\u2642\ufe0f",
-   "league": "golf",
-   "channel": "PGA Tour",
+   "id": "rXmGa5190Kg",
+   "title": "HOW did Becky Lynch kick out after all of that?! \ud83d\ude33",
+   "league": "wwe",
+   "channel": "WWE",
    "published": "2026-12-23T17:00:25+00:00",
    "short": true,
    "us_ok": true
@@ -10699,105 +10798,6 @@
    "league": "nfl",
    "channel": "Las Vegas Raiders",
    "published": "2026-12-22T00:10:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "OjhYvq0u97w",
-   "title": "Auf Wiedersehen Deutschland \ud83c\udde9\ud83c\uddea Thanks for the memories!",
-   "league": "nhl",
-   "channel": "Ottawa Senators",
-   "published": "2026-12-22T00:02:49+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "U7rUvIZA3tE",
-   "title": "This Zion Suzuki Triple Save \ud83e\udd2f",
-   "league": "epl",
-   "channel": "Premier League",
-   "published": "2026-12-22T00:01:31+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ygQh5tncJCc",
-   "title": "Who\u2019s the Best and the Worst at NFL Clock Management? | Leaguewide",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-22T00:00:38+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "SMda-iG7NGI",
-   "title": "Shouting out the offensive line yesterday \ud83d\udde3\ufe0f #giants #nfl #football #shorts #podcast #offensiveline",
-   "league": "nfl",
-   "channel": "New York Giants",
-   "published": "2026-12-22T00:00:36+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "35Qu9PmcFgQ",
-   "title": "His 11th of the year, btw",
-   "league": "nfl",
-   "channel": "Green Bay Packers",
-   "published": "2026-12-22T00:00:31+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "cfZ5dO3ll3I",
-   "title": "hi, Luka Doncic \ud83d\udc4b",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-22T00:00:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "QigtNdQu-hw",
-   "title": "Mason had to do the Jimmy Neutron \"Wassup\" dance post TD \ud83d\udc4f #nyjets #nfl #masontaylor #jimmyneutron",
-   "league": "nfl",
-   "channel": "New York Jets",
-   "published": "2026-12-22T00:00:18+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "g0DwBBL1fqs",
-   "title": "Cisco with a huge play | #DetroitLions #NFL #Radio",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-22T00:00:09+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "GmqSAOL1_Ww",
-   "title": "Had to test em' for World Basketball Day \ud83e\udd14 #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-22T00:00:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "oNmaUUOoNX4",
-   "title": "Stackin\u2019 reps \ud83d\udc4a #patriots #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-21T23:51:54+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "4D1QHh_uWSg",
-   "title": "Game recognize game \ud83e\udd1d #patriots #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-21T23:50:57+00:00",
    "short": true,
    "us_ok": true
   }
