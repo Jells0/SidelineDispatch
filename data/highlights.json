@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-25T03:18:06+00:00",
+ "updated": "2026-12-25T05:22:21+00:00",
  "items": [
+  {
+   "id": "yciqWUg0c68",
+   "title": "KD \ud83e\udd23",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-25T02:39:45+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "ravHvFyBBfE",
    "title": "Something\u2019s coming\u2026",
    "league": "nfl",
    "channel": "Seattle Seahawks",
    "published": "2026-12-25T02:33:52+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Q1taCcYsLn0",
+   "title": "Steph Curry was getting into the right mentality \ud83d\ude06 (via @warriors/TT)",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-25T02:33:39+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10780,24 +10798,6 @@
    "league": "nba",
    "channel": "Chicago Bulls",
    "published": "2026-12-21T23:18:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "bCXIW6h_vtQ",
-   "title": "The Carson Beck \u27a1\ufe0f Reggie Virgil connection has been building \ud83e\udd1e #nfl #azcardinals (\ud83d\udcf2 NFL+)",
-   "league": "nfl",
-   "channel": "Arizona Cardinals",
-   "published": "2026-12-21T23:16:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "4xy_ojhlT3c",
-   "title": "Shout out Chris Hubbard, man \ud83d\udc99 | Detroit #Lions #shorts",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-21T23:10:34+00:00",
    "short": true,
    "us_ok": true
   }
