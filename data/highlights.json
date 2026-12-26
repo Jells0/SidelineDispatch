@@ -1,12 +1,93 @@
 {
- "updated": "2026-12-26T07:49:23+00:00",
+ "updated": "2026-12-26T08:37:52+00:00",
  "items": [
+  {
+   "id": "PDub7oYBulc",
+   "title": "Happy holidays #nba #basketball #denvernuggets #nbahighlights",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-26T07:17:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "XrkZYyscHtU",
+   "title": "Let's keep it rolling #nba #basketball #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-26T07:11:25+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "SuBaNThULa4",
+   "title": "And to all a good night.",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-26T06:45:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ds6U6kbNRY4",
+   "title": "Defense won us the game \ud83d\udd0a #DigDeep | @ticketmaster #nba #basketball #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-26T06:35:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "W6KHiWsqmOA",
+   "title": "A lot of love for the 12s. Presented by @budlight",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-26T06:35:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "PeStB1zQCkk",
+   "title": "The NFC West playoff picture is taking shape \ud83d\udc40",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-26T06:31:46+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "pNACb4f_gDs",
+   "title": "Of course Joki\u0107 loved the saddle as a gift \ud83d\ude02",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-26T06:14:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "LVC5muTUCdg",
+   "title": "Keep stacking.",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-26T06:11:34+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "3KdNr7UygWQ",
    "title": "Josh Allen thinks Joe Brady deserves to be voted Coach of the Year",
    "league": "nfl",
    "channel": "NFL",
    "published": "2026-12-26T06:04:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "W3ehkNwJXxA",
+   "title": "How can they even hear each other \ud83e\udd23",
+   "league": "nhl",
+   "channel": "LA Kings",
+   "published": "2026-12-26T06:00:39+00:00",
    "short": true,
    "us_ok": true
   },
@@ -20,6 +101,24 @@
    "us_ok": true
   },
   {
+   "id": "1LWaHX5P4Io",
+   "title": "Enjoy your flight #nba #basketball #denvernuggets #nbahighlights",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-26T05:49:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "j5qiX5yVi74",
+   "title": "That winning feeling \ud83e\udd0c\ud83d\udcfa: @NFLonFOX",
+   "league": "nfl",
+   "channel": "Seattle Seahawks",
+   "published": "2026-12-26T05:42:47+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "HyKPVV7S3tE",
    "title": "A Merry Christmas it was for JSN and the Seahawks! #nfl #football #jsn #seattleseahawks #seahawks",
    "league": "nfl",
@@ -29,11 +128,47 @@
    "us_ok": true
   },
   {
+   "id": "_kXz5aNV0L4",
+   "title": "Locked in \ud83d\udd12 #nba #basketball #denvernuggets #nbahighlights #christmas",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-26T05:38:30+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "YpXuFqxvwW8",
+   "title": "From Shai 2\ufe0f\u20e3 you, Merry Christmas! \ud83c\udf84 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2026-12-26T05:36:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wriY3_TZ8Lg",
+   "title": "A special holiday message from Coach Daigneault \ud83d\udc99 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2026-12-26T05:23:01+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "UHl4omsjUoY",
    "title": "On a roll. \ud83d\udcfa @NFLonFOX",
    "league": "nfl",
    "channel": "Seattle Seahawks",
    "published": "2026-12-26T05:18:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "FohlBGGzPK8",
+   "title": "Steph and Draymond laugh after Yaxel\u2019s fast break \ud83d\ude02",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-26T05:17:06+00:00",
    "short": true,
    "us_ok": true
   },
@@ -5276,19 +5411,19 @@
    "us_ok": true
   },
   {
-   "id": "NoyDxWjxTW4",
-   "title": "That Should Do the Trick! \ud83d\udca6\ud83d\ude02",
-   "league": "nhl",
-   "channel": "NHL",
+   "id": "xeAi2U_26L0",
+   "title": "When JT dunked on Giannis \ud83e\udd2f #celtics #nba #shorts",
+   "league": "nba",
+   "channel": "Boston Celtics",
    "published": "2026-12-24T15:00:01+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "xeAi2U_26L0",
-   "title": "When JT dunked on Giannis \ud83e\udd2f #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
+   "id": "NoyDxWjxTW4",
+   "title": "That Should Do the Trick! \ud83d\udca6\ud83d\ude02",
+   "league": "nhl",
+   "channel": "NHL",
    "published": "2026-12-24T15:00:01+00:00",
    "short": true,
    "us_ok": true
@@ -10665,152 +10800,9 @@
    "published": "2026-12-22T21:11:32+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "bPaMLH_mQNU",
-   "title": "Mo Krivas deserved the goat noises after his performance last night \ud83d\ude24\ud83e\udd23",
-   "league": "ncaab",
-   "channel": "CBS Sports College Basketball",
-   "published": "2026-12-22T21:11:29+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "2k7RGcw1eAk",
-   "title": "Which NFC North team do you think has the toughest schedule? #bears #lions #vikings #packers",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-22T21:08:16+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "i6tvBZU48DE",
-   "title": "\u201cTo feel the thrill of celebration in that moment.\u201d #SetHut #nfl",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-22T21:07:10+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "baRMI_6yLsU",
-   "title": "Need holiday advice? Dan and Randy are here to help. \ud83d\udcde",
-   "league": "nhl",
-   "channel": "San Jose Sharks",
-   "published": "2026-12-22T21:06:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7i2mKMuYR8c",
-   "title": "Geno was hype for the rook #nyjets #nfl #shorts #cadeklubnik #genosmith",
-   "league": "nfl",
-   "channel": "New York Jets",
-   "published": "2026-12-22T21:06:15+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "6P71cv7vK2I",
-   "title": "Across his body. Cam Ward to Elic Ayomanor for six, mic'd up. #Titans",
-   "league": "nfl",
-   "channel": "Tennessee Titans",
-   "published": "2026-12-22T21:00:28+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kj72WwLfnt0",
-   "title": "\"I'm just here for the goals\"",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-22T21:00:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "a0V7t7v5rDA",
-   "title": "D-Rose always had love for Joakim \u2764\ufe0f #nba #chicagobulls #basketball",
-   "league": "nba",
-   "channel": "Chicago Bulls",
-   "published": "2026-12-22T21:00:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ONC0056KVYs",
-   "title": "LIVE: Player's Lounge Podcast | 12-22-26 | Dallas Cowboys 2026",
-   "league": "nfl",
-   "channel": "Dallas Cowboys",
-   "published": "2026-12-22T21:00:12+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "5Avo-ttbPq0",
-   "title": "Leek\u2019s hands are HOT \ud83d\udd25 #giants #maliknabers #sightsandsounds #nfl #football #shorts #newyorkgiants",
-   "league": "nfl",
-   "channel": "New York Giants",
-   "published": "2026-12-22T21:00:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "0FSAG5VexDE",
-   "title": "From blueprints to reality \ud83d\udcd0",
-   "league": "nfl",
-   "channel": "Cleveland Browns",
-   "published": "2026-12-22T21:00:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Ca45x0IzuwI",
-   "title": "they put a speedometer on mendoza \ud83c\udfc3\u200d\u2642\ufe0f",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-22T21:00:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "_Hl2Omsqwvs",
-   "title": "Send Evan to the Pro Bowl! Vote on our website. #CINatIND Dec 26 at 4:30 PM on NFL Network",
-   "league": "nfl",
-   "channel": "Cincinnati Bengals",
-   "published": "2026-12-22T20:42:58+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "c_aO4yg2uRk",
-   "title": "From Seattle. \ud83d\udccd #hockey #sharks #nhl",
-   "league": "nhl",
-   "channel": "San Jose Sharks",
-   "published": "2026-12-22T20:38:13+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "CflmxLSM0e0",
-   "title": "Will Jahmyr Gibbs break CJ2K\u2019s legendary record? #nfl",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-22T20:35:22+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "XvFZk987KgA",
-  "XwCrOitB-dg",
-  "XwGILU43H6U",
-  "XxS6tLDsFwY",
-  "XzUtZmJJd64",
-  "Y-gpLeKiVN0",
-  "Y0MY7Blrd_w",
-  "Y1nK9hJanSY",
   "Y1qw1nqzBeM",
   "Y22fKJzm52o",
   "Y2KwaMq-aPo",
@@ -11016,6 +11008,7 @@
   "_xJbR0Vt4Mk",
   "_xV_fJpb5lo",
   "_xtBahMqvY0",
+  "_zVFmVlYSIc",
   "_zZAquAUCBY",
   "a-aOBVBygV0",
   "a-p1OqXi6X0",
@@ -11580,6 +11573,7 @@
   "hgBJDe6h7Ow",
   "hhX-Iv7ZLOc",
   "hhqt_XCISxI",
+  "hjMfgTd1Pd8",
   "hk6VNCxlqvY",
   "hlGhawLCVCI",
   "hlKcOpPlU5k",
@@ -11739,6 +11733,7 @@
   "jv8jHP0ts1Q",
   "jx8u43ywqFw",
   "jxvjaOB-OQ8",
+  "jyJRnC5T8XA",
   "k1B5pOu8WVM",
   "k1UWnh_oU_E",
   "k1lRwYsgpgY",
@@ -11757,6 +11752,7 @@
   "kBCj3VpyUMo",
   "kC6eMiSSi9E",
   "kCHx8FXhK70",
+  "kDW_ULuAQUI",
   "kFzZCUbF1Y0",
   "kHONrs4Zwz8",
   "kJ2a_Y-PZMg",
@@ -11900,6 +11896,7 @@
   "mGQ97Ybr-qA",
   "mHGUBT_d--Y",
   "mHI89Gt5-bk",
+  "mIfAstEfHzI",
   "mJeQ2VCANSg",
   "mKURVVuEDVM",
   "mLF9tGT-o-0",
@@ -12152,6 +12149,7 @@
   "qOdJF4y9w-0",
   "qOppeljPFto",
   "qP6cD8OYdvw",
+  "qPtm5VQ7nVI",
   "qR4RD_9RRCs",
   "qS69MOZZG-Y",
   "qStBqU-GDu8",
@@ -12249,6 +12247,7 @@
   "rjgTgWe2XP8",
   "rjoZgfd3BFw",
   "rjvbgT0TY0Q",
+  "rn7lrKwNgVo",
   "rnFEqclNkHg",
   "rna10yZ9OrM",
   "ro3a6tFuE1s",
@@ -12785,6 +12784,7 @@
   "zd34rIUaoao",
   "zdjxNJgDE4g",
   "zdv4bOtKs5w",
+  "zg1MCSzsrzU",
   "zhiQklk9LAw",
   "zkGRva9jOxo",
   "zlDAUw3LyjE",
