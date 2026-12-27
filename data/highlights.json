@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-27T19:49:55+00:00",
+ "updated": "2026-12-27T20:18:08+00:00",
  "items": [
+  {
+   "id": "2jXoALNJFtU",
+   "title": "Have you ever seen this before? \ud83d\ude2f",
+   "league": "nfl",
+   "channel": "NFL Network",
+   "published": "2026-12-27T20:06:11+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "VjHmsYsWLd4",
+   "title": "Another Harold Fannin Jr. angry run \ud83d\ude24",
+   "league": "nfl",
+   "channel": "NFL Network",
+   "published": "2026-12-27T20:01:01+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Mqs-vzJQomE",
+   "title": "Pregame dime to Uno \ud83d\udd25",
+   "league": "nfl",
+   "channel": "Las Vegas Raiders",
+   "published": "2026-12-27T19:59:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "WzufRK2ue44",
+   "title": "Ja\u2019Kobi Lane oh my goodness \ud83d\udd25",
+   "league": "nfl",
+   "channel": "NFL Network",
+   "published": "2026-12-27T19:52:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "tGY9hCosx6Y",
+   "title": "This trip means business \ud83e\uddf3",
+   "league": "nfl",
+   "channel": "San Francisco 49ers",
+   "published": "2026-12-27T19:52:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ftR0t_ZVyjg",
+   "title": "Santonio Holmes helped Cindy win a Steelers-wrapped F-150 during today\u2019s game, courtesy of Ford \ud83d\udcfaFOX",
+   "league": "nfl",
+   "channel": "Pittsburgh Steelers",
+   "published": "2026-12-27T19:52:22+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "JZBTASLfwoQ",
+   "title": "Must-see TV \ud83e\udd23",
+   "league": "nfl",
+   "channel": "NFL Network",
+   "published": "2026-12-27T19:48:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qpMbg5YM3cA",
+   "title": "A breathtaking catch from the rookie Ja\u2019Kobi Lane (Via CBS) #ravens #football #baltimore",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-27T19:48:11+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "mPVn0FBH99g",
+   "title": "Rattler drops a BEAUTY to Kamara \ud83c\udfaf #saints #nfl #shorts",
+   "league": "nfl",
+   "channel": "New Orleans Saints",
+   "published": "2026-12-27T19:47:16+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "mGbXSNvlayw",
+   "title": "Chargers hold the lead at half over the Dolphins #NFL #NFLDraft #Miamidolphins #losangeleschargers",
+   "league": "nfl",
+   "channel": "NFL on FOX",
+   "published": "2026-12-27T19:46:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "Y_C8H95s8cI",
    "title": "Ready to go \ud83d\ude24",
    "league": "nfl",
    "channel": "Kansas City Chiefs",
    "published": "2026-12-27T19:39:30+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "DGvGy0XrF3g",
+   "title": "JLove is tooo shifty\u26f8\ufe0f | \ud83d\udcfaFOX #nfl #arizonacardinals #jeremiyahlove",
+   "league": "nfl",
+   "channel": "Arizona Cardinals",
+   "published": "2026-12-27T19:38:55+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10699,105 +10798,6 @@
    "league": "nfl",
    "channel": "NFL on FOX",
    "published": "2026-12-24T01:18:33+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "XvJ1wOsiRe0",
-   "title": "lau's throw down from up high \ud83e\udd29 #TakeNote",
-   "league": "nba",
-   "channel": "Utah Jazz",
-   "published": "2026-12-24T01:18:17+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "g3NK4rcL5_I",
-   "title": "3/3 THREEMI IN Q1 \ud83d\udc4c #nba #celtics #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-24T01:17:51+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "VhCewWHdz-I",
-   "title": "Familiar turf #nba #basketball #denvernuggets",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-24T01:17:28+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "y9D-1WfcQio",
-   "title": "Miami's Beautiful Ball Movement Sets Up Klay Thompson, Who Loves the Result",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-24T01:15:49+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "jlOzF48JA14",
-   "title": "PLUS THE FOUL.",
-   "league": "nba",
-   "channel": "New York Knicks",
-   "published": "2026-12-24T01:15:19+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "BNVcCjNvceo",
-   "title": "heating up \u2668\ufe0f #TakeNote",
-   "league": "nba",
-   "channel": "Utah Jazz",
-   "published": "2026-12-24T01:15:03+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "F0aZAV0ZVTs",
-   "title": "another day, another VJ slam #sixers #76ers #NBA",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-24T01:12:43+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "fCKWIxdhAt4",
-   "title": "Jeff Van Gundy Steals the Spotlight With a Christmas Suit",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-24T01:12:36+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Z_oVcmRrb0c",
-   "title": "it all starts on defense \ud83d\udc40",
-   "league": "nba",
-   "channel": "New York Knicks",
-   "published": "2026-12-24T01:12:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "WemZ23Xm5TA",
-   "title": "JAMES. HARDEN. #LetEmKnow",
-   "league": "nba",
-   "channel": "Cleveland Cavaliers",
-   "published": "2026-12-24T01:08:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Z0KVNiBHox0",
-   "title": "The mindset \ud83e\udee1",
-   "league": "nfl",
-   "channel": "Pittsburgh Steelers",
-   "published": "2026-12-24T01:08:01+00:00",
    "short": true,
    "us_ok": true
   }
