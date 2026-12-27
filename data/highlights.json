@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-27T01:36:59+00:00",
+ "updated": "2026-12-27T02:28:03+00:00",
  "items": [
+  {
+   "id": "a3jeThby8Go",
+   "title": "Kent Johnson's Hands Are Magic! \ud83e\ude84",
+   "league": "nhl",
+   "channel": "Columbus Blue Jackets",
+   "published": "2026-12-27T02:11:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "98Fb-ICHBOw",
+   "title": "CAIN FROM THE CORNER\ud83e\udee8\ud83d\udca5",
+   "league": "nba",
+   "channel": "Orlando Magic",
+   "published": "2026-12-27T02:08:33+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "bV8krnkuz5I",
+   "title": "I was FRAMED! \u2696\ufe0f\ud83e\uddd1\u200d\u2696\ufe0f",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-27T02:00:25+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ItKBMmERV7Y",
+   "title": "SUGGS FINISHES THE 3RD QTR\ud83d\udd25",
+   "league": "nba",
+   "channel": "Orlando Magic",
+   "published": "2026-12-27T01:58:40+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "tW7JYoVBkL0",
+   "title": "he\u2019s been watching film, huh? \ud83c\udf9e\ufe0f",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-27T01:57:41+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Mx4S9V-o_x0",
+   "title": "CALEB BANKS BLOCKS THE FIELD GOAL\ud83d\ude45\u200d\u2642\ufe0f | \ud83d\udcfa: NFL Network",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-27T01:57:40+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "nVJ0VAbC9Wk",
+   "title": "TRISTAN FOR THREEEE\ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nba",
+   "channel": "Orlando Magic",
+   "published": "2026-12-27T01:55:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KmMTVGiTNY4",
+   "title": "so good \ud83d\ude02",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-27T01:54:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "3IhTEjO8vu0",
+   "title": "What a move from Pav \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nhl",
+   "channel": "Boston Bruins",
+   "published": "2026-12-27T01:47:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "2qEtdvi-Z_4",
+   "title": "Caleb Wilson Makes His Return Count With The Putback\ud83d\udd25",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-27T01:46:45+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "6fZfkpPWk1A",
+   "title": "ABBBBB\u203c\ufe0f",
+   "league": "nba",
+   "channel": "Orlando Magic",
+   "published": "2026-12-27T01:46:43+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ag25u5ZI6v4",
+   "title": "Grits-YUCKY GOAL \ud83e\udd22",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-27T01:39:40+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "AoAB_DCgqEs",
+   "title": "Cooper Flagg Rises Above The Traffic \ud83d\udd25",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-27T01:37:59+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "tBNhe74-HEQ",
+   "title": "Kirk Cousins Touchdown & Griddy \ud83d\udd25 | \ud83d\udcfa: NFL Network",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-27T01:27:27+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "ZcsIB6eLQfw",
    "title": "You\u2019ve heard of elf on the shelf. Now, get ready for Grits with the mitts. #shorts #arsenygritsyuk",
@@ -25,6 +151,24 @@
    "league": "nhl",
    "channel": "Florida Panthers",
    "published": "2026-12-27T01:17:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "e7nDkMwGITQ",
+   "title": "Walk Off the Floor After Tonight's Dub in Utah",
+   "league": "nba",
+   "channel": "Indiana Pacers",
+   "published": "2026-12-27T01:16:52+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "brDgBSON430",
+   "title": "Saturday Night Under The Lights at U.S. Bank Stadium\u2728",
+   "league": "nfl",
+   "channel": "Minnesota Vikings",
+   "published": "2026-12-27T01:16:16+00:00",
    "short": true,
    "us_ok": true
   },
@@ -10656,159 +10800,9 @@
    "published": "2026-12-23T16:00:14+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "-2nh-nMjsl4",
-   "title": "When Do You Open Christmas Presents? \ud83c\udf81",
-   "league": "nfl",
-   "channel": "Minnesota Vikings",
-   "published": "2026-12-23T16:00:12+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "eXEXdMvgjG4",
-   "title": "Jahmyr Gibbs' secret sauce revealed \ud83c\udf6c",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-23T16:00:09+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "hpQn3x1xXIY",
-   "title": "Winning the important plays \ud83d\udcaa #patriots #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-23T16:00:06+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "_oOModkWSp4",
-   "title": "CM Punk and Sami Zayn trade finishers - who did it better?",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-23T16:00:03+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "5W8KzIDpoXY",
-   "title": "Who had the best list? \ud83e\udd14",
-   "league": "nfl",
-   "channel": "Cleveland Browns",
-   "published": "2026-12-23T16:00:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "3A9scbvpwyQ",
-   "title": "Paul George DROPPED Isaiah Joe \ud83e\udd2f #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-23T15:49:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "R8A9aFRQMSg",
-   "title": "The Hawks\u2019 Specter Edition jersey honors a franchise with a history of doing exactly that",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-23T15:45:30+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "vXpLbSopAb8",
-   "title": "ATHLETES\ud83d\udcaa",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-23T15:44:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "vK12epJp_3U",
-   "title": "Tis the season for pranks",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-23T15:41:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Rtco_QiEyiI",
-   "title": "Dylan\u2019s jersey will now live forever through the history of Don Bosco \ud83e\ude89 #spurs #nba #dylanharper",
-   "league": "nba",
-   "channel": "San Antonio Spurs",
-   "published": "2026-12-23T15:40:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "PVCPt6FHXHc",
-   "title": "How far can Denver go? \ud83e\udd28",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-23T15:31:33+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "N_A5a2bt1wQ",
-   "title": "This did NOT turn how Michin expected",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-23T15:30:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "oufo8gCNaJ0",
-   "title": "These games just mean more #nfl #rivalry #nfcnorth",
-   "league": "nfl",
-   "channel": "Chicago Bears",
-   "published": "2026-12-23T15:29:42+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ub2hGelH0oQ",
-   "title": "No we don't",
-   "league": "nfl",
-   "channel": "Green Bay Packers",
-   "published": "2026-12-23T15:24:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "k-RotVnCKe0",
-   "title": "\ud83e\udd14 Can Don go 82-0? Sheely\u2019s Furniture | #LetEmKnow #Cavs #DonovanMitchell #NBA #Shorts",
-   "league": "nba",
-   "channel": "Cleveland Cavaliers",
-   "published": "2026-12-23T15:19:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "DecqDgV9px4",
-   "title": "Shoutout Coach Perry. \ud83e\udd1d #coach #shoutout",
-   "league": "nfl",
-   "channel": "Indianapolis Colts",
-   "published": "2026-12-23T15:13:57+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "_aYr4IcVKfA",
-  "_c67wiSfrK8",
-  "_cX6nz_5cNo",
-  "_dEDh5hd_Mg",
-  "_dkDGnwjROg",
-  "_eR94PDsNQE",
   "_e_NFKmZwfU",
   "_eubHsLEyvg",
   "_fVzwB5smAs",
@@ -11469,6 +11463,7 @@
   "hpUBCqj_Oyc",
   "hpuBq8z41mc",
   "htNt7muRUWc",
+  "hvLeekOh5Uk",
   "hwx-jKwxe9A",
   "hx_KOwjEy78",
   "hyTDtzEZE6I",
@@ -11875,6 +11870,7 @@
   "nQhIGE3FtRU",
   "nR-51ptAqKw",
   "nS9mWsK1b8E",
+  "nTSO5zp2Gc8",
   "nTlYL49Rd7k",
   "nUW0SEmg8ZA",
   "nUWma9tNaWc",
@@ -12271,6 +12267,7 @@
   "stFormNY6MI",
   "stda6gdoPas",
   "sun3Gp9f9t0",
+  "sv_YaAAkaTc",
   "swTHx5PFAdc",
   "swuqokC3rlc",
   "sxyB30FWvt0",
@@ -12408,6 +12405,7 @@
   "ug24zZMDFoI",
   "ugDm15NiFzA",
   "ugGuXeBqHL0",
+  "uhY20GJRkw0",
   "uiXshH28jnk",
   "uiewn5XxeZA",
   "ujLyBG95hng",
@@ -12522,6 +12520,7 @@
   "wG5H81tyhck",
   "wGtFjSbf1S4",
   "wIPYNckd3Sk",
+  "wJ999J6-i0o",
   "wKqlqXAsLEY",
   "wLHy-48UYLM",
   "wM0bblGmIOc",
@@ -12706,6 +12705,7 @@
   "yhtpbE_39yk",
   "yi1SBCTZllA",
   "yiL9gH0QRWU",
+  "yizfTTLTcyo",
   "yj2DQTI0Ns8",
   "ykz1fNcbjkE",
   "ylVoH0PZ9m4",
