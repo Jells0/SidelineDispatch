@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-27T15:18:32+00:00",
+ "updated": "2026-12-27T15:52:00+00:00",
  "items": [
+  {
+   "id": "Wx4QrdyUeNw",
+   "title": "18 in the building\u203c\ufe0f",
+   "league": "nfl",
+   "channel": "Pittsburgh Steelers",
+   "published": "2026-12-27T15:37:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "NB63kHlbtsQ",
+   "title": "game time \ud83e\uddf3",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
+   "published": "2026-12-27T15:34:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "d0pzWhk6Tzk",
+   "title": "Denzel Ward has arrived in style \ud83d\ude0e",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
+   "published": "2026-12-27T15:32:48+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "nUkaV4utjao",
+   "title": "5\ufe0f\u20e3 in the house!",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
+   "published": "2026-12-27T15:31:51+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "01-yZS-UmG4",
+   "title": "El Jefe has arrived \ud83d\ude24",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
+   "published": "2026-12-27T15:30:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "UnbCquhzEGs",
+   "title": "He deserves the world \ud83e\udd7a #tennesseetitans #titans #tinymic #nfl #christmas",
+   "league": "nfl",
+   "channel": "Tennessee Titans",
+   "published": "2026-12-27T15:30:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "daaWJ6kGqcw",
+   "title": "MERRY DUBMAS \ud83c\udf81 #nfl #football #commanders #raisehail",
+   "league": "nfl",
+   "channel": "Washington Commanders",
+   "published": "2026-12-27T15:30:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "5uW6kaejl4M",
+   "title": "D. Jack saves Christmas \ud83c\udf84 #chicagobears #nfl #highlights",
+   "league": "nfl",
+   "channel": "Chicago Bears",
+   "published": "2026-12-27T15:21:52+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "HbKoJ_ZDOyM",
+   "title": "The Gumbo Cup Champion Will Be Crowned at Halftime #saints #cardinals #nfl #shorts",
+   "league": "nfl",
+   "channel": "New Orleans Saints",
+   "published": "2026-12-27T15:16:15+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "gK7ztwjKR6Y",
    "title": "Tommy\u2019s back in the Meadowlands \ud83d\ude42\u200d\u2195\ufe0f #patriots #nfl #shorts",
    "league": "nfl",
    "channel": "New England Patriots",
    "published": "2026-12-27T15:07:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "bvQmhqonIvs",
+   "title": "Home for the holidays \ud83c\udfe0",
+   "league": "nfl",
+   "channel": "Pittsburgh Steelers",
+   "published": "2026-12-27T15:07:03+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ljZLW4DJhTg",
+   "title": "...I've made a huge mistake \ud83e\udd23",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-27T15:00:31+00:00",
    "short": true,
    "us_ok": true
   },
@@ -4962,7 +5061,7 @@
   },
   {
    "id": "-JpI6cQR-dU",
-   "title": "JT is the best player in the league right \ud83d\udde3\ufe0f #celtics #nba #shorts",
+   "title": "JT is the best player in the league \ud83d\udde3\ufe0f #celtics #nba #shorts",
    "league": "nba",
    "channel": "Boston Celtics",
    "published": "2026-12-25T21:32:29+00:00",
@@ -8354,19 +8453,19 @@
    "us_ok": true
   },
   {
-   "id": "xNR3WcHPQnk",
-   "title": "a classic Browns v. Ravens flashback \ud83d\udcfa",
-   "league": "nfl",
-   "channel": "Cleveland Browns",
+   "id": "IOkFprWNAJ4",
+   "title": "Tim St\u00fctzle Chose Between Going Pro in Soccer and Hockey",
+   "league": "nhl",
+   "channel": "Ottawa Senators",
    "published": "2026-12-24T14:00:02+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "IOkFprWNAJ4",
-   "title": "Tim St\u00fctzle Chose Between Going Pro in Soccer and Hockey",
-   "league": "nhl",
-   "channel": "Ottawa Senators",
+   "id": "xNR3WcHPQnk",
+   "title": "a classic Browns v. Ravens flashback \ud83d\udcfa",
+   "league": "nfl",
+   "channel": "Cleveland Browns",
    "published": "2026-12-24T14:00:02+00:00",
    "short": true,
    "us_ok": true
@@ -10699,105 +10798,6 @@
    "league": "nfl",
    "channel": "New York Giants",
    "published": "2026-12-23T20:30:08+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "wQgbN9zjf-M",
-   "title": "bros since day 1 \ud83c\uddeb\ud83c\uddf7 #nyknicks #nba",
-   "league": "nba",
-   "channel": "New York Knicks",
-   "published": "2026-12-23T20:29:44+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "wJRbAOIo1BQ",
-   "title": "WORLD BASKETBALL DAY CLINIC \ud83e\udef6",
-   "league": "nba",
-   "channel": "Orlando Magic",
-   "published": "2026-12-23T20:24:30+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Get6N3cTRzE",
-   "title": "We're Good We're Good \ud83d\udc08\u200d\u2b1b",
-   "league": "nfl",
-   "channel": "Carolina Panthers",
-   "published": "2026-12-23T20:17:33+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "T_TwaSui14k",
-   "title": "Bryce Gave Him a Fair Warning \ud83d\ude2d",
-   "league": "nfl",
-   "channel": "Carolina Panthers",
-   "published": "2026-12-23T20:16:48+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "GqBJ1VH_Yiw",
-   "title": "Built for this matchup.",
-   "league": "nfl",
-   "channel": "Seattle Seahawks",
-   "published": "2026-12-23T20:10:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "397h9GivwUE",
-   "title": "Bake accordingly \ud83d\udc68\u200d\ud83c\udf73 #cookies #nfl #chicagobears",
-   "league": "nfl",
-   "channel": "Chicago Bears",
-   "published": "2026-12-23T20:08:54+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "NSPnzlVE9BE",
-   "title": "Run, Fernando, Run! (via CBS) #nfl #football #fernandomendoza #lasvegasraiders #raiders",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-23T20:08:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "rLbjiVddROY",
-   "title": "\u2019Tis the season for stocking stuffers and steals \ud83d\ude0f #lakers",
-   "league": "nba",
-   "channel": "Los Angeles Lakers",
-   "published": "2026-12-23T20:00:38+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ZvLCteT9jvw",
-   "title": "why are we cutting the Grinch \ud83d\ude05 #Spurs #NBA #grinch",
-   "league": "nba",
-   "channel": "San Antonio Spurs",
-   "published": "2026-12-23T20:00:37+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7mZ9NQl0JJo",
-   "title": "looks like they got a stop \ud83d\ude02",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-23T20:00:36+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "YVAN50Dfz00",
-   "title": "Or is your MVP missing from this list? #nfl #football #brockpurdy #joshallen #jahmyrgibbs #jsn",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-23T20:00:34+00:00",
    "short": true,
    "us_ok": true
   }
