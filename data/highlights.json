@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-28T03:34:47+00:00",
+ "updated": "2026-12-28T04:46:55+00:00",
  "items": [
+  {
+   "id": "tx717Qgkt64",
+   "title": "Gooooood vibrations \ud83d\udd7a #nba #basketball #denvernuggets #nbahighlights",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T04:22:29+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "uFscTu6VV8I",
+   "title": "Stayin' active #nba #basketball #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T04:18:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "CbSFCLtGeLc",
+   "title": "that celly tough \ud83d\udd25",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-28T04:17:56+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "j-yjZO9mRlw",
+   "title": "rookie making an impact \ud83d\udca5",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-28T04:14:15+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "4Y-QKMPW228",
+   "title": "New identity unlocked \ud83d\udd13#DigDeep | @ticketmaster #nba #basketball #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T04:09:21+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KMrc_VmHXG4",
+   "title": "Government mandated Marvin dunk #nba #basketball #nbahighlights #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T03:23:00+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "3lDTR9rVmyY",
+   "title": "and that\u2019s seven from 50+ yards \ud83d\udcaa",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-28T03:18:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "mRmVsW7TsZs",
    "title": "Aaron Gordon goes showtime on the break",
@@ -34,6 +97,15 @@
    "league": "nba",
    "channel": "Memphis Grizzlies",
    "published": "2026-12-28T03:07:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "eaAfYtndHTg",
+   "title": "No one can save you \ud83d\ude16 #nba #basketball #denvernuggets #nbahighlights #nikolajokic",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T03:01:18+00:00",
    "short": true,
    "us_ok": true
   },
@@ -137,6 +209,15 @@
    "us_ok": true
   },
   {
+   "id": "UnBAdp_N-4g",
+   "title": "dub \ud83d\udc1d #win #charlottehornets #hivementality",
+   "league": "nba",
+   "channel": "Charlotte Hornets",
+   "published": "2026-12-28T02:32:46+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "lkLriEubfR0",
    "title": "HOW 'BOUT THOSE \u2049\ufe0f",
    "league": "nfl",
@@ -200,6 +281,15 @@
    "us_ok": true
   },
   {
+   "id": "cbrLp7W9li0",
+   "title": "Brandon Miller Stays Hot in Win vs. Heat | 12/27/2026 #nba #hornets #highlights",
+   "league": "nba",
+   "channel": "Charlotte Hornets",
+   "published": "2026-12-28T02:17:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "3wLMIdemjSE",
    "title": "Carter Bryant took off for this poster! \ud83d\udd25",
    "league": "nba",
@@ -223,6 +313,15 @@
    "league": "nba",
    "channel": "NBA on ESPN",
    "published": "2026-12-28T02:10:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "D6TzC2Rzs-I",
+   "title": "Never gets old #nba #basketball #nbahighlights #denvernuggets #nikolajokic",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-28T02:09:39+00:00",
    "short": true,
    "us_ok": true
   },
@@ -295,6 +394,15 @@
    "league": "nfl",
    "channel": "NFL",
    "published": "2026-12-28T02:04:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "WbEOchs53TE",
+   "title": "miller unreal circus shot \ud83c\udfaa\ud83d\ude2e\u200d\ud83d\udca8 #charlottehornets #nba #brandonmiller",
+   "league": "nba",
+   "channel": "Charlotte Hornets",
+   "published": "2026-12-28T02:01:02+00:00",
    "short": true,
    "us_ok": true
   },
@@ -1568,19 +1676,19 @@
    "us_ok": true
   },
   {
-   "id": "YnsMOKGAxXM",
-   "title": "Mikal Bridges got the shot to go down from behind the backboard \ud83d\ude31",
-   "league": "nba",
-   "channel": "NBA",
+   "id": "7hvYxF2sOoo",
+   "title": "Following the loss, DK Metcalf responds to how the Steelers can fix their offensive struggles #NFL",
+   "league": "nfl",
+   "channel": "NFL on FOX",
    "published": "2026-12-27T23:28:39+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "7hvYxF2sOoo",
-   "title": "Following the loss, DK Metcalf responds to how the Steelers can fix their offensive struggles #NFL",
-   "league": "nfl",
-   "channel": "NFL on FOX",
+   "id": "YnsMOKGAxXM",
+   "title": "Mikal Bridges got the shot to go down from behind the backboard \ud83d\ude31",
+   "league": "nba",
+   "channel": "NBA",
    "published": "2026-12-27T23:28:39+00:00",
    "short": true,
    "us_ok": true
@@ -10692,121 +10800,9 @@
    "published": "2026-12-25T02:00:28+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "-2OLz3WRqHY",
-   "title": "Steph Curry Gives the Christmas Gift of BUCKETS | #shorts",
-   "league": "nba",
-   "channel": "Golden State Warriors",
-   "published": "2026-12-25T02:00:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "BLV8CbpYlek",
-   "title": "they all wanted to be the star \ud83d\ude2d #nfl #commanders #football #shorts #raisehail",
-   "league": "nfl",
-   "channel": "Washington Commanders",
-   "published": "2026-12-25T02:00:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "jyYjSLAZzt4",
-   "title": "A Purple & Gold Christmas \ud83d\udc9c #NBAXmas #Lakers",
-   "league": "nba",
-   "channel": "Los Angeles Lakers",
-   "published": "2026-12-25T01:58:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kpndI1fODRc",
-   "title": "the look \ud83d\ude02",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-25T01:54:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "8ADn9Tqb4iI",
-   "title": "a perfect throw and catch \ud83e\udd1d",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-25T01:53:32+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "u6VYksHHoTM",
-   "title": "\u2018twas the night before Christmas at Target Center\u2026",
-   "league": "nba",
-   "channel": "Minnesota Timberwolves",
-   "published": "2026-12-25T01:52:06+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "9U1iCC1pEuA",
-   "title": "Stroud and Foster deliver \ud83c\udf81",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T01:39:00+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "tO1Nfy6UnHc",
-   "title": "\ud83d\udea8 Karl-Anthony Towns and the Knicks agree to a four-year, $220 million extension",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-25T01:31:16+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kxlUv32yHkU",
-   "title": "Seize all four quarters",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T01:08:00+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "k65GPSbW4OM",
-   "title": "7\ufe0f\u20e3",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T01:06:19+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "uB9ELKi2vYI",
-   "title": "How the Grinch stole\u2026 the lighthouse? \ud83c\udf84 #patriots #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-25T01:00:18+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "pH8m36Z7vYk",
-   "title": "Coach Fraley had the O-Line ready to roar \ud83d\udd25",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-25T01:00:16+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "bPMwDBvogcg",
-  "bPWU4fb9B60",
-  "bPaMLH_mQNU",
-  "bPbmQW6-nbI",
   "bRsitlHEwEE",
   "bSfCViyyXtQ",
   "bTVwIayrG-w",
@@ -10859,6 +10855,7 @@
   "bzmSPrxqZDk",
   "c2CHa33NIFA",
   "c3ZTkL1XTfw",
+  "c4IxzhTj-Ho",
   "c4ptppGrCpo",
   "c5P_HonocXA",
   "c5YGFTbqRBw",
@@ -11356,6 +11353,7 @@
   "hmCDqptUBbc",
   "hmQokfkx8Sc",
   "hnPCnT93foI",
+  "ho7P1UOvl8E",
   "ho7viRWhbLQ",
   "hoWFvDiLrZQ",
   "hpUBCqj_Oyc",
@@ -11587,6 +11585,7 @@
   "kW70mOGlCT0",
   "kWFHefzzrs4",
   "k_2MuADfG3o",
+  "k_Aa-e21CGU",
   "k_x2DSdjuKg",
   "kaRdTPwygsM",
   "kdYiVkiopCQ",
@@ -12121,6 +12120,7 @@
   "rWhKjcucAZ4",
   "rX6nCQJ631A",
   "rYpImGRn7sg",
+  "rZGUMEPmejA",
   "rZLwgPO0q_g",
   "rZU2ngx-Ll4",
   "rZpKslcuZUI",
