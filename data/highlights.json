@@ -1,12 +1,102 @@
 {
- "updated": "2026-12-28T02:44:56+00:00",
+ "updated": "2026-12-28T03:34:47+00:00",
  "items": [
+  {
+   "id": "mRmVsW7TsZs",
+   "title": "Aaron Gordon goes showtime on the break",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-28T03:18:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "G__anr12ngg",
+   "title": "Return of the MATT! \ud83d\udcaa",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-28T03:15:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "XJLCGTF4Mpc",
+   "title": "George Pickens cannot be serious with this catch \ud83d\ude33",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-28T03:09:46+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "26baqowR538",
+   "title": "just throw it up to the big man \ud83d\ude24",
+   "league": "nba",
+   "channel": "Memphis Grizzlies",
+   "published": "2026-12-28T03:07:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "qe2vxgypTxA",
+   "title": "BolDEUX! \u270c\ufe0f",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-28T02:59:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "XoUbZRAEe0M",
+   "title": "ON HIS HEAD \ud83d\ude24 | \ud83d\udcfa: #JAXvsDAL on NBC\ud83d\udcf2: Stream on NFL+ | #DallasCowboys #shorts #GeorgePickens",
+   "league": "nfl",
+   "channel": "Dallas Cowboys",
+   "published": "2026-12-28T02:57:57+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "8-5lxX3rPHo",
+   "title": "clutch connection \ud83c\udfaf",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2026-12-28T02:56:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "XG54lSxgwIk",
+   "title": "Looks like a video game \ud83d\ude31",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-28T02:50:58+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "4N6xQbeuvGg",
+   "title": "Tyrese Maxey Scores 17 POINTS in Q1 \ud83d\udd25 #shorts",
+   "league": "nba",
+   "channel": "Philadelphia 76ers",
+   "published": "2026-12-28T02:46:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "LJHoYufRC6E",
    "title": "Money Melo \ud83d\udcb5",
    "league": "nba",
    "channel": "Minnesota Timberwolves",
    "published": "2026-12-28T02:40:34+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "u3umfk0YRFc",
+   "title": "Steph Curry drains the deep three \ud83d\udca7",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2026-12-28T02:38:55+00:00",
    "short": true,
    "us_ok": true
   },
@@ -38,11 +128,29 @@
    "us_ok": true
   },
   {
+   "id": "aJMpO5VsmQc",
+   "title": "GP TD \ud83d\udca5 | \ud83d\udcfa: #JAXvsDAL on NBC\ud83d\udcf2: Stream on NFL+ | #DallasCowboys #NFL #shorts",
+   "league": "nfl",
+   "channel": "Dallas Cowboys",
+   "published": "2026-12-28T02:34:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "lkLriEubfR0",
    "title": "HOW 'BOUT THOSE \u2049\ufe0f",
    "league": "nfl",
    "channel": "Kansas City Chiefs",
    "published": "2026-12-28T02:31:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "VfGpP_ZUYVM",
+   "title": "BIG MAPLE \ud83d\ude33",
+   "league": "nba",
+   "channel": "Memphis Grizzlies",
+   "published": "2026-12-28T02:31:08+00:00",
    "short": true,
    "us_ok": true
   },
@@ -83,6 +191,15 @@
    "us_ok": true
   },
   {
+   "id": "Hd3ywKxAc9g",
+   "title": "Steph and Kuminga caught up before the game \ud83d\ude4c",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-28T02:18:17+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "3wLMIdemjSE",
    "title": "Carter Bryant took off for this poster! \ud83d\udd25",
    "league": "nba",
@@ -101,6 +218,15 @@
    "us_ok": true
   },
   {
+   "id": "nkGXTm-SzAA",
+   "title": "What a shot \ud83d\udd25",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-28T02:10:18+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "iCL-g3tZlfU",
    "title": "Steph showing Kuminga love in his return to Chase Center \ud83e\udd1d",
    "league": "nba",
@@ -110,11 +236,29 @@
    "us_ok": true
   },
   {
+   "id": "Js0DWvALyQo",
+   "title": "Elite jersey matchup \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-28T02:06:39+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "VZw_ClchizE",
    "title": "Jalen Slawson Met Him at the Rim \ud83d\ude24",
    "league": "nba",
    "channel": "Indiana Pacers",
    "published": "2026-12-28T02:06:17+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wu8phYtKzAs",
+   "title": "Darius Acuff Jr. put up 37 PTS in the Kings' loss",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2026-12-28T02:05:13+00:00",
    "short": true,
    "us_ok": true
   },
@@ -187,6 +331,15 @@
    "league": "nba",
    "channel": "Minnesota Timberwolves",
    "published": "2026-12-28T01:54:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "aaX_frRBlkg",
+   "title": "Why is it when something happens its always you three... \ud83e\udd14\ud83d\udea8\ud83e\udd23",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2026-12-28T01:53:39+00:00",
    "short": true,
    "us_ok": true
   },
@@ -965,19 +1118,19 @@
    "us_ok": true
   },
   {
-   "id": "AOZqgON08EI",
-   "title": "Alex \ud83d\ude45\u200d\u2642\ufe0f \u27a1\ufe0f Will \ud83e\udea3",
+   "id": "7oKFUlefJHU",
+   "title": "The announcer after OKC beat the Rockets with no SGA and only 9 players \ud83d\ude2f",
    "league": "nba",
-   "channel": "Washington Wizards",
+   "channel": "NBA on ESPN",
    "published": "2026-12-28T00:04:27+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "7oKFUlefJHU",
-   "title": "The announcer after OKC beat the Rockets with no SGA and only 9 players \ud83d\ude2f",
+   "id": "AOZqgON08EI",
+   "title": "Alex \ud83d\ude45\u200d\u2642\ufe0f \u27a1\ufe0f Will \ud83e\udea3",
    "league": "nba",
-   "channel": "NBA on ESPN",
+   "channel": "Washington Wizards",
    "published": "2026-12-28T00:04:27+00:00",
    "short": true,
    "us_ok": true
@@ -10647,170 +10800,9 @@
    "published": "2026-12-25T01:00:16+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "yFMoHoOfjeM",
-   "title": "Adding to Santa's list \ud83d\udcdd #DigDeep | @childrenscolo #nba #basketball #denvernuggets",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-25T00:50:21+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "YmsU-zJHTAQ",
-   "title": "Cooooooley #nfl #football #commanders #raisehail",
-   "league": "nfl",
-   "channel": "Washington Commanders",
-   "published": "2026-12-25T00:44:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "gYadyShfeZU",
-   "title": "One of our favorite Christmas movies \ud83d\udcfa #nba #basketball #denvernuggets #christmas #nikolajokic",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-25T00:29:03+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "yp1GFEHk5wQ",
-   "title": "New uni combo unlocked \ud83d\udd13",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T00:29:02+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "eLmV5hYkYjk",
-   "title": "51 is here \ud83d\ude24",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T00:15:25+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "8bLgQOXV008",
-   "title": "Fauxyard \u2728",
-   "league": "nfl",
-   "channel": "Las Vegas Raiders",
-   "published": "2026-12-25T00:15:18+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "8pNroAUmUIA",
-   "title": "Tonight\u2019s work \ud83d\udcbc",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-25T00:15:00+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "NOgDugyP0H4",
-   "title": "\u2019Twas the NIGHT-NIGHT before Christmas \ud83d\ude34\ud83c\udf85",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-25T00:10:03+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "9diadgJg65E",
-   "title": "a swing & a Christ-miss \ud83d\ude05 #nfl #arizonacardinals #fail #prank",
-   "league": "nfl",
-   "channel": "Arizona Cardinals",
-   "published": "2026-12-25T00:06:23+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "p0q8bnzuplU",
-   "title": "Even the elves are ready for Christmas Day football.",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-25T00:00:20+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "b7oa_gZgpqg",
-   "title": "Happy Holidays, Oil Country - We Celebrate You!",
-   "league": "nhl",
-   "channel": "Edmonton Oilers",
-   "published": "2026-12-25T00:00:03+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "xEyrMRmzPkI",
-   "title": "THERE HE GO \ud83d\udd7a",
-   "league": "nfl",
-   "channel": "Los Angeles Chargers",
-   "published": "2026-12-24T23:55:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "aO5IjkvCeNk",
-   "title": "All things Dante Fowler Jr. Presented by Uncrustables.",
-   "league": "nfl",
-   "channel": "Seattle Seahawks",
-   "published": "2026-12-24T23:55:15+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "buJQhi8L7y8",
-   "title": "Catching up with an old friend \ud83e\udd1d",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-24T23:53:10+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "RJTeSh2ct4Y",
-   "title": "Santa Hall came through \ud83c\udf81",
-   "league": "nfl",
-   "channel": "Seattle Seahawks",
-   "published": "2026-12-24T23:52:48+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "e6gYuBliKjA",
-   "title": "\u201cWe\u2019re done taking punches\u201d \ud83d\ude24\ud83d\udc4a #patriots #nfl #shorts",
-   "league": "nfl",
-   "channel": "New England Patriots",
-   "published": "2026-12-24T23:30:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "qAbvniJf8fY",
-   "title": "QB1 is ready for TNF on Christmas Eve \ud83c\udf84",
-   "league": "nfl",
-   "channel": "Houston Texans",
-   "published": "2026-12-24T23:16:17+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "bHn7tDEpYPk",
-  "bIEgkaN1BBc",
-  "bIH2SwDdHLM",
-  "bIIPAWJ3eAI",
-  "bK-Ap2wbhCc",
-  "bM4ksvRvCOE",
-  "bNEViO6TUDI",
-  "bO7pcjYxLak",
   "bPMwDBvogcg",
   "bPWU4fb9B60",
   "bPaMLH_mQNU",
@@ -11392,6 +11384,7 @@
   "iEqVz-Y5hPQ",
   "iFaM_suacOs",
   "iHGUr46ZlN0",
+  "iIjZcjD2u6A",
   "iIjyxrtYT00",
   "iJIGRnFjlJ4",
   "iJJjHQxxckY",
@@ -11567,6 +11560,7 @@
   "kANNK9WM9iM",
   "kAj6Wib0WjQ",
   "kBCj3VpyUMo",
+  "kBX2GHwIBg0",
   "kBzVd7HYp9s",
   "kC6eMiSSi9E",
   "kCHx8FXhK70",
@@ -11794,6 +11788,7 @@
   "nEBVrYcjRmw",
   "nEZfAv0c19s",
   "nFu9HRBxjac",
+  "nGOukDmpPMQ",
   "nK9-hQm-ig4",
   "nKG_c7xm7Cc",
   "nKgyNVJcGto",
@@ -11946,6 +11941,7 @@
   "pJkj47rXAGY",
   "pK1x94H5xkw",
   "pLse9VCTwC0",
+  "pLvzSeyr9MM",
   "pO9GfSk-Log",
   "pOAPc97B0jE",
   "pQo93SbI5Gc",
@@ -12334,6 +12330,7 @@
   "u6Ib83kDawA",
   "uAC72mqTt40",
   "uD0AYzyzCRs",
+  "uDRDXtNqVoA",
   "uDxcX_kAaMU",
   "uE4capwm-6s",
   "uE8h7ByExsI",
@@ -12377,6 +12374,7 @@
   "uiXshH28jnk",
   "uiewn5XxeZA",
   "ujLyBG95hng",
+  "ujjnSQjIgco",
   "ukvltws2E7M",
   "ulUyyy6eXck",
   "ulv74xa2pIA",
@@ -12454,6 +12452,7 @@
   "vihxwCltYJ0",
   "vkRFy0rCkUI",
   "vkxPTEsMr3s",
+  "vlEM8QWch7Y",
   "vlKRJ4bTMM4",
   "vlP29Ma6Ba4",
   "vlxG7D01St8",
@@ -12623,6 +12622,7 @@
   "xskMy4nnUds",
   "xsq_EP9alOU",
   "xt0XiESBFZM",
+  "xtJ2oTbrYrg",
   "xtcfspKt4mQ",
   "xtlmr6cwewM",
   "xtxP6HtE0pI",
