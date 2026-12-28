@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-28T10:35:07+00:00",
+ "updated": "2026-12-28T11:22:41+00:00",
  "items": [
+  {
+   "id": "9VbUl99tUEY",
+   "title": "Franck Rib\u00e9ry was a scary player! \ud83d\ude28",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-28T11:00:01+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "fzzG_sAw-XY",
    "title": "The Cowboys continue to reach new lows \ud83d\ude2c #scoreboard",
@@ -10791,19 +10800,9 @@
    "published": "2026-12-25T16:09:42+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "uTUyUpV0VSU",
-   "title": "Santamin came to town | #lions #christmas",
-   "league": "nfl",
-   "channel": "Detroit Lions",
-   "published": "2026-12-25T16:04:30+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "c7hNG3kjfdQ",
   "c7kPW1Sp0VQ",
   "c7r6keZKC-0",
   "c8VEL-DRZt8",
@@ -11203,6 +11202,7 @@
   "gZBd1X5e_DA",
   "g_JUAPzQQkU",
   "g_RgKZ56acs",
+  "gaWieE4QDBE",
   "gaxJdrmxgbQ",
   "gdL6cgS_qBk",
   "gdfdypI9Utc",
