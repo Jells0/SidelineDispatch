@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:58:03+00:00",
+ "updated": "2026-12-29T08:50:01+00:00",
  "items": [
   {
    "id": "f0QcpdWrVpk",
@@ -20,11 +20,47 @@
    "us_ok": true
   },
   {
+   "id": "gIILFDkJU3s",
+   "title": "Who do you have winning the NFC East? \ud83e\udd14 #scoreboard",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-29T06:37:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "aNB9nyJftmc",
+   "title": "2 POINTS!!!! #lakings #hockey",
+   "league": "nhl",
+   "channel": "LA Kings",
+   "published": "2026-12-29T06:35:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "YWBP6TGnZz4",
+   "title": "In Rudy we trust \ud83e\udee1",
+   "league": "nba",
+   "channel": "Minnesota Timberwolves",
+   "published": "2026-12-29T06:32:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "OnxJbF9IUAM",
    "title": "Timberwolves bench erupts as Gobert nearly hits his first career three \ud83d\ude02",
    "league": "nba",
    "channel": "NBA",
    "published": "2026-12-29T06:17:16+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "CSho_PWugjM",
+   "title": "Rudy from Minnesota \ud83c\udfaf",
+   "league": "nba",
+   "channel": "Minnesota Timberwolves",
+   "published": "2026-12-29T06:03:48+00:00",
    "short": true,
    "us_ok": true
   },
@@ -38,6 +74,24 @@
    "us_ok": true
   },
   {
+   "id": "rDh4ye26hcg",
+   "title": "RUUUUDDDDYYYY",
+   "league": "nba",
+   "channel": "Minnesota Timberwolves",
+   "published": "2026-12-29T05:58:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "tPLDwStZFpI",
+   "title": "Broome coming to sweep \ud83e\uddf9",
+   "league": "nba",
+   "channel": "Minnesota Timberwolves",
+   "published": "2026-12-29T05:56:25+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "NuZmqBscW0E",
    "title": "Top plays from MNF #nfl #football #giants #newyorkgiants #highlights #gameday",
    "league": "nfl",
@@ -47,11 +101,29 @@
    "us_ok": true
   },
   {
+   "id": "K6YZ3Y4e00c",
+   "title": "Best sound in the game. (Swish) \ud83d\udca6",
+   "league": "nba",
+   "channel": "Minnesota Timberwolves",
+   "published": "2026-12-29T05:45:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "QRwnzHdTS3c",
    "title": "Nikola Joki\u0107 goes off the glass for the put back!",
    "league": "nba",
    "channel": "NBA",
    "published": "2026-12-29T05:42:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "euh8j-rZGUE",
+   "title": "Not done yet #nba #basketball #denvernuggets #nbahighlights #nikolajokic",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-29T05:25:30+00:00",
    "short": true,
    "us_ok": true
   },
@@ -83,6 +155,42 @@
    "us_ok": true
   },
   {
+   "id": "TjQq_jnIqkU",
+   "title": "Damn \ud83d\udc94",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-29T05:10:10+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ZahYZNzOu6U",
+   "title": "Did Gibbs save your fantasy season?",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-29T05:09:40+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "F_Ew2betyiU",
+   "title": "Just how we Drew it up!",
+   "league": "nhl",
+   "channel": "LA Kings",
+   "published": "2026-12-29T05:08:53+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KWDLG-KVR2o",
+   "title": "So sweet, so juicy \ud83e\udd0c #lakings #hockey",
+   "league": "nhl",
+   "channel": "LA Kings",
+   "published": "2026-12-29T05:08:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "hoY3jdojv70",
    "title": "Top 5 Plays of Week 16!",
    "league": "nfl",
@@ -97,6 +205,15 @@
    "league": "nfl",
    "channel": "NFL on FOX",
    "published": "2026-12-29T04:47:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "TUegKtglF4k",
+   "title": "Gibbs' two TDs power Detroit to the W on MNF \ud83d\ude24",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-29T04:42:14+00:00",
    "short": true,
    "us_ok": true
   },
@@ -128,6 +245,24 @@
    "us_ok": true
   },
   {
+   "id": "CqdL1pg4cck",
+   "title": "Postgame after a CELTICS WIN!!!",
+   "league": "nba",
+   "channel": "Boston Celtics",
+   "published": "2026-12-29T04:15:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "fmOc7DEXiX4",
+   "title": "Devin Singletary ws unfazed \ud83d\ude02 #nfl #nflfootball",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-29T04:10:28+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "KV0uoE6OVHw",
    "title": "From half court \ud83d\udd25",
    "league": "nba",
@@ -142,6 +277,15 @@
    "league": "nba",
    "channel": "NBA on ESPN",
    "published": "2026-12-29T04:09:25+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "p9QnNnfuxdE",
+   "title": "He's from far far away #nba #basketball #denvernuggets #nbahighlights #jamalmurray",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-29T04:06:59+00:00",
    "short": true,
    "us_ok": true
   },
@@ -164,11 +308,38 @@
    "us_ok": true
   },
   {
+   "id": "EIbJdye_9fo",
+   "title": "Not giving it up \ud83d\ude24",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-29T03:58:36+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "N7BuYNm0wM0",
    "title": "Huge takeaway.",
    "league": "nfl",
    "channel": "NFL",
    "published": "2026-12-29T03:58:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "cD9-pGyzzMU",
+   "title": "Did you catch this?",
+   "league": "nfl",
+   "channel": "NFL on ESPN",
+   "published": "2026-12-29T03:58:07+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "vnFbFyyMs78",
+   "title": "Feeling bouncy early #nba #basketball #denvernuggets #nbahighlights",
+   "league": "nba",
+   "channel": "Denver Nuggets",
+   "published": "2026-12-29T03:57:59+00:00",
    "short": true,
    "us_ok": true
   },
@@ -214,6 +385,15 @@
    "league": "nhl",
    "channel": "NHL",
    "published": "2026-12-29T03:52:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "IB4aCY_ltbk",
+   "title": "Branch was transported to a local hospital for further evaluation on his back injury",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-29T03:51:01+00:00",
    "short": true,
    "us_ok": true
   },
@@ -290,6 +470,15 @@
    "us_ok": true
   },
   {
+   "id": "6EGHdDbMiAk",
+   "title": "Skattebo had something to say to Coach Harbaugh...",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-29T03:08:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "k_-DGYU6dLY",
    "title": "Ridiculous contested catch \ud83d\ude33",
    "league": "nfl",
@@ -299,11 +488,29 @@
    "us_ok": true
   },
   {
+   "id": "PRdR5Uejvvs",
+   "title": "Fullback problems.",
+   "league": "nfl",
+   "channel": "NFL on CBS",
+   "published": "2026-12-29T03:07:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "PAU_hRsfbF8",
    "title": "That\u2019s point #999 for Artemi Panarin!",
    "league": "nhl",
    "channel": "LA Kings",
    "published": "2026-12-29T03:02:01+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "xNH_-BButnI",
+   "title": "LUNDY CALLS GAME VS NASHVILLE",
+   "league": "nhl",
+   "channel": "Florida Panthers",
+   "published": "2026-12-29T02:56:45+00:00",
    "short": true,
    "us_ok": true
   },
@@ -462,7 +669,7 @@
   },
   {
    "id": "pkw-RvV8fmQ",
-   "title": "Niko Mikkola with a Goal vs. Nashville Predators",
+   "title": "Mikksy finishes crazy assist from Bennett",
    "league": "nhl",
    "channel": "Florida Panthers",
    "published": "2026-12-29T02:15:36+00:00",
@@ -543,7 +750,7 @@
   },
   {
    "id": "UW2gp3iKLig",
-   "title": "Aleksander Barkov with a Powerplay Goal vs. Nashville Predators",
+   "title": "Barkov SNIPE",
    "league": "nhl",
    "channel": "Florida Panthers",
    "published": "2026-12-29T01:53:04+00:00",
@@ -10593,235 +10800,9 @@
    "published": "2026-12-26T01:26:04+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "pz1s-OlPnlQ",
-   "title": "incredible \ud83d\udc4f",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-26T01:22:58+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "M-zNIMEmfIs",
-   "title": "Gotta have proper attire for the Christmas feast. #shorts #nfl",
-   "league": "nfl",
-   "channel": "Buffalo Bills",
-   "published": "2026-12-26T01:22:24+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7HadzKuex7E",
-   "title": "welcome to the DJ Moore simulation \ud83d\ude4c",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-26T01:21:49+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "8ehFmPli3fQ",
-   "title": "MERRY HOOPMAS \ud83d\ude01\ud83c\udf84",
-   "league": "nba",
-   "channel": "Minnesota Timberwolves",
-   "published": "2026-12-26T01:21:17+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "M398sxWblwk",
-   "title": "Kevin Owens THREW the Christmas Tree right at Sami Zayn! \ud83c\udf84",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-26T01:20:30+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "jEkmAnkr-d4",
-   "title": "LeBron James talks about how special it was to share a moment with Bronny on the court as opponents",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-26T01:18:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ocWyPXaY09Y",
-   "title": "Nine time \u23f0 #nfl #shorts #rams",
-   "league": "nfl",
-   "channel": "Los Angeles Rams",
-   "published": "2026-12-26T01:16:49+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "6JfTddFxiv0",
-   "title": "We ready. \ud83d\udcfa: @NFLonFOX",
-   "league": "nfl",
-   "channel": "Seattle Seahawks",
-   "published": "2026-12-26T01:16:43+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "AAAofOZGhv8",
-   "title": "Undisputed WWE Champion Sami Zayn wants Cody Rhodes to know SmackDown is HIS show now! \ud83d\udc40",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-26T01:15:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "KUwGp-MTqgU",
-   "title": "LeBron and Bronny dap up postgame after making NBA history",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-26T01:15:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Y6MGmrZGX5A",
-   "title": "some familiar faces \ud83e\udd29 #sixers #76ers",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-26T01:14:13+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "cWbcMx4ezyw",
-   "title": "A special message from Cody Rhodes... HAPPY HOLIDAYS! \ud83c\udf81",
-   "league": "wwe",
-   "channel": "WWE",
-   "published": "2026-12-26T01:13:24+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "2aR3v4nslNU",
-   "title": "GAMETIME \u231a\ufe0f #okcthunder #nba",
-   "league": "nba",
-   "channel": "Oklahoma City Thunder",
-   "published": "2026-12-26T01:11:27+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "I7V4K7KfVPM",
-   "title": "A score and a stop secures a Christmas day win for the Bills #NFL #buffalobills #joshallen",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-26T01:08:45+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "x6JsGnf8o7M",
-   "title": "Midnight Mode Activated \ud83c\udf11 #rams #nfl #shorts",
-   "league": "nfl",
-   "channel": "Los Angeles Rams",
-   "published": "2026-12-26T01:07:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "gNnXFLn-w7w",
-   "title": "17 is that guy \ud83d\ude2e\u200d\ud83d\udca8",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-26T01:07:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "nYngIx7Lbmc",
-   "title": "Blake Corum's Special Message to his Daughter on her first Christmas #christmas #football #holiday",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-26T01:07:04+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "MbctR1ZEP34",
-   "title": "LeBron was loving this tough Bronny layup \ud83d\udcaa",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-26T01:06:59+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "yuSPxro-o3c",
-   "title": "Cheers to a Celtics win on Christmas \ud83e\udd42 #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
-   "published": "2026-12-26T01:06:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Ujk5_rHRjYo",
-   "title": "It's been a special season for Blake Corum. #nfl #football #rams #blakecorum",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-26T01:04:41+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "1UD0dNaiGc8",
-   "title": "First Father & Son to share the court as opponents \ud83e\udee1",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-26T01:04:27+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "MecVFAO0qyU",
-   "title": "\"BE LEGENDARY\" \ud83d\udde3\ufe0f #rams #nfl #shorts",
-   "league": "nfl",
-   "channel": "Los Angeles Rams",
-   "published": "2026-12-26T01:03:06+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "WIZg7U-W1qk",
-   "title": "BILLS FORCE A TURNOVER TO WIN THE GAME \ud83c\udfc8",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-26T01:00:28+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "d3FTIvdn-pg",
-  "d46JZ2PHOB0",
-  "d4VilvYMU04",
-  "d4W8LdAsass",
-  "d4s606-e95k",
-  "d5Ws5pzodIU",
-  "d5_821emtaM",
-  "d7ZzRQZKjhA",
-  "d7lU7sWdgfM",
-  "d8DrnMwWSI0",
-  "d8bZVUwqBIo",
-  "d9kexIqZcVY",
-  "dA1IZ_sbeqU",
-  "dAbGFNus1Tk",
-  "dB6_SqAV270",
-  "dBsutAvJq_w",
-  "dC_eY6jzOkg",
-  "dD2k3w788N8",
-  "dD77PPuBKDE",
   "dDgiE_23UTQ",
   "dEUpn7QiqaI",
   "dF9hcOK2iKY",
@@ -10861,6 +10842,7 @@
   "dgjwXmGS7Rs",
   "dh1R0a9-BMo",
   "diapjX-3Cfk",
+  "djL3TU-Co4U",
   "djSsbVz22Lk",
   "djuDuMowtzA",
   "dl2pvZR9CK4",
@@ -10972,8 +10954,10 @@
   "ew8gopp1gkI",
   "ewGmkOgCgk0",
   "ewwPlr3UzW8",
+  "exBU-boxQFI",
   "exl2qvmgUoo",
   "ey4JmfrNBBw",
+  "eyDJzC4d5Y4",
   "eywMQ1brW2w",
   "ezqK5Q_ZCw0",
   "f12BXEGGBBM",
@@ -11028,6 +11012,7 @@
   "fbahHfzfGnQ",
   "fbwe2POF_LQ",
   "fcLjmWcaB9E",
+  "fcVVyvgH0Tk",
   "fcnDek1HYqY",
   "fco6grcUBHE",
   "fcqQCzqwxOo",
@@ -11309,6 +11294,7 @@
   "inLtlDLJVHM",
   "ioUY0uugHeQ",
   "ioaB5cP3fn4",
+  "iotPnxkMSlI",
   "ipBFRqN01pM",
   "ipJJ4gPz1Lg",
   "ipRnBgQnPrc",
@@ -11439,6 +11425,7 @@
   "k4ihQV8syzA",
   "k5_gHzvb0Nc",
   "k5xfjVHVvfg",
+  "k64qiGHDIGs",
   "k7A4KVOsVns",
   "k8rwJ9611eA",
   "kANNK9WM9iM",
@@ -11614,6 +11601,7 @@
   "m3Nsf5Nk298",
   "m3ORc7ZuI-Y",
   "m5WJOGi7BGs",
+  "m7Co5XPlLU0",
   "m8sEPkT14yQ",
   "m9xiif7pzVA",
   "mAEOji6J4WI",
@@ -11785,6 +11773,7 @@
   "oKtnQvqPEMU",
   "oLQ7drxQiCA",
   "oLTShvHeZFs",
+  "oMbrMB7mZHE",
   "oMlFuPqGhkw",
   "oMsf7STu7L4",
   "oNUU5iad7I4",
@@ -11835,8 +11824,10 @@
   "ouFkJM7Cc3E",
   "ouRoLesSGe4",
   "ov_ILGOY2Lc",
+  "ow7OrL-bD_4",
   "oyA13t-OG4c",
   "oyBtQ5i5H28",
+  "oypy_tENFlk",
   "ozLXtSGQJ5I",
   "ozuZkYk2zGc",
   "p-9J5zmnzII",
@@ -11941,6 +11932,7 @@
   "qDuwVlEhueM",
   "qEu7Hh6XcXo",
   "qFLTH2vhNj4",
+  "qFQyorIDEGg",
   "qGQDy8cVgbw",
   "qGTyw1taDHY",
   "qHMZI4VXrUQ",
@@ -12071,6 +12063,7 @@
   "re30w7ZOoow",
   "rg7Iw2aiB04",
   "rgHIX5XOlx8",
+  "rhOwNmmwaPU",
   "rhqSKuwglNg",
   "riwMRwGnnnI",
   "rjgTgWe2XP8",
@@ -12111,6 +12104,7 @@
   "sCr7N2fMIM4",
   "sD1AfmWukuU",
   "sE3u9EEaK2k",
+  "sEKdNfvodFs",
   "sEbBhklttdU",
   "sEgHDgWmNZk",
   "sEx1CwTsPIw",
@@ -12285,6 +12279,7 @@
   "u52eNtnamgQ",
   "u5evlwNeCqc",
   "u6Ib83kDawA",
+  "u7I3IvkgNvk",
   "uAC72mqTt40",
   "uCy0oKN3rF4",
   "uD0AYzyzCRs",
@@ -12357,6 +12352,7 @@
   "utcljE_xInY",
   "uttIwpUIfT8",
   "uu2UUj_zN_w",
+  "uv860NUgHhQ",
   "uwOSDhIGKWY",
   "uy0XXFX9tO4",
   "v-0jb560kcs",
@@ -12390,6 +12386,7 @@
   "vN_FGrkxFes",
   "vNf8Pw8cQgQ",
   "vOI0QqvNjDA",
+  "vPR4eqyvkx4",
   "vR8F9_ucaz8",
   "vRTrhY1-8jM",
   "vRX9vIsr50w",
@@ -12524,6 +12521,7 @@
   "wvjmQu6qOBU",
   "wwf2tXtI0uY",
   "wxV3fWrAx2Q",
+  "wxs4NYl3UfA",
   "wyD864u2v2M",
   "wzRA4J-6PQ4",
   "x-60PtVXA_U",
@@ -12659,6 +12657,7 @@
   "yRn8el2MAHk",
   "ySlW9H0u8_8",
   "yTu8AaJzTWY",
+  "yUbqJk_Ac4A",
   "yVV4tFtR0qM",
   "yVY2lZrBmAA",
   "yVe7-kJ5aHo",
@@ -12675,6 +12674,7 @@
   "ybyWjiW4aV0",
   "ycB8URaiDCs",
   "ycMsrNKrXg4",
+  "ycooIW3ARzw",
   "yegI9VchVFE",
   "ygW1ZQFh_50",
   "ygZxbMTpz0o",
