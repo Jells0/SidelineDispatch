@@ -1,12 +1,320 @@
 {
- "updated": "2026-12-30T11:07:45+00:00",
+ "updated": "2026-12-30T11:46:00+00:00",
  "items": [
+  {
+   "title": "PROFILE | Rennes\u2019 Esteban Lepaul \u2013 Ligue 1\u2019s most prolific striker",
+   "link": "https://sports.yahoo.com/soccer/articles/profile-rennes-esteban-lepaul-ligue-113800911.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:38:00+00:00"
+  },
+  {
+   "title": "Mackay leaves Hibs - share your throughts",
+   "link": "https://sports.yahoo.com/soccer/articles/mackay-leaves-hibs-share-throughts-113138271.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:31:38+00:00"
+  },
+  {
+   "title": "Caleb Hawkins gets his toaster, shows OSU football can still cook without Drew Mestemaker",
+   "link": "https://sports.yahoo.com/college-football/articles/caleb-hawkins-gets-toaster-shows-113125490.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:31:25+00:00"
+  },
+  {
+   "title": "Wisconsin commit named 2026 High School Defensive Player of the Year",
+   "link": "https://sports.yahoo.com/high-school-sports/articles/wisconsin-commit-named-2026-high-113035769.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:30:35+00:00"
+  },
+  {
+   "title": "Mullins puzzled after County denied late penalty",
+   "link": "https://sports.yahoo.com/college-football/articles/mullins-puzzled-county-denied-penalty-113006819.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:30:06+00:00"
+  },
+  {
+   "title": "3 Reasons the Bengals will beat the Ravens on TNF, and 3 reasons they won\u2019t",
+   "link": "https://sports.yahoo.com/nfl/articles/3-reasons-bengals-beat-ravens-113000204.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:30:00+00:00"
+  },
+  {
+   "title": "MM 12.30: Maryland football defensive back Judah Jenkins to enter the transfer portal.",
+   "link": "https://sports.yahoo.com/college-football/articles/mm-12-30-maryland-football-113000924.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:30:00+00:00"
+  },
+  {
+   "title": "2026-27 CFP Quarterfinals Preview: Full schedule, matchups, key storylines, how to watch/ streaming info",
+   "link": "https://sports.yahoo.com/college-football/articles/2026-27-cfp-quarterfinals-preview-113000828.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:30:00+00:00"
+  },
+  {
+   "title": "Will Geronimo Rulli Start for Manchester City Against Tottenham - Enzo Maresca Responds",
+   "link": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-start-manchester-city-113000117.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:30:00+00:00"
+  },
+  {
+   "title": "West Brom 0-6 Preston North End - fans' verdict",
+   "link": "https://sports.yahoo.com/soccer/articles/west-brom-0-6-preston-112650776.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:26:50+00:00"
+  },
+  {
+   "title": "'College GameDay' returns familiar CFP quarterfinals location",
+   "link": "https://sports.yahoo.com/college-football/articles/college-gameday-returns-familiar-cfp-112517341.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:25:17+00:00"
+  },
+  {
+   "title": "Mackay leaves Hibs amid recruitment restructure",
+   "link": "https://sports.yahoo.com/soccer/articles/mackay-leaves-hibs-amid-recruitment-112210611.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:22:10+00:00"
+  },
+  {
+   "title": "Vinicius receives public backing from former Real Madrid sporting director: \u2018He has brought us so much joy\u2019",
+   "link": "https://sports.yahoo.com/soccer/articles/vinicius-receives-public-backing-former-111800637.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:18:00+00:00"
+  },
+  {
+   "title": "6-0 Preston win almost complete performance - Alexander",
+   "link": "https://sports.yahoo.com/college-football/articles/6-0-preston-win-almost-111702727.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:17:02+00:00"
+  },
+  {
+   "title": "How a South African teenager ended up playing with England's 1966 winners",
+   "link": "https://sports.yahoo.com/soccer/articles/south-african-teenager-ended-playing-111702432.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:17:02+00:00"
+  },
+  {
+   "title": "Video: Andr\u00e9 leaves Brazil for Napoli medical",
+   "link": "https://sports.yahoo.com/soccer/articles/video-andr-leaves-brazil-napoli-111700434.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:17:00+00:00"
+  },
+  {
+   "title": "Pundits complain of \u2018scandalous\u2019 decision to allow Crystal Palace goal vs Arsenal",
+   "link": "https://sports.yahoo.com/soccer/articles/pundits-complain-scandalous-decision-allow-111600578.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:16:00+00:00"
+  },
+  {
+   "title": "OU football TE Rocky Beers is All-American using Citrus Bowl to 'finish what I started'",
+   "link": "https://sports.yahoo.com/college-football/articles/ou-football-te-rocky-beers-111530940.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:15:30+00:00"
+  },
+  {
+   "title": "Cardiff's Moylan living the dream amid transfer talk",
+   "link": "https://sports.yahoo.com/soccer/articles/cardiffs-moylan-living-dream-amid-111513494.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:15:13+00:00"
+  },
+  {
+   "title": "Deco and Bojan to personally handle Barcelona academy duo\u2019s contract renewals",
+   "link": "https://sports.yahoo.com/college-sports/articles/deco-bojan-personally-handle-barcelona-110900842.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:09:00+00:00"
+  },
+  {
+   "title": "Newspaper reveals Yildiz\u2019s salary demands as PSG talks continue",
+   "link": "https://sports.yahoo.com/soccer/articles/newspaper-reveals-yildiz-salary-demands-110900996.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:09:00+00:00"
+  },
+  {
+   "title": "The 1994 strike stopped MLB cold. It took years to restore what was lost",
+   "link": "https://sports.yahoo.com/mlb/articles/1994-strike-stopped-mlb-cold-110747686.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2026-12-30T11:07:47+00:00"
+  },
+  {
+   "title": "Mark Fletcher and Javian Mallory injury updates: Will Miami RBs play vs Utah in CFP?",
+   "link": "https://sports.yahoo.com/college-football/articles/mark-fletcher-javian-mallory-injury-110730246.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:07:30+00:00"
+  },
+  {
+   "title": "What channel is the Music City Bowl on today? Time, TV schedule for Penn State football vs Kentucky",
+   "link": "https://sports.yahoo.com/college-football/articles/channel-music-city-bowl-today-110725825.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:07:25+00:00"
+  },
+  {
+   "title": "NFL Pro Bowl shakeup: When are rosters revealed, when is the game, how does voting work?",
+   "link": "https://sports.yahoo.com/nfl/articles/nfl-pro-bowl-shakeup-rosters-110711138.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:07:11+00:00"
+  },
+  {
+   "title": "PROFILE | Florian Thauvin consistently brilliant in Lens\u2019 rollercoaster year",
+   "link": "https://sports.yahoo.com/soccer/articles/profile-florian-thauvin-consistently-brilliant-110700145.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T11:07:00+00:00"
+  },
+  {
+   "title": "Why is Devon Dampier called Spider-Man? Utah QB's play style, childhood obsession led to nickname",
+   "link": "https://sports.yahoo.com/college-football/articles/why-devon-dampier-called-spider-110651684.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:06:51+00:00"
+  },
+  {
+   "title": "Experts pick Notre Dame vs. Iowa and other CFP quarterfinal games",
+   "link": "https://sports.yahoo.com/college-football/articles/experts-pick-notre-dame-vs-110647357.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:06:47+00:00"
+  },
+  {
+   "title": "Oklahoma TE Rocky Beers set to 'finish' what he started in Citrus Bowl",
+   "link": "https://sports.yahoo.com/college-football/articles/oklahoma-te-rocky-beers-set-110559152.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:05:59+00:00"
+  },
+  {
+   "title": "2027 NFL mock draft sees 4 QBs go in top 8, Browns land potential steal",
+   "link": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-sees-110528710.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:05:28+00:00"
+  },
+  {
+   "title": "How Notre Dame likely got away with tampering for Kentucky QB Kenny Minchey",
+   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-likely-got-away-110500277.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:05:00+00:00"
+  },
+  {
+   "title": "Xavier Gilliam named 2026 Vols Wire Male Athlete of the Year",
+   "link": "https://sports.yahoo.com/college-football/articles/xavier-gilliam-named-2026-vols-110359396.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:03:59+00:00"
+  },
+  {
+   "title": "Jahmyr Gibbs has the most TDs ever in a player's first 70 games. He has played 63 games.",
+   "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-most-tds-ever-110135145.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:01:35+00:00"
+  },
   {
    "title": "Where Wisconsin ranks among top bowl teams in last quarter century",
    "link": "https://sports.yahoo.com/college-football/articles/where-wisconsin-ranks-among-top-110121409.html",
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2026-12-30T11:01:21+00:00"
+  },
+  {
+   "title": "Numbers To Know Ahead Of Iowa Football's Cotton Bowl Clash With Notre Dame",
+   "link": "https://sports.yahoo.com/college-football/articles/numbers-know-ahead-iowa-footballs-110032739.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:00:32+00:00"
+  },
+  {
+   "title": "Georgia Legend Hired as New Assistant Coach at Powerhouse High School Program",
+   "link": "https://sports.yahoo.com/high-school-sports/articles/georgia-legend-hired-assistant-coach-110032756.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:00:32+00:00"
+  },
+  {
+   "title": "Giants news: J.J. McCarthy, Jaxson Dart injury updates, more",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-news-j-j-mccarthy-110000545.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Cleveland Browns news: Turning the page to the Colts",
+   "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-turning-page-110000883.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "The Bear\u2019s Den: Bears and Detroit Lions injury concerns dominate headlines",
+   "link": "https://sports.yahoo.com/nfl/articles/bear-den-bears-detroit-lions-110000612.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Cardinals special teams 2026: Pro Bowl worthy?",
+   "link": "https://sports.yahoo.com/nfl/articles/cardinals-special-teams-2026-pro-110000185.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Chiefs News: Chris Roland-Wallace should be extended this offseason",
+   "link": "https://sports.yahoo.com/nfl/articles/chiefs-news-chris-roland-wallace-110000956.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Eli Manning was robbed",
+   "link": "https://sports.yahoo.com/nfl/articles/eli-manning-robbed-110000750.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Bengals News: New jersey combo for Ravens game",
+   "link": "https://sports.yahoo.com/nfl/articles/bengals-news-jersey-combo-ravens-110000577.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Pens Points: Penguins keep it competitive, but Hurricanes prove to be too powerful",
+   "link": "https://sports.yahoo.com/nhl/articles/pens-points-penguins-keep-competitive-110000229.html",
+   "source": "Yahoo Sports",
+   "league": "nhl",
+   "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Wednesday Dawg Bites Is Feeling Even Healthier",
+   "link": "https://sports.yahoo.com/college-football/articles/wednesday-dawg-bites-feeling-even-110000384.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2026-12-30T11:00:00+00:00"
   },
   {
    "title": "Tom Sitake opens up about his son Kalani \u2014 what drives him and inspires him",
@@ -28,6 +336,20 @@
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "Lions are raising ticket prices again",
+   "link": "https://sports.yahoo.com/sports-business/articles/lions-raising-ticket-prices-again-105917680.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2026-12-30T10:59:17+00:00"
+  },
+  {
+   "title": "Roma\u2019s Argentine players pushing for Garnacho\u2019s move",
+   "link": "https://sports.yahoo.com/soccer/articles/roma-argentine-players-pushing-garnacho-105600191.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2026-12-30T10:56:00+00:00"
   },
   {
    "title": "Aston Villa v Liverpool: Key stats and talking points",
@@ -338,27 +660,6 @@
    "published": "2026-12-30T09:33:31+00:00"
   },
   {
-   "title": "How do Arsenal get back to winning ways away from home?",
-   "link": "https://sports.yahoo.com/soccer/articles/arsenal-back-winning-ways-away-093257569.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:32:57+00:00"
-  },
-  {
-   "title": "Everton 0-0 Man City: What Moyes, Tarkowski and Garner said",
-   "link": "https://sports.yahoo.com/soccer/articles/everton-0-0-man-city-093208590.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:32:08+00:00"
-  },
-  {
-   "title": "Espanyol chief takes aim at Barcelona with a pointed message before Catalan derby: \u2018We want to be taken more seriously\u2019",
-   "link": "https://sports.yahoo.com/soccer/articles/espanyol-chief-takes-aim-barcelona-093000657.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:30:00+00:00"
-  },
-  {
    "title": "ECU\u2019s fast start at Birmingham Bowl runs out of gas in 35-27 loss to South Carolina",
    "link": "https://sports.yahoo.com/college-football/articles/ecu-fast-start-birmingham-bowl-092554979.html",
    "source": "Yahoo Sports",
@@ -366,25 +667,11 @@
    "published": "2026-12-30T09:25:54+00:00"
   },
   {
-   "title": "\u2615\ufe0f Del Piero's wild idea to improve football and today's 5\ufe0f\u20e3 talking points",
-   "link": "https://sports.yahoo.com/soccer/articles/del-pieros-wild-idea-improve-092400069.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:24:00+00:00"
-  },
-  {
    "title": "Vegas takes on St. Louis following Rondbjerg's 2-goal showing",
    "link": "https://sports.yahoo.com/nhl/articles/vegas-takes-st-louis-following-091101676.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-30T09:11:01+00:00"
-  },
-  {
-   "title": "\ud83d\uddde\ufe0f Front pages: Bellingham until 2032 and Raphinha's challenge to Mbapp\u00e9",
-   "link": "https://sports.yahoo.com/soccer/articles/front-pages-bellingham-until-2032-091000811.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:10:00+00:00"
   },
   {
    "title": "Who is to blame for the Cowboys\u2019 disastrous season? All roads lead to Jerry Jones",
@@ -401,13 +688,6 @@
    "published": "2026-12-30T09:00:01+00:00"
   },
   {
-   "title": "Sky Bet free bet offer: 50/1 on a goal to be scored in Aston Villa v Liverpool",
-   "link": "https://sports.yahoo.com/betting/articles/sky-bet-free-bet-offer-090000714.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T09:00:00+00:00"
-  },
-  {
    "title": "Oregon pulls away from Houston 38-16, spoils Cougars\u2019 bid for history in Alamo Bowl",
    "link": "https://sports.yahoo.com/college-football/articles/oregon-pulls-away-houston-38-085841503.html",
    "source": "Yahoo Sports",
@@ -415,81 +695,11 @@
    "published": "2026-12-30T08:58:41+00:00"
   },
   {
-   "title": "Woltemade hits back at critics, confirms he wants to stay at Juventus",
-   "link": "https://sports.yahoo.com/soccer/articles/woltemade-hits-back-critics-confirms-085800554.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:58:00+00:00"
-  },
-  {
    "title": "WVU Football Resurfaces in Eye-Opening Stat Following Clemson\u2019s Bowl Disaster",
    "link": "https://sports.yahoo.com/college-football/articles/wvu-football-resurfaces-eye-opening-085459009.html",
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2026-12-30T08:54:59+00:00"
-  },
-  {
-   "title": "Gossip: Premier League and European interest in Bees' Carvalho",
-   "link": "https://sports.yahoo.com/soccer/articles/gossip-premier-league-european-interest-085300899.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:53:00+00:00"
-  },
-  {
-   "title": "Liverpool face Chelsea battle for La Liga star",
-   "link": "https://sports.yahoo.com/soccer/articles/liverpool-face-chelsea-battle-la-085000325.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:50:00+00:00"
-  },
-  {
-   "title": "Real Madrid want to honour Cristiano Ronaldo with a tribute at the Bernabeu",
-   "link": "https://sports.yahoo.com/soccer/articles/real-madrid-want-honour-cristiano-085000289.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:50:00+00:00"
-  },
-  {
-   "title": "Chelsea open to offers for struggling defender",
-   "link": "https://sports.yahoo.com/soccer/articles/chelsea-open-offers-struggling-defender-085000657.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:50:00+00:00"
-  },
-  {
-   "title": "The Jules Kounde dilemma: How Hansi Flick identified what was holding Barcelona defender back",
-   "link": "https://sports.yahoo.com/soccer/articles/jules-kounde-dilemma-hansi-flick-085000588.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:50:00+00:00"
-  },
-  {
-   "title": "Ghilardi attracts attention of several top clubs",
-   "link": "https://sports.yahoo.com/soccer/articles/ghilardi-attracts-attention-several-top-084300819.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:43:00+00:00"
-  },
-  {
-   "title": "Gossip: Tigers target winger Carvalho",
-   "link": "https://sports.yahoo.com/soccer/articles/gossip-tigers-target-winger-carvalho-084256810.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:42:56+00:00"
-  },
-  {
-   "title": "Gossip: Donnarumma wage demands could stop Inter bid",
-   "link": "https://sports.yahoo.com/soccer/articles/gossip-donnarumma-wage-demands-could-084149062.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:41:49+00:00"
-  },
-  {
-   "title": "Only one club showed concrete interest in Barcelona defender despite transfer noise \u2013 report",
-   "link": "https://sports.yahoo.com/soccer/articles/only-one-club-showed-concrete-083000869.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2026-12-30T08:30:00+00:00"
   },
   {
    "title": "Last time BYU played Georgia: Revisiting the 1982 game featuring Steve Young, Herschel Walker",
@@ -618,27 +828,6 @@
    "published": "2026-12-30T06:26:48+00:00"
   },
   {
-   "title": "USC\u2019s Luke Wafle opts to stay with Trojans after entering transfer portal",
-   "link": "https://sports.yahoo.com/college-football/articles/usc-luke-wafle-opts-stay-062317235.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T06:23:17+00:00"
-  },
-  {
-   "title": "Five Biggest Winners and Losers From Oregon's Alamo Bowl Win Over Houston",
-   "link": "https://sports.yahoo.com/college-football/articles/five-biggest-winners-losers-oregons-061754166.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T06:17:54+00:00"
-  },
-  {
-   "title": "Oregon: 3 Important Achievements the Ducks' Win Over Houston in Alamo Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/oregon-3-important-achievements-ducks-061603967.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T06:16:03+00:00"
-  },
-  {
    "title": "Blue Jackets use a fast start and solid finish to hold off the Canadiens",
    "link": "https://sports.yahoo.com/nhl/articles/blue-jackets-fast-start-solid-061502695.html",
    "source": "Yahoo Sports",
@@ -658,13 +847,6 @@
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-30T06:08:50+00:00"
-  },
-  {
-   "title": "Kirby Smart, Georgia Get Big News on Star Player Days Before BYU Game",
-   "link": "https://sports.yahoo.com/college-football/articles/kirby-smart-georgia-big-news-060622549.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T06:06:22+00:00"
   },
   {
    "title": "Report: Wizards, Warriors trade may involve more teams",
@@ -688,20 +870,6 @@
    "published": "2026-12-30T06:03:39+00:00"
   },
   {
-   "title": "Oregon Ducks fans react to blowout win vs. Houston in the Alamo Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/oregon-ducks-fans-react-blowout-055515930.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:55:15+00:00"
-  },
-  {
-   "title": "Houston Cougars lose to Oregon Ducks 38-16 in 2026 Alamo Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/houston-cougars-lose-oregon-ducks-055314364.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:53:14+00:00"
-  },
-  {
    "title": "Tyler Bilodeau becomes latest piece of Jordi Fernandez\u2019s Nets bench puzzle",
    "link": "https://sports.yahoo.com/nba/articles/tyler-bilodeau-becomes-latest-piece-055242236.html",
    "source": "Yahoo Sports",
@@ -723,25 +891,11 @@
    "published": "2026-12-30T05:51:26+00:00"
   },
   {
-   "title": "\u2018You Robbed Us,\u2019 \u2018I Waited All Game to Watch This\u2019 \u2014 CFB Fans Call Out ESPN for Putting Pop-Tarts Bowl\u2019s \u2018Snackrifice\u2019 Behind an \u2018Additional Paywall\u2019",
-   "link": "https://sports.yahoo.com/college-football/articles/robbed-us-waited-game-watch-055121341.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:51:21+00:00"
-  },
-  {
    "title": "Nets\u2019 interior woes doom them in tough road loss to Trail Blazers",
    "link": "https://sports.yahoo.com/nba/articles/nets-interior-woes-doom-them-055057187.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2026-12-30T05:50:57+00:00"
-  },
-  {
-   "title": "Luke Wafle reverses course, will return to USC in 2027 to pursue national championship",
-   "link": "https://sports.yahoo.com/college-football/articles/luke-wafle-reverses-course-return-054809535.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:48:09+00:00"
   },
   {
    "title": "Nets can\u2019t come back vs the Trail Blazers, lose 132-118",
@@ -756,55 +910,6 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-30T05:48:02+00:00"
-  },
-  {
-   "title": "Dabo Swinney Used One Brutally Honest Assessment to Sum Up Clemson\u2019s Bowl Loss to Oklahoma State",
-   "link": "https://sports.yahoo.com/college-football/articles/dabo-swinney-used-one-brutally-054438571.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:44:38+00:00"
-  },
-  {
-   "title": "Luke Wafle Returning to USC Following Controversial Transfer Announcement",
-   "link": "https://sports.yahoo.com/college-football/articles/luke-wafle-returning-usc-following-054420872.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:44:20+00:00"
-  },
-  {
-   "title": "Dabo Swinney\u2019s lopsided Clemson football loss to Oklahoma State makes wrong kind of program history",
-   "link": "https://sports.yahoo.com/college-football/articles/dabo-swinney-lopsided-clemson-football-053724033.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:37:24+00:00"
-  },
-  {
-   "title": "Oregon Ducks Pull Away From Houston Cougars Late in Alamo Bowl Victory",
-   "link": "https://sports.yahoo.com/college-football/articles/oregon-ducks-pull-away-houston-053623627.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:36:23+00:00"
-  },
-  {
-   "title": "Oregon football star Matayo Uiagalelei makes Ducks history with sack vs. Houston",
-   "link": "https://sports.yahoo.com/college-football/articles/oregon-football-star-matayo-uiagalelei-053355667.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:33:55+00:00"
-  },
-  {
-   "title": "What time is the Fiesta Bowl today? TV channel, schedule, live stream to watch Utah vs. Miami in CFP",
-   "link": "https://sports.yahoo.com/college-football/articles/time-fiesta-bowl-today-tv-053001754.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:30:01+00:00"
-  },
-  {
-   "title": "Alamo Bowl: Ducks Roar To Dominant Win In Second Half",
-   "link": "https://sports.yahoo.com/college-football/articles/alamo-bowl-ducks-roar-dominant-052700231.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2026-12-30T05:27:00+00:00"
   },
   {
    "title": "An easy triple-double for The King as Sixers help their net rating by pummeling Kings",
@@ -1458,88 +1563,11 @@
    "published": "2026-12-30T00:13:46+00:00"
   },
   {
-   "title": "Raiders place promising offensive contributor on shelf for season",
-   "link": "https://sports.yahoo.com/nfl/articles/raiders-place-promising-offensive-contributor-001123373.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-30T00:11:23+00:00"
-  },
-  {
-   "title": "Patriots injury analysis: Linebacker group a concern before Broncos game",
-   "link": "https://sports.yahoo.com/nfl/articles/patriots-injury-analysis-linebacker-group-000624367.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-30T00:06:24+00:00"
-  },
-  {
-   "title": "Bo Nix making believers out of national media down the stretch",
-   "link": "https://sports.yahoo.com/nfl/articles/bo-nix-making-believers-national-000000976.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-30T00:00:00+00:00"
-  },
-  {
-   "title": "Chiefs add to most questionable position on defense with Justin Reid signing",
-   "link": "https://sports.yahoo.com/nfl/articles/chiefs-add-most-questionable-position-000000208.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-30T00:00:00+00:00"
-  },
-  {
    "title": "2026 Player Review #30 : Mitch Bratt",
    "link": "https://sports.yahoo.com/mlb/articles/2026-player-review-30-mitch-000000421.html",
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-30T00:00:00+00:00"
-  },
-  {
-   "title": "Ty Simpson is more important than Matthew Stafford",
-   "link": "https://sports.yahoo.com/nfl/articles/ty-simpson-more-important-matthew-235554204.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:55:54+00:00"
-  },
-  {
-   "title": "Winners and Losers from the Ravens\u2019 Week 16 win over the Browns",
-   "link": "https://sports.yahoo.com/nfl/articles/winners-losers-ravens-week-16-235000566.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:50:00+00:00"
-  },
-  {
-   "title": "Eli Manning and Frank Gore miss out on final list for Pro Football Hall of Fame Class of 2027",
-   "link": "https://sports.yahoo.com/nfl/article/eli-manning-and-frank-gore-miss-out-on-final-list-for-pro-football-hall-of-fame-class-of-2027-234310416.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:43:10+00:00"
-  },
-  {
-   "title": "Chargers place DL Teair Tart on IR",
-   "link": "https://sports.yahoo.com/nfl/articles/chargers-place-dl-teair-tart-234140624.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:41:40+00:00"
-  },
-  {
-   "title": "Commanders vs. Jaguars injury report: Veteran receiver misses practice",
-   "link": "https://sports.yahoo.com/nfl/articles/commanders-vs-jaguars-injury-report-233511607.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:35:11+00:00"
-  },
-  {
-   "title": "Discipline and scheme fail the Cowboys again",
-   "link": "https://sports.yahoo.com/nfl/articles/discipline-scheme-fail-cowboys-again-233000870.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:30:00+00:00"
-  },
-  {
-   "title": "Bengals vs. Ravens Injury Report: Dalton Risner, Dax Hill still sidelined",
-   "link": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-injury-report-231816760.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T23:18:16+00:00"
   },
   {
    "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
@@ -1554,13 +1582,6 @@
    "source": "CBS Sports",
    "league": "ncaaf",
    "published": "2026-12-29T23:02:18+00:00"
-  },
-  {
-   "title": "NFL commissioner Roger Goodell sends memo to league saying he's 'enormously proud' after competitive Chargers-Dolphins matchup",
-   "link": "https://sports.yahoo.com/nfl/article/nfl-commissioner-roger-goodell-sends-memo-to-league-saying-hes-enormously-proud-after-competitive-chargers-dolphins-matchup-225418376.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2026-12-29T22:54:18+00:00"
   },
   {
    "title": "2027 South Side Sox Top Prospect No. 58: Douglas Veliz",
@@ -2207,13 +2228,6 @@
    "published": "2026-12-29T13:29:49+00:00"
   },
   {
-   "title": "Sabres Have Intriguing Potential Trade Target In Penguins Star",
-   "link": "https://sports.yahoo.com/nhl/articles/sabres-intriguing-potential-trade-target-130005392.html",
-   "source": "Yahoo Sports",
-   "league": "nhl",
-   "published": "2026-12-29T13:00:05+00:00"
-  },
-  {
    "title": "Scaling the Rocks: A possible outfield addition?",
    "link": "https://sports.yahoo.com/mlb/articles/scaling-rocks-possible-outfield-addition-130000551.html",
    "source": "Yahoo Sports",
@@ -2261,13 +2275,6 @@
    "source": "Yahoo Sports",
    "league": "mlb",
    "published": "2026-12-29T13:00:00+00:00"
-  },
-  {
-   "title": "Orioles news: On Being Manfred\u2019s example",
-   "link": "https://sports.yahoo.com/mlb/articles/orioles-news-being-manfred-example-120000895.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-29T12:00:00+00:00"
   },
   {
    "title": "USC's star freshman EDGE Luke Wafle plans to enter transfer portal, per report",
