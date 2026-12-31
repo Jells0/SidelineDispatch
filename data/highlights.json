@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T11:55:49+00:00",
+ "updated": "2026-12-31T12:42:20+00:00",
  "items": [
+  {
+   "id": "Qmuuad5gt78",
+   "title": "David Raya Launches The Ball Into ORBIT \ud83e\udeea",
+   "league": "epl",
+   "channel": "Premier League",
+   "published": "2026-12-31T12:00:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "-ZH5b381ams",
    "title": "Nicol\u00f2 Zaniolo \ud83e\udec2 Daniele De Rossi",
@@ -10791,19 +10800,9 @@
    "published": "2026-12-27T20:45:17+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "6o5YhZXzdXo",
-   "title": "This Bears team is dangerous \ud83d\udc40",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-27T20:44:56+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "faV7G295Bi4",
   "fb5Gz-W052s",
   "fbahHfzfGnQ",
   "fbwe2POF_LQ",
@@ -12476,6 +12475,7 @@
   "wi4zGViGjVw",
   "wjn6P2_7i1E",
   "wmKBdPS063w",
+  "wmXkv7ty1Z8",
   "wnAaV7dePJ0",
   "wnDH4sSUrfw",
   "wnE2QJYEQ0M",
