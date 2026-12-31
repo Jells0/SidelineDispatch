@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-31T12:42:20+00:00",
+ "updated": "2026-12-31T13:46:16+00:00",
  "items": [
+  {
+   "id": "t3yl7EyHQRM",
+   "title": "Will weather ruin Texas' chances against Wake Forest? \ud83c\udf27\ufe0f #CFB #Texas #wakeforest #CollegeFootball",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2026-12-31T13:30:38+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "jn3rVGUiqck",
+   "title": "Happy New Year from the Bundesliga family! \ud83d\ude4c\ud83e\udd73",
+   "league": "bundesliga",
+   "channel": "Bundesliga",
+   "published": "2026-12-31T13:00:17+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "-lESWaiSB90",
+   "title": "All of Malen\u2019s Serie A Enilive goals so far this season\ud83c\uddf3\ud83c\uddf1",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2026-12-31T13:00:00+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "Qmuuad5gt78",
    "title": "David Raya Launches The Ball Into ORBIT \ud83e\udeea",
@@ -10771,33 +10798,6 @@
    "league": "nfl",
    "channel": "NFL on CBS",
    "published": "2026-12-27T20:46:46+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "dEhPvi93Qzc",
-   "title": "Do you agree with Coach or Russ? \ud83e\udd14",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-27T20:46:08+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "D9Bd5DiNhhU",
-   "title": "Another new team for 8th year QB Daniel Jones",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-27T20:45:31+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "24FvkSIL3OY",
-   "title": "Spreading Hali-day Cheer \ud83c\udf81\ud83d\udc9b Haliburtons Visit Peyton Manning Children's Hospital for Christmas",
-   "league": "nba",
-   "channel": "Indiana Pacers",
-   "published": "2026-12-27T20:45:17+00:00",
    "short": true,
    "us_ok": true
   }
