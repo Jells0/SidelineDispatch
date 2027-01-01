@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:37:37+00:00",
+ "updated": "2027-01-01T06:33:03+00:00",
  "items": [
   {
    "id": "1nF8GLNyJNw",
@@ -25,6 +25,15 @@
    "league": "nfl",
    "channel": "Cincinnati Bengals",
    "published": "2027-01-01T05:13:05+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "nC2QqCQmr7w",
+   "title": "what a way to end the game \ud83d\ude4c",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T05:09:26+00:00",
    "short": true,
    "us_ok": true
   },
@@ -65,11 +74,74 @@
    "us_ok": true
   },
   {
+   "id": "WP6KeZVT5tU",
+   "title": "What a night for Joey B \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T04:43:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "EuTrmz8P1_Y",
+   "title": "so close \ud83e\udd0f",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T04:38:37+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "biXeU_PaPME",
+   "title": "Ja'Marr Chase ringing in the new year with a hat trick \ud83e\udd73",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T04:37:24+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "NyP-eW-PBV8",
+   "title": "H1\ufe0f\u20e3M",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T04:14:59+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "H8kO__cgPxo",
+   "title": "Austin Reaves PUTS THE GAME AWAY with a clutch triple.",
+   "league": "nba",
+   "channel": "NBA",
+   "published": "2027-01-01T04:05:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "ZDSHF5tpKXc",
    "title": "Tough way to lose a shutout",
    "league": "nhl",
    "channel": "NHL",
    "published": "2027-01-01T03:40:55+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Eb67HEtnpmY",
+   "title": "pulled out all the moves \ud83c\udfae",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T03:34:44+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "5BHUBasJb-g",
+   "title": "Pro Bowlers doing what they do best \ud83d\ude2e\u200d\ud83d\udca8",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T03:33:45+00:00",
    "short": true,
    "us_ok": true
   },
@@ -695,19 +767,19 @@
    "us_ok": true
   },
   {
-   "id": "O5ij4FigCFk",
-   "title": "Rudy went for it \ud83d\ude02",
-   "league": "nba",
-   "channel": "NBA on ESPN",
+   "id": "O2Zbrh9uHRA",
+   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
+   "league": "nfl",
+   "channel": "New York Giants",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "O2Zbrh9uHRA",
-   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
-   "league": "nfl",
-   "channel": "New York Giants",
+   "id": "O5ij4FigCFk",
+   "title": "Rudy went for it \ud83d\ude02",
+   "league": "nba",
+   "channel": "NBA on ESPN",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
@@ -10728,86 +10800,9 @@
    "published": "2026-12-28T04:24:03+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "tx717Qgkt64",
-   "title": "Gooooood vibrations \ud83d\udd7a #nba #basketball #denvernuggets #nbahighlights",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-28T04:22:29+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "uFscTu6VV8I",
-   "title": "Stayin' active #nba #basketball #denvernuggets",
-   "league": "nba",
-   "channel": "Denver Nuggets",
-   "published": "2026-12-28T04:18:54+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "CbSFCLtGeLc",
-   "title": "that celly tough \ud83d\udd25",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-28T04:17:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "j-yjZO9mRlw",
-   "title": "rookie making an impact \ud83d\udca5",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-28T04:14:15+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "MFY0U_ABhPM",
-   "title": "He was so relieved \ud83d\ude2d",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T04:14:01+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "qcOSnnW1hxA",
-   "title": "INSANE POSTER DUNK \ud83e\udee3 #shorts",
-   "league": "nba",
-   "channel": "Philadelphia 76ers",
-   "published": "2026-12-28T04:13:02+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "YRUleVitOvs",
-   "title": "Jamal Murray was on FIRE \ud83d\udd25",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T04:12:04+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "09BEDrRMCwU",
-   "title": "Too easy \ud83d\udc4f",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T04:11:12+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "gOPTdOx8V5Q",
-  "gOgW8uccEsg",
-  "gOopIlwuEEQ",
-  "gPC2OFY3g_s",
-  "gPEurGnAI7A",
   "gPLqjpefxjA",
   "gPN3dCN1C3o",
   "gQWkNSJ4P8g",
@@ -11167,6 +11162,7 @@
   "joDPWeA3Ufo",
   "joNw46SQfzM",
   "joeHjk_ho7w",
+  "joiWPxmtlSw",
   "joy8roUmymE",
   "jrSAf8cQygg",
   "js0IupI5M90",
@@ -11811,6 +11807,7 @@
   "qHqI_EFffkY",
   "qI6R5ZwvhF0",
   "qIIyNMuk_00",
+  "qIK1OXaz9Kw",
   "qIXQS3KKyjA",
   "qJZ-tCd4k-E",
   "qMPsCYf4nps",
@@ -11853,6 +11850,7 @@
   "qh7WDDwLVMI",
   "qiUD6La6AAw",
   "qisAFR64eHs",
+  "qj5H4hV6zJc",
   "qjwJJZt00rY",
   "qkO3bH3v-kc",
   "qkSsQW2rgIk",
@@ -12106,6 +12104,7 @@
   "t9IKyaPIHjQ",
   "t9Ni2LY0rX0",
   "t9af3uvPnGo",
+  "tA9avSXDVsw",
   "tB6RVcOrE1U",
   "tCTBXSvlp5o",
   "tCxed08XUVY",
@@ -12765,6 +12764,7 @@
   "zWwxCePTD2U",
   "zXqh1BAEQUc",
   "zZY5jdnfyos",
+  "z_iOr9tvb1E",
   "z_t83EpqS04",
   "zaa1IT56vIs",
   "zaxjMmU-WSA",
