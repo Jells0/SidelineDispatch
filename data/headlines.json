@@ -1,12 +1,257 @@
 {
- "updated": "2027-01-01T21:57:35+00:00",
+ "updated": "2027-01-01T22:27:57+00:00",
  "items": [
+  {
+   "title": "Notre Dame advances to College Football Playoff semifinals despite Iowa's antics",
+   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-advances-college-football-222355522.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T22:23:55+00:00"
+  },
+  {
+   "title": "Blocked punt gives Georgia early lead against BYU in CFP quarterfinal",
+   "link": "https://sports.yahoo.com/college-football/articles/blocked-punt-gives-georgia-early-221758535.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T22:17:58+00:00"
+  },
+  {
+   "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-extra-benefit-adding-carson-221514556.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:15:14+00:00"
+  },
+  {
+   "title": "Iowa tricked Notre Dame with penalty to execute beautiful fake punt in CFP",
+   "link": "https://sports.yahoo.com/college-football/articles/iowa-tricked-notre-dame-penalty-221453506.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T22:14:53+00:00"
+  },
+  {
+   "title": "BYU football fans go crazy for unlimited $2 soda at Peach Bowl vs Georgia",
+   "link": "https://sports.yahoo.com/college-football/articles/byu-football-fans-crazy-unlimited-221452291.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T22:14:52+00:00"
+  },
+  {
+   "title": "Calvert-Lewin Gets 8, Longstaff With 7.5 | Leeds United Players Rated In Impressive Win Vs Everton",
+   "link": "https://sports.yahoo.com/soccer/articles/calvert-lewin-gets-8-longstaff-221000854.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2027-01-01T22:10:00+00:00"
+  },
   {
    "title": "BYU vs. Georgia: Live updates, stats and score for Peach Bowl",
    "link": "https://sports.yahoo.com/college-football/articles/byu-vs-georgia-live-updates-203000479.html",
    "source": "Yahoo Sports",
    "league": "ncaaf",
-   "published": "2027-01-01T21:45:39+00:00"
+   "published": "2027-01-01T22:09:22+00:00"
+  },
+  {
+   "title": "Former Atlanta Falcons' first-round pick DE James Pearce Jr. is officially a free agent",
+   "link": "https://sports.yahoo.com/nfl/breaking-news/article/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-officially-a-free-agent-220844708.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:08:44+00:00"
+  },
+  {
+   "title": "Rutgers OL Moshood Giwa to Enter the Transfer Portal",
+   "link": "https://sports.yahoo.com/college-football/articles/rutgers-ol-moshood-giwa-enter-220451922.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T22:04:51+00:00"
+  },
+  {
+   "title": "Giants place J.J. McCarthy on injured reserve in telling move",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-220442489.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:04:42+00:00"
+  },
+  {
+   "title": "Patriots vs. Broncos Friday injury report: Rhamondre Stevenson, Christian Elliss headline seven questionable",
+   "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-broncos-friday-injury-220229374.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:02:29+00:00"
+  },
+  {
+   "title": "Warriors GM throws $40M signing under the bus over Anthony Davis trade: \u2018Left us high and dry\u2019",
+   "link": "https://sports.yahoo.com/nba/articles/warriors-gm-throws-40m-signing-220209832.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2027-01-01T22:02:09+00:00"
+  },
+  {
+   "title": "Penguins scratch Evgeni Malkin vs the Wild for missing a team meeting",
+   "link": "https://sports.yahoo.com/nhl/articles/penguins-scratch-evgeni-malkin-vs-220137092.html",
+   "source": "Yahoo Sports",
+   "league": "nhl",
+   "published": "2027-01-01T22:01:37+00:00"
+  },
+  {
+   "title": "49ers RB Christian McCaffrey ruled out for Week 17 vs. Eagles with kidney issue",
+   "link": "https://sports.yahoo.com/nfl/article/49ers-rb-christian-mccaffrey-ruled-out-for-week-17-vs-eagles-with-kidney-issue-220103583.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:01:03+00:00"
+  },
+  {
+   "title": "Christian McCaffrey injury: 49ers RB ruled for Eagles game with \u2018kidney issue\u2019, is week-to-week",
+   "link": "https://sports.yahoo.com/nfl/articles/christian-mccaffrey-injury-49ers-rb-232613672.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:00:47+00:00"
+  },
+  {
+   "title": "Athletics 2026 Season In Review: Alika Williams",
+   "link": "https://sports.yahoo.com/mlb/articles/athletics-2026-season-review-alika-220028189.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2027-01-01T22:00:28+00:00"
+  },
+  {
+   "title": "Broncos vs. Patriots practice participation report: Friday",
+   "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-patriots-practice-participation-220001298.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:00:01+00:00"
+  },
+  {
+   "title": "10,000 Games Later: Do the Bears clinch the NFC North against the Lions?",
+   "link": "https://sports.yahoo.com/nfl/articles/10-000-games-later-bears-220000706.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T22:00:00+00:00"
+  },
+  {
+   "title": "Can James Wood be an MVP caliber player for the Washington Nationals?",
+   "link": "https://sports.yahoo.com/mlb/articles/james-wood-mvp-caliber-player-220000581.html",
+   "source": "Yahoo Sports",
+   "league": "mlb",
+   "published": "2027-01-01T22:00:00+00:00"
+  },
+  {
+   "title": "Manchester City Assessing Goalkeeper Options Amid Gianluigi Donnarumma\u2019s Uncertain Future",
+   "link": "https://sports.yahoo.com/soccer/articles/manchester-city-assessing-goalkeeper-options-220000238.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2027-01-01T22:00:00+00:00"
+  },
+  {
+   "title": "Michigan\u2019s Rod Moore Jr. Announces Decision for 2027",
+   "link": "https://sports.yahoo.com/college-football/articles/michigan-rod-moore-jr-announces-215935966.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:59:35+00:00"
+  },
+  {
+   "title": "Zach Charbonnet cleared to play, but Josh Jobe, DeMarcus Lawrence ruled out",
+   "link": "https://sports.yahoo.com/nfl/articles/zach-charbonnet-cleared-play-josh-215910333.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:59:10+00:00"
+  },
+  {
+   "title": "\ud83d\udea8 BREAKING: Leeds ring in 2027 with comfortable win over troubled Everton",
+   "link": "https://sports.yahoo.com/soccer/articles/breaking-leeds-ring-2027-comfortable-215700318.html",
+   "source": "Yahoo Sports",
+   "league": "epl",
+   "published": "2027-01-01T21:57:00+00:00"
+  },
+  {
+   "title": "Giants place J.J. McCarthy on injured reserve",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-215641792.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:56:41+00:00"
+  },
+  {
+   "title": "Giants-Cowboys final injury report: New York should get boost at cornerback",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-cowboys-final-injury-report-214927490.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:55:53+00:00"
+  },
+  {
+   "title": "LSU and Iowa State Liberty Bowl kickoff time moved",
+   "link": "https://sports.yahoo.com/college-football/articles/lsu-iowa-state-liberty-bowl-215506593.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:55:06+00:00"
+  },
+  {
+   "title": "Green Bay\u2019s defense did its job in Chicago. The flags undid it.",
+   "link": "https://sports.yahoo.com/nfl/articles/green-bay-defense-did-job-215504626.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:55:04+00:00"
+  },
+  {
+   "title": "Raiders place CB Taron Johnson on injured reserve",
+   "link": "https://sports.yahoo.com/nfl/articles/raiders-place-cb-taron-johnson-215500695.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:55:00+00:00"
+  },
+  {
+   "title": "Rod Moore Heads To The NFL As A Michigan Football Legend",
+   "link": "https://sports.yahoo.com/college-football/articles/rod-moore-heads-nfl-michigan-215453930.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:54:53+00:00"
+  },
+  {
+   "title": "Notre Dame Kicker Spencer Porath Wears Oddly Short Pants",
+   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-kicker-spencer-porath-215348490.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:53:48+00:00"
+  },
+  {
+   "title": "Carson Wentz will be Giants\u2019 third quarterback; J.J. McCarthy placed on IR",
+   "link": "https://sports.yahoo.com/nfl/articles/carson-wentz-giants-third-quarterback-213504732.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:51:56+00:00"
+  },
+  {
+   "title": "Warriors GM reveals stunning secrecy behind Draymond Green\u2019s exit",
+   "link": "https://sports.yahoo.com/nba/articles/warriors-gm-reveals-stunning-secrecy-215006793.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2027-01-01T21:50:06+00:00"
+  },
+  {
+   "title": "Eagles-49ers Final Injury Report: DeVonta Smith among 5 ruled OUT, Jalen Carter doubtful",
+   "link": "https://sports.yahoo.com/nfl/articles/eagles-49ers-final-injury-report-214956419.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:49:56+00:00"
+  },
+  {
+   "title": "Michigan\u2019s Jake Dickert Draws Telling Admission From Heisman Finalist Ahead of Rose Bowl",
+   "link": "https://sports.yahoo.com/college-football/articles/michigan-jake-dickert-draws-telling-214946972.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:49:46+00:00"
+  },
+  {
+   "title": "CFP committee\u2019s punishment comes back to haunt Texas",
+   "link": "https://sports.yahoo.com/college-football/articles/cfp-committee-punishment-comes-back-214657784.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:46:57+00:00"
+  },
+  {
+   "title": "Seahawks rule out 2 key defensive starters for Panthers game",
+   "link": "https://sports.yahoo.com/nfl/articles/seahawks-rule-2-key-defensive-214552436.html",
+   "source": "Yahoo Sports",
+   "league": "nfl",
+   "published": "2027-01-01T21:45:52+00:00"
   },
   {
    "title": "Kirk Ferentz explains 'miscommunication' on failed fake punt vs. Notre Dame in Cotton Bowl",
@@ -14,6 +259,13 @@
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2027-01-01T21:43:46+00:00"
+  },
+  {
+   "title": "CJ Carr has record-setting 1st half for Notre Dame in CFP quarters",
+   "link": "https://sports.yahoo.com/college-football/articles/cj-carr-record-setting-1st-214334702.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:43:34+00:00"
   },
   {
    "title": "In first game after arrest for speeding, Georgia's Rasean Dinkins celebrates interception with his hands behind his back",
@@ -37,6 +289,20 @@
    "published": "2027-01-01T21:42:12+00:00"
   },
   {
+   "title": "Jordan Young\u2019s Transfer Portal Decision Creates Another Challenge for Michigan\u2019s Secondary",
+   "link": "https://sports.yahoo.com/college-football/articles/jordan-young-transfer-portal-decision-214147792.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:41:47+00:00"
+  },
+  {
+   "title": "Quinn Practices After Missing Loss To Panthers",
+   "link": "https://sports.yahoo.com/nhl/articles/quinn-practices-missing-loss-panthers-213824552.html",
+   "source": "Yahoo Sports",
+   "league": "nhl",
+   "published": "2027-01-01T21:38:24+00:00"
+  },
+  {
    "title": "Carnell Tate will not be available to play in Week 17",
    "link": "https://sports.yahoo.com/nfl/articles/carnell-tate-not-available-play-213658363.html",
    "source": "Yahoo Sports",
@@ -51,11 +317,25 @@
    "published": "2027-01-01T21:35:58+00:00"
   },
   {
-   "title": "Carson Wentz will be Giants\u2019 third quarterback",
-   "link": "https://sports.yahoo.com/nfl/articles/carson-wentz-giants-third-quarterback-213504732.html",
-   "source": "Yahoo Sports",
+   "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
+   "link": "https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/",
+   "source": "CBS Sports",
    "league": "nfl",
-   "published": "2027-01-01T21:35:04+00:00"
+   "published": "2027-01-01T21:35:05+00:00"
+  },
+  {
+   "title": "Baylor\u2019s Micah Gifford Issues Apology After Kicking Missouri Player",
+   "link": "https://sports.yahoo.com/college-football/articles/baylor-micah-gifford-issues-apology-213449855.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:34:49+00:00"
+  },
+  {
+   "title": "BYU Football Injury Report: Bodie Schoonover Ruled Out For Peach Bowl",
+   "link": "https://sports.yahoo.com/college-football/articles/byu-football-injury-report-bodie-213445504.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:34:45+00:00"
   },
   {
    "title": "Packers Injury Report: Josh Jacobs remains out; Sean Rhyan added",
@@ -79,6 +359,20 @@
    "published": "2027-01-01T21:32:12+00:00"
   },
   {
+   "title": "Utah\u2019s slow start vs. Miami latest installment in concerning trend for teams with bye in CFP",
+   "link": "https://sports.yahoo.com/college-football/articles/utah-slow-start-vs-miami-020610315.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:30:10+00:00"
+  },
+  {
+   "title": "Florida CB Cormani McClain Enters Transfer Portal After ReliaQuest Bowl Loss",
+   "link": "https://sports.yahoo.com/college-football/articles/florida-cb-cormani-mcclain-enters-213004274.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:30:04+00:00"
+  },
+  {
    "title": "Steelers QB Will Howard refuses to dwell on disastrous performance",
    "link": "https://sports.yahoo.com/nfl/articles/steelers-qb-howard-refuses-dwell-213000011.html",
    "source": "Yahoo Sports",
@@ -91,6 +385,13 @@
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2027-01-01T21:30:00+00:00"
+  },
+  {
+   "title": "Florida Could Revisit Former 5-Star WR Now Transferring",
+   "link": "https://sports.yahoo.com/college-football/articles/florida-could-revisit-former-5-212959868.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:29:59+00:00"
   },
   {
    "title": "Iowa Football Did Everything Right, But Play To Win The Game",
@@ -126,6 +427,13 @@
    "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2027-01-01T21:26:29+00:00"
+  },
+  {
+   "title": "How CJ Carr was key to keeping Notre Dame afloat in mistake-filled Cotton Bowl win over Iowa",
+   "link": "https://sports.yahoo.com/college-football/articles/cj-carr-key-keeping-notre-212628088.html",
+   "source": "Yahoo Sports",
+   "league": "ncaaf",
+   "published": "2027-01-01T21:26:28+00:00"
   },
   {
    "title": "Auburn Tigers Get Mixed News to Start 2027",
@@ -387,25 +695,11 @@
    "published": "2027-01-01T20:58:07+00:00"
   },
   {
-   "title": "No. 2 Utah will face No. 3 Notre Dame in CFP semifinal",
-   "link": "https://sports.yahoo.com/college-football/articles/no-2-utah-face-no-205410988.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:54:10+00:00"
-  },
-  {
    "title": "Chris Wilder reflects on Burnley defeat",
    "link": "https://sports.yahoo.com/soccer/articles/chris-wilder-reflects-burnley-defeat-205154440.html",
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2027-01-01T20:51:54+00:00"
-  },
-  {
-   "title": "Notre Dame Outlasts Iowa To Win The Cotton Bowl, Advance To Semifinals",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-outlasts-iowa-win-205125788.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:51:25+00:00"
   },
   {
    "title": "Patrick Queen unhappy about Payton Wilson Pro Bowl snub",
@@ -415,53 +709,11 @@
    "published": "2027-01-01T20:50:17+00:00"
   },
   {
-   "title": "College Football Playoff schedule 2026-27: Dates, times, TV channels, live streams to watch every CFP game",
-   "link": "https://sports.yahoo.com/college-football/articles/college-football-playoff-schedule-2026-110001991.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:50:01+00:00"
-  },
-  {
-   "title": "Who will Utah play next? Explaining the 2027 CFP bracket opponent for semifinals",
-   "link": "https://sports.yahoo.com/college-football/articles/miami-utah-play-next-explaining-080001598.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:50:00+00:00"
-  },
-  {
    "title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
    "link": "https://sports.yahoo.com/soccer/articles/premier-league-build-leeds-host-145827928.html",
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2027-01-01T20:49:41+00:00"
-  },
-  {
-   "title": "College football bowl schedule: Dates, times, TV channels, live streams, scores for every FBS game in 2026-27",
-   "link": "https://sports.yahoo.com/college-football/articles/college-football-bowl-schedule-dates-055001085.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:49:01+00:00"
-  },
-  {
-   "title": "Alabama Crimson Tide 17-game starter entering transfer portal",
-   "link": "https://sports.yahoo.com/college-football/articles/alabama-crimson-tide-17-game-204827236.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:48:27+00:00"
-  },
-  {
-   "title": "Baylor's Micah Gifford takes responsibility for stomping on player in Texas Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/baylors-micah-gifford-takes-responsibility-204656916.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:46:56+00:00"
-  },
-  {
-   "title": "Michigan Losing Nation\u2019s Former No. 5 Athlete",
-   "link": "https://sports.yahoo.com/college-football/articles/michigan-losing-nation-former-no-204550113.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:45:50+00:00"
   },
   {
    "title": "Juventus Eye Barcelona\u2019s 23-Year-Old Left-Back: Should The Catalans Keep Him?",
@@ -478,34 +730,6 @@
    "published": "2027-01-01T20:44:22+00:00"
   },
   {
-   "title": "Instant Observations From Iowa Football's Loss To Notre Dame",
-   "link": "https://sports.yahoo.com/college-football/articles/instant-observations-iowa-footballs-loss-204322206.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:43:22+00:00"
-  },
-  {
-   "title": "Cotton Bowl 2027: Winners, Losers from Notre Dame Fighting Irish\u2019s 34-21 Win Over Iowa in CFP Quarterfinals",
-   "link": "https://sports.yahoo.com/college-football/articles/cotton-bowl-2027-winners-losers-204301021.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:43:01+00:00"
-  },
-  {
-   "title": "CFB 27 predicts winner, score of Chick-fil-A Peach Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/cfb-27-predicts-winner-score-204225129.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:42:25+00:00"
-  },
-  {
-   "title": "College Football Playoff Peach Bowl live updates, score: Follow BYU vs. Georgia quarterfinal matchup",
-   "link": "https://sports.yahoo.com/college-football/live/college-football-playoff-peach-bowl-live-updates-score-follow-byu-vs-georgia-quarterfinal-matchup-205132823.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:42:18+00:00"
-  },
-  {
    "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
    "source": "CBS Sports",
@@ -520,23 +744,9 @@
    "published": "2027-01-01T20:41:50+00:00"
   },
   {
-   "title": "Former Oklahoma QB Makes UNLV Transfer Decision",
-   "link": "https://sports.yahoo.com/college-football/articles/former-oklahoma-qb-makes-unlv-204127312.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:41:27+00:00"
-  },
-  {
    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "source": "CBS Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:41:11+00:00"
-  },
-  {
-   "title": "College Football Playoff semifinal: Notre Dame, Utah set to meet in Allstate Sugar Bowl",
-   "link": "https://sports.yahoo.com/college-football/articles/college-football-playoff-semifinal-notre-204111548.html",
-   "source": "Yahoo Sports",
    "league": "ncaaf",
    "published": "2027-01-01T20:41:11+00:00"
   },
@@ -548,60 +758,11 @@
    "published": "2027-01-01T20:41:00+00:00"
   },
   {
-   "title": "Notre Dame defeats Iowa to win Cotton Bowl, clinch CFP Semifinal berth",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-vs-iowa-live-164046280.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:40:59+00:00"
-  },
-  {
-   "title": "Notre Dame earns a tough win over Iowa in the Cotton Bowl, 34-21",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-earns-tough-win-204041127.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:40:41+00:00"
-  },
-  {
-   "title": "Notre Dame nearly throws away Cotton Bowl before delivering when it matters most",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-nearly-throws-away-204031952.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:40:31+00:00"
-  },
-  {
-   "title": "How to buy Notre Dame vs Utah Sugar Bowl tickets",
-   "link": "https://sports.yahoo.com/college-football/articles/buy-notre-dame-vs-utah-204017389.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:40:17+00:00"
-  },
-  {
-   "title": "Who will Notre Dame play next? Explaining the 2027 CFP bracket opponent for semifinals",
-   "link": "https://sports.yahoo.com/college-football/articles/notre-dame-iowa-play-next-090001447.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:40:00+00:00"
-  },
-  {
    "title": "Eagles opposing player to stop, Week 17 edition",
    "link": "https://sports.yahoo.com/nfl/articles/eagles-opposing-player-stop-week-203909432.html",
    "source": "Yahoo Sports",
    "league": "nfl",
    "published": "2027-01-01T20:39:09+00:00"
-  },
-  {
-   "title": "When is next Notre Dame football game? CFP schedule, Sugar Bowl tickets, time",
-   "link": "https://sports.yahoo.com/college-football/articles/next-notre-dame-football-game-203900629.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:39:00+00:00"
-  },
-  {
-   "title": "Why the Rose Bowl was postponed off New Year\u2019s Day in a historic college football first",
-   "link": "https://sports.yahoo.com/college-football/articles/why-rose-bowl-postponed-off-203531618.html",
-   "source": "Yahoo Sports",
-   "league": "ncaaf",
-   "published": "2027-01-01T20:35:31+00:00"
   },
   {
    "title": "Tom Brady makes bold Fernando Mendoza pledge with $3.1M benchmark looming",
@@ -800,13 +961,6 @@
    "published": "2027-01-01T19:56:00+00:00"
   },
   {
-   "title": "If Drew Sample had gone down immediately, Bengals may have had time for a field goal try to end regulation",
-   "link": "https://sports.yahoo.com/nfl/articles/drew-sample-had-gone-down-195543141.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:55:43+00:00"
-  },
-  {
    "title": "Willem II confirm departure of young striker back to Manchester United",
    "link": "https://sports.yahoo.com/soccer/articles/willem-ii-confirm-departure-young-195500211.html",
    "source": "Yahoo Sports",
@@ -835,13 +989,6 @@
    "published": "2027-01-01T19:51:00+00:00"
   },
   {
-   "title": "Tyson Campbell out, Grant Delpit questionable for Sunday vs. Colts",
-   "link": "https://sports.yahoo.com/nfl/articles/tyson-campbell-grant-delpit-questionable-194735919.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:47:35+00:00"
-  },
-  {
    "title": "Sterling To Return? | Predicted 4-2-3-1 Rangers Lineup To Face Celtic",
    "link": "https://sports.yahoo.com/soccer/articles/sterling-return-predicted-4-2-194500845.html",
    "source": "Yahoo Sports",
@@ -856,60 +1003,11 @@
    "published": "2027-01-01T19:44:37+00:00"
   },
   {
-   "title": "Bears vs Lions Injury Report: Darnell Wright questionable, Jonah Jackson will play",
-   "link": "https://sports.yahoo.com/nfl/articles/bears-vs-lions-injury-report-194258038.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:42:58+00:00"
-  },
-  {
-   "title": "Cardinals \u2013 Raiders Week 17 injury reports",
-   "link": "https://sports.yahoo.com/nfl/articles/cardinals-raiders-week-17-injury-194137443.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:41:37+00:00"
-  },
-  {
-   "title": "Chiefs put DT Omarr Norman-Lott on IR, rule out Harrison Butker for personal reasons",
-   "link": "https://sports.yahoo.com/nfl/articles/chiefs-put-dt-omarr-norman-194056710.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:40:56+00:00"
-  },
-  {
    "title": "Official | Union Berlin bring Davie Selke back to the German capital",
    "link": "https://sports.yahoo.com/soccer/articles/official-union-berlin-bring-davie-193800071.html",
    "source": "Yahoo Sports",
    "league": "epl",
    "published": "2027-01-01T19:38:00+00:00"
-  },
-  {
-   "title": "The 49ers have a streak on the line they\u2019re looking to avoid against the Eagles",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-streak-line-looking-avoid-193630770.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:36:30+00:00"
-  },
-  {
-   "title": "Bears rookie Sam Roush\u2019s wild week includes lacerated kidney \u2014 and an engagement",
-   "link": "https://sports.yahoo.com/nfl/articles/bears-rookie-sam-roush-wild-193628826.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:36:28+00:00"
-  },
-  {
-   "title": "Myles Garrett ruled out for Week 17 vs. Buccaneers",
-   "link": "https://sports.yahoo.com/nfl/articles/myles-garrett-ruled-week-17-193421265.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:34:21+00:00"
-  },
-  {
-   "title": "Bears list RT Darnell Wright as questionable, RG Jonah Jackson set to play",
-   "link": "https://sports.yahoo.com/nfl/articles/bears-list-rt-darnell-wright-193245064.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:32:45+00:00"
   },
   {
    "title": "Cancelo, Pedri And Yamal To Start | 4-3-3 Barcelona Predicted Lineup Vs Espanyol",
@@ -947,13 +1045,6 @@
    "published": "2027-01-01T19:21:00+00:00"
   },
   {
-   "title": "Bills rule DJ Moore out for Sunday",
-   "link": "https://sports.yahoo.com/nfl/articles/bills-rule-dj-moore-sunday-191553804.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:15:53+00:00"
-  },
-  {
    "title": "Four possible destinations for Levi Colwill after Chelsea contract talks stall",
    "link": "https://sports.yahoo.com/soccer/articles/four-possible-destinations-levi-colwill-191500142.html",
    "source": "Yahoo Sports",
@@ -968,13 +1059,6 @@
    "published": "2027-01-01T19:15:00+00:00"
   },
   {
-   "title": "Ravens emerge from AFC North tour with three overtime games, 1-1-1 record against playoff contenders",
-   "link": "https://sports.yahoo.com/nfl/articles/ravens-emerge-afc-north-tour-191407600.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:14:07+00:00"
-  },
-  {
    "title": "Rose Bowl postponed: Texas vs. Wake Forest CFP quarterfinal game moved to Jan. 2 as heavy rainfall floods area",
    "link": "https://www.cbssports.com/college-football/news/rose-bowl-2027-postponed-rainfall-texas-wake-forest-college-football-playoff/",
    "source": "CBS Sports",
@@ -987,13 +1071,6 @@
    "source": "CBS Sports",
    "league": "nfl",
    "published": "2027-01-01T19:13:22+00:00"
-  },
-  {
-   "title": "Seahawks personnel don\u2019t need an advanced stat to speak to their growth",
-   "link": "https://sports.yahoo.com/nfl/articles/seahawks-personnel-don-t-advanced-191138583.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:11:38+00:00"
   },
   {
    "title": "Maple Leafs Recall Faceoff Specialist Aatu R\u00e4ty After Nick Paul Lands On IR",
@@ -1031,13 +1108,6 @@
    "published": "2027-01-01T19:03:09+00:00"
   },
   {
-   "title": "Who should the Rams start at tackle against the Bucs?",
-   "link": "https://sports.yahoo.com/nfl/articles/rams-start-tackle-against-bucs-190300473.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:03:00+00:00"
-  },
-  {
    "title": "Arsenal to resist sale of fringe player whose value has soared by 306%",
    "link": "https://sports.yahoo.com/soccer/articles/arsenal-resist-sale-fringe-player-190100773.html",
    "source": "Yahoo Sports",
@@ -1050,13 +1120,6 @@
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2027-01-01T19:00:27+00:00"
-  },
-  {
-   "title": "7 New Year\u2019s resolutions for the 2027 Rams",
-   "link": "https://sports.yahoo.com/nfl/articles/7-resolutions-2027-rams-190000879.html",
-   "source": "Yahoo Sports",
-   "league": "nfl",
-   "published": "2027-01-01T19:00:00+00:00"
   },
   {
    "title": "Purple Row\u2019s Favorite Articles of 2026",
@@ -1150,32 +1213,11 @@
    "published": "2027-01-01T18:30:00+00:00"
   },
   {
-   "title": "Colwill latest absentee for depleted Cardiff",
-   "link": "https://sports.yahoo.com/soccer/articles/colwill-latest-absentee-depleted-cardiff-182717770.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2027-01-01T18:27:17+00:00"
-  },
-  {
-   "title": "'We are so naive' - Iordanescu",
-   "link": "https://sports.yahoo.com/soccer/articles/naive-iordanescu-182521158.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2027-01-01T18:25:21+00:00"
-  },
-  {
    "title": "Utah Jazz vs Boston Celtics: Preview, start time, how to watch",
    "link": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-182345470.html",
    "source": "Yahoo Sports",
    "league": "nba",
    "published": "2027-01-01T18:23:45+00:00"
-  },
-  {
-   "title": "Forward struggles caught up with Wrexham - Parkinson",
-   "link": "https://sports.yahoo.com/soccer/articles/forward-struggles-caught-wrexham-parkinson-182038360.html",
-   "source": "Yahoo Sports",
-   "league": "epl",
-   "published": "2027-01-01T18:20:38+00:00"
   },
   {
    "title": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
@@ -1428,6 +1470,13 @@
    "source": "CBS Sports",
    "league": "epl",
    "published": "2027-01-01T14:21:10+00:00"
+  },
+  {
+   "title": "Anthony Davis shuts down Warriors injury concerns with two-word declaration",
+   "link": "https://sports.yahoo.com/nba/articles/anthony-davis-shuts-down-warriors-140719536.html",
+   "source": "Yahoo Sports",
+   "league": "nba",
+   "published": "2027-01-01T14:07:19+00:00"
   },
   {
    "title": "What we learned from the Spurs\u2019 win over the Hornets",
@@ -1920,27 +1969,6 @@
    "published": "2027-01-01T01:40:57+00:00"
   },
   {
-   "title": "Mike Brown\u2019s referee meltdown gives struggling Knicks an unexpected boost",
-   "link": "https://sports.yahoo.com/nba/articles/mike-brown-referee-meltdown-gives-013612875.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2027-01-01T01:36:12+00:00"
-  },
-  {
-   "title": "Warriors reveal plan to retire Draymond Green\u2019s jersey",
-   "link": "https://sports.yahoo.com/nba/articles/warriors-reveal-plan-retire-draymond-013316154.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2027-01-01T01:33:16+00:00"
-  },
-  {
-   "title": "Game Discussion Thread: Knicks at Suns, December 31, 2026",
-   "link": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-suns-013000344.html",
-   "source": "Yahoo Sports",
-   "league": "nba",
-   "published": "2027-01-01T01:30:00+00:00"
-  },
-  {
    "title": "Shakespeare\u2019s Resolutions: 3 Observations as Golden Knights Drop New Year\u2019s Eve Game to Blues",
    "link": "https://sports.yahoo.com/nhl/articles/shakespeare-resolutions-3-observations-golden-011024235.html",
    "source": "Yahoo Sports",
@@ -2179,20 +2207,6 @@
    "published": "2026-12-31T19:00:00+00:00"
   },
   {
-   "title": "The Top 100 Cubs of all time, No. 66: Pat Malone",
-   "link": "https://sports.yahoo.com/mlb/articles/top-100-cubs-time-no-190000892.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-31T19:00:00+00:00"
-  },
-  {
-   "title": "Happy New Year\u2019s Eve from Bless You Boys!",
-   "link": "https://sports.yahoo.com/mlb/articles/happy-eve-bless-boys-190000462.html",
-   "source": "Yahoo Sports",
-   "league": "mlb",
-   "published": "2026-12-31T19:00:00+00:00"
-  },
-  {
    "title": "Tradition Takes Center Stage: Colorado Avalanche and Utah Mammoth Set for 2026 Winter Classic",
    "link": "https://sports.yahoo.com/nhl/articles/tradition-takes-center-stage-colorado-184747809.html",
    "source": "Yahoo Sports",
@@ -2221,11 +2235,25 @@
    "published": "2026-12-31T17:46:38+00:00"
   },
   {
+   "title": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
+   "link": "https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/",
+   "source": "CBS Sports",
+   "league": "ncaaf",
+   "published": "2026-12-31T17:43:11+00:00"
+  },
+  {
    "title": "'Bad Mistake': Maple Leafs Coach Explains What Went Wrong On Late Too-Many-Men Penalty, Costing Equalizer Opportunity Against Kings",
    "link": "https://sports.yahoo.com/nhl/articles/bad-mistake-maple-leafs-coach-173712248.html",
    "source": "Yahoo Sports",
    "league": "nhl",
    "published": "2026-12-31T17:37:12+00:00"
+  },
+  {
+   "title": "Texas A&M QB Marcel Reed expected to enter transfer portal after disappointing 2026",
+   "link": "https://www.cbssports.com/college-football/news/marcel-reed-transfer-portal-texas-a-m/",
+   "source": "CBS Sports",
+   "league": "ncaaf",
+   "published": "2026-12-31T17:30:17+00:00"
   },
   {
    "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
@@ -2240,34 +2268,6 @@
    "source": "CBS Sports",
    "league": "nfl",
    "published": "2026-12-31T17:23:03+00:00"
-  },
-  {
-   "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
-   "link": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-31T17:06:53+00:00"
-  },
-  {
-   "title": "One Canucks Storyline From Each Month Of 2026",
-   "link": "https://sports.yahoo.com/nhl/articles/one-canucks-storyline-month-2026-170015607.html",
-   "source": "Yahoo Sports",
-   "league": "nhl",
-   "published": "2026-12-31T17:00:15+00:00"
-  },
-  {
-   "title": "Mammoth, Avalanche Enjoy Once-In-A-Lifetime Experience at Winter Classic Family Skate",
-   "link": "https://sports.yahoo.com/nhl/articles/mammoth-avalanche-enjoy-once-lifetime-164529952.html",
-   "source": "Yahoo Sports",
-   "league": "nhl",
-   "published": "2026-12-31T16:45:29+00:00"
-  },
-  {
-   "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
-   "link": "https://www.cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award/",
-   "source": "CBS Sports",
-   "league": "nfl",
-   "published": "2026-12-31T14:42:04+00:00"
   },
   {
    "title": "Teen phenom Max Dowman commits to Arsenal with long-term contract",
