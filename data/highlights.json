@@ -1,6 +1,60 @@
 {
- "updated": "2027-01-01T07:53:00+00:00",
+ "updated": "2027-01-01T08:45:38+00:00",
  "items": [
+  {
+   "id": "x1qz2lCWNuk",
+   "title": "Happy New Year, #BroncosCountry! \ud83c\udf86 #broncos #fireworks #newyear #nfl",
+   "league": "nfl",
+   "channel": "Denver Broncos",
+   "published": "2027-01-01T07:05:35+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "SnG7OA2W4xo",
+   "title": "HAPPY NEW YEAR \ud83e\udd73",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T06:17:49+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "Mw19YmUv5eM",
+   "title": "that laugh from Ja'Marr \ud83d\ude2d",
+   "league": "nfl",
+   "channel": "NFL",
+   "published": "2027-01-01T06:16:33+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "TmB3nx9x9Mc",
+   "title": "Tee Higgins gets his AFC North Champs hat.",
+   "league": "nfl",
+   "channel": "Cincinnati Bengals",
+   "published": "2027-01-01T06:13:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "pC77ypgchvw",
+   "title": "happy new year to the best fans in hockey \ud83e\udd42",
+   "league": "nhl",
+   "channel": "Minnesota Wild",
+   "published": "2027-01-01T06:00:17+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "kmECNDlF2Eo",
+   "title": "HAPPY NEW YEAR \u2728\ud83e\udd73\ud83c\udf89 #MLB #Toronto #BlueJays #NewYear #2027",
+   "league": "mlb",
+   "channel": "Toronto Blue Jays",
+   "published": "2027-01-01T05:36:09+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "1nF8GLNyJNw",
    "title": "CIGAR JOE.",
@@ -65,11 +119,29 @@
    "us_ok": true
   },
   {
+   "id": "wjwnDZe5w7Q",
+   "title": "It was one helluva ride, 2026 \u2728",
+   "league": "pbr",
+   "channel": "PBR",
+   "published": "2027-01-01T05:00:02+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "mx8q266bm0U",
    "title": "The fans pile into Rice-Eccles for the Winter Classic \ud83c\udfdf\ufe0f",
    "league": "nhl",
    "channel": "NHL",
    "published": "2027-01-01T04:55:04+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "IXl9izeLeVg",
+   "title": "GOODNI3HT, 2026 \ud83d\ude34 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2027-01-01T04:51:45+00:00",
    "short": true,
    "us_ok": true
   },
@@ -101,6 +173,51 @@
    "us_ok": true
   },
   {
+   "id": "YH6__wt1QP4",
+   "title": "A LASER FROM LAFFY \ud83d\ude80 #alexislafreniere #nyr #hockey #goal #nhl",
+   "league": "nhl",
+   "channel": "New York Rangers",
+   "published": "2027-01-01T04:34:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "ENyb2iAEQ78",
+   "title": "Karts deflects it in \ud83e\udee1 #tyekartye #nhl #hockey #goal #nyr",
+   "league": "nhl",
+   "channel": "New York Rangers",
+   "published": "2027-01-01T04:33:48+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "I882Y26xnUQ",
+   "title": "Here's a belated Christmas gift \ud83e\udd23",
+   "league": "nhl",
+   "channel": "LA Kings",
+   "published": "2027-01-01T04:30:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "RSWffUWKmHw",
+   "title": "Reaves put the game on ice \ud83e\udd76",
+   "league": "nba",
+   "channel": "NBA on ESPN",
+   "published": "2027-01-01T04:23:23+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "o24mJ5GTzT8",
+   "title": "HAPPY NEW YEAR, THUNDER FANS \ud83e\udd73\ud83e\udd33 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2027-01-01T04:20:32+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "NyP-eW-PBV8",
    "title": "H1\ufe0f\u20e3M",
    "league": "nfl",
@@ -110,11 +227,38 @@
    "us_ok": true
   },
   {
+   "id": "tBzVJYi37UU",
+   "title": "After the buzzer scenes \ud83c\udfa5 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2027-01-01T04:08:19+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
    "id": "H8kO__cgPxo",
    "title": "Austin Reaves PUTS THE GAME AWAY with a clutch triple.",
    "league": "nba",
    "channel": "NBA",
    "published": "2027-01-01T04:05:26+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "U5z4ePMf-E0",
+   "title": "It takes everyone \ud83e\udd1d @jaredmccain024 joins Paris Lawson post win \ud83d\ude01 #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2027-01-01T03:54:14+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "2uZdLCGPJnQ",
+   "title": "Making noise before midnight \ud83d\udde3\ufe0f #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
+   "published": "2027-01-01T03:50:26+00:00",
    "short": true,
    "us_ok": true
   },
@@ -776,19 +920,19 @@
    "us_ok": true
   },
   {
-   "id": "O2Zbrh9uHRA",
-   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
-   "league": "nfl",
-   "channel": "New York Giants",
+   "id": "O5ij4FigCFk",
+   "title": "Rudy went for it \ud83d\ude02",
+   "league": "nba",
+   "channel": "NBA on ESPN",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "O5ij4FigCFk",
-   "title": "Rudy went for it \ud83d\ude02",
-   "league": "nba",
-   "channel": "NBA on ESPN",
+   "id": "O2Zbrh9uHRA",
+   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
+   "league": "nfl",
+   "channel": "New York Giants",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
@@ -830,19 +974,19 @@
    "us_ok": true
   },
   {
-   "id": "0OvqtFjkEy8",
-   "title": "Upping the tenacity \u23eb #DigDeep | @ticketmaster #nba #basketball #denvernuggets",
-   "league": "nba",
-   "channel": "Denver Nuggets",
+   "id": "KT29aTY-zvY",
+   "title": "This TD grab \ud83d\udd25",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
    "published": "2027-01-01T00:05:23+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "KT29aTY-zvY",
-   "title": "This TD grab \ud83d\udd25",
-   "league": "ncaaf",
-   "channel": "ESPN College Football",
+   "id": "0OvqtFjkEy8",
+   "title": "Upping the tenacity \u23eb #DigDeep | @ticketmaster #nba #basketball #denvernuggets",
+   "league": "nba",
+   "channel": "Denver Nuggets",
    "published": "2027-01-01T00:05:23+00:00",
    "short": true,
    "us_ok": true
@@ -1658,19 +1802,19 @@
    "us_ok": true
   },
   {
-   "id": "Mz4-ZLF-UwM",
-   "title": "Bringing back some classic in-game moments for the Farewell Game at @nissanstadium",
-   "league": "nfl",
-   "channel": "Tennessee Titans",
+   "id": "_pfN0mpDu4M",
+   "title": "18 points for JT in Q3 \ud83d\udd25 #celtics #nba #shorts",
+   "league": "nba",
+   "channel": "Boston Celtics",
    "published": "2026-12-31T21:00:32+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "_pfN0mpDu4M",
-   "title": "18 points for JT in Q3 \ud83d\udd25 #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
+   "id": "Mz4-ZLF-UwM",
+   "title": "Bringing back some classic in-game moments for the Farewell Game at @nissanstadium",
+   "league": "nfl",
+   "channel": "Tennessee Titans",
    "published": "2026-12-31T21:00:32+00:00",
    "short": true,
    "us_ok": true
@@ -2387,19 +2531,19 @@
    "us_ok": true
   },
   {
-   "id": "Qa3oOWwtvPo",
-   "title": "Rj Godfrey\u2019s eligibility is HUGE for the Wildcats #ROTHSTEIN",
-   "league": "ncaab",
-   "channel": "CBS Sports College Basketball",
+   "id": "xVBU1jUchAs",
+   "title": "Jayson Tatum has so much aura for this \u2728 #celtics #nba #shorts",
+   "league": "nba",
+   "channel": "Boston Celtics",
    "published": "2026-12-31T18:30:02+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "xVBU1jUchAs",
-   "title": "Jayson Tatum has so much aura for this \u2728 #celtics #nba #shorts",
-   "league": "nba",
-   "channel": "Boston Celtics",
+   "id": "Qa3oOWwtvPo",
+   "title": "Rj Godfrey\u2019s eligibility is HUGE for the Wildcats #ROTHSTEIN",
+   "league": "ncaab",
+   "channel": "CBS Sports College Basketball",
    "published": "2026-12-31T18:30:02+00:00",
    "short": true,
    "us_ok": true
@@ -10656,159 +10800,9 @@
    "published": "2026-12-28T07:17:33+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "Zvl7r-sClN0",
-   "title": "Keaton Wagler had himself a night \ud83d\udc4f #shorts",
-   "league": "nba",
-   "channel": "LA Clippers",
-   "published": "2026-12-28T07:16:40+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "aw_Mf_j98u8",
-   "title": "Aaron Gordon with the Flashy move and Dime \ud83d\udd25 #shorts",
-   "league": "nba",
-   "channel": "LA Clippers",
-   "published": "2026-12-28T07:09:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Kn0Pw6AXYCA",
-   "title": "Next man mentality. #DUUUVAL",
-   "league": "nfl",
-   "channel": "Jacksonville Jaguars",
-   "published": "2026-12-28T07:06:04+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "FGLUgMnAlac",
-   "title": "Keaton Wagler was FEELIN it! \ud83d\ude42\u200d\u2195\ufe0f #shorts",
-   "league": "nba",
-   "channel": "LA Clippers",
-   "published": "2026-12-28T06:57:12+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "BTVw62wS30s",
-   "title": "The Nembhard brothers shared an NBA court for the first time and had to swap jerseys after \ud83d\udc4f",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-28T05:50:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "auVwi7Y7XQ0",
-   "title": "\"I'm him, that's my mentality. I can play with anybody in this league... I had to get my get back.\"",
-   "league": "nfl",
-   "channel": "Jacksonville Jaguars",
-   "published": "2026-12-28T05:46:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "BwXpPeBEZj0",
-   "title": "Insane ending between Timberwolves and Warriors",
-   "league": "nba",
-   "channel": "NBA",
-   "published": "2026-12-28T05:44:33+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "oZCOzPfvu_s",
-   "title": "Austin was HOOPIN' against Memphis #lakers",
-   "league": "nba",
-   "channel": "Los Angeles Lakers",
-   "published": "2026-12-28T05:36:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "Ua5xG8fUGcg",
-   "title": "Jerry Jones spoke to the media following the Dallas Cowboys\u2019 fourth consecutive loss. #NFL #cowboys",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-28T05:27:24+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "loe-Wfc1lg0",
-   "title": "WALKING BUCKET \ud83e\udea3\ud83d\udd25",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T05:20:14+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "BYgAVImGjyg",
-   "title": "Jerry Jones after the Cowboys loss to the Jaguars on SNF",
-   "league": "nfl",
-   "channel": "NFL Network",
-   "published": "2026-12-28T05:18:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "3Lz3lLvx0qQ",
-   "title": "Steve Kerr with an update on Steph Curry's injury",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T05:15:20+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kInjiNEuANg",
-   "title": "Tim Hasselbeck on the Cowboys' costly mistakes against the Jaguars \ud83c\udfc8",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-28T05:13:38+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "LnJGW6Ul6F0",
-   "title": "First NHL fight for Fraser Minten!",
-   "league": "nhl",
-   "channel": "Boston Bruins",
-   "published": "2026-12-28T05:11:22+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "ottjIwBS7k8",
-   "title": "Had to laugh it off \ud83d\ude2d",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-28T04:45:39+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "l4dorOInH3M",
-   "title": "Montaric Brown makes his presence felt with his second interception of the day #NFL #dallascowboys",
-   "league": "nfl",
-   "channel": "NFL on FOX",
-   "published": "2026-12-28T04:42:18+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "gQWkNSJ4P8g",
-  "gQswbDwWbYk",
-  "gRm2IwnCPLw",
-  "gS9eq3uruFA",
-  "gSNBNLrqVuk",
-  "gTYAV_k_MlY",
   "gTcJtSwWRLw",
   "gTnJdueVIS0",
   "gTqb9Ax4z-0",
@@ -12126,10 +12120,12 @@
   "tSPaH9LOkZM",
   "tSS2t2puuBU",
   "tSeLEJdVWhg",
+  "tT-3RU6_Qxk",
   "tTHvqP0wGmw",
   "tTKqc4HHnE0",
   "tT_7rG_CK7U",
   "tTlLzyDqsDU",
+  "tVmwC-ORBSs",
   "tVwXNoZdeAw",
   "tWCF2_Lea88",
   "tWgei4B5gs8",
@@ -12395,6 +12391,7 @@
   "w3LazrzcUXY",
   "w44l3kHD4Bg",
   "w4NMWYjE6J8",
+  "w572Z0xijPE",
   "w5NLkWREW_s",
   "w5PnCrmAgmY",
   "w5fMBDBPBlA",
@@ -12427,6 +12424,7 @@
   "wL9tvdb8rS8",
   "wLHy-48UYLM",
   "wM0bblGmIOc",
+  "wODHA_JaLqc",
   "wPSQBWyEH7o",
   "wQ1Brk6XJbk",
   "wQEBT-MRuVk",
@@ -12564,6 +12562,7 @@
   "xgSMoceLmoI",
   "xgb36aA4K8o",
   "xhHA2qCJbYM",
+  "xigRO-HcE_E",
   "xii0-qDa6d4",
   "xil2GeIuZtg",
   "xixJDTb-03g",
@@ -12719,6 +12718,7 @@
   "z6Y-Cje4eco",
   "z7QtukPRS7w",
   "z7Zh0jxuDcY",
+  "z7iaJRQ3J0U",
   "z8GiaTBUYr0",
   "z8ZvbVkYxoo",
   "z8gbDr3GrIA",
