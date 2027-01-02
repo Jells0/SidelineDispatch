@@ -1,6 +1,33 @@
 {
- "updated": "2027-01-02T17:44:28+00:00",
+ "updated": "2027-01-02T18:14:20+00:00",
  "items": [
+  {
+   "id": "8vNt87hARZQ",
+   "title": "George Pickens was different \ud83d\ude2e",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2027-01-02T17:48:12+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "6__6a-20h1Q",
+   "title": "DREAM DEBUT FOR SUGAMELE \ud83e\udd29",
+   "league": "seriea",
+   "channel": "Serie A",
+   "published": "2027-01-02T17:45:31+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "z4TbHMqHD9o",
+   "title": "Half-court shot for $5K?! | Raptors Fan Day",
+   "league": "nba",
+   "channel": "Toronto Raptors",
+   "published": "2027-01-02T17:42:54+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "52ERvxdflyc",
    "title": "Mascots in the House - Raptors Fan Day",
@@ -10773,37 +10800,9 @@
    "published": "2026-12-29T16:00:43+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "PII53NZus1Q",
-   "title": "That\u2019s got a nice ring to it \ud83c\udf99\ufe0f\ud83d\ude0f\ud83d\udcfb #LARvsTB Jan. 3 @ 1 p.m. ET on 98Rock Tampa Bay #ruebenbainjr",
-   "league": "nfl",
-   "channel": "Tampa Bay Buccaneers",
-   "published": "2026-12-29T15:58:07+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "7wf1_7nEuC0",
-   "title": "Which QB is more likely to win in the CFP? \ud83e\udd14",
-   "league": "ncaaf",
-   "channel": "ESPN College Football",
-   "published": "2026-12-29T15:45:47+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "AUid1930auI",
-   "title": "The Eagles Need a Fresh Start at Head Coach",
-   "league": "nfl",
-   "channel": "NFL on ESPN",
-   "published": "2026-12-29T15:40:58+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "hGed4vsIYpw",
   "hGhGk6IMPqU",
   "hIFm2aEfmWw",
   "hIiEyIDPfts",
@@ -11566,6 +11565,7 @@
   "oTzvP5e70eU",
   "oUEEDm2rnuU",
   "oUe8EKq8wPw",
+  "oXbnv8Yq3yk",
   "oXjkehIqj_I",
   "oXy-nFtUO2c",
   "oY9GYH0sZFk",
