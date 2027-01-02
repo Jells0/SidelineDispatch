@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-02T05:34:06+00:00",
+ "updated": "2027-01-02T06:17:56+00:00",
  "items": [
+  {
+   "id": "E2x0CfQAewU",
+   "title": "Bubba Watson putting for cash for these Jazz fans \u26f3\ufe0f",
+   "league": "nba",
+   "channel": "Utah Jazz",
+   "published": "2027-01-02T04:57:55+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "G4ss5YDJsZ8",
    "title": "made their whole year! \ud83e\udd23 #sixers #76ers #NBA",
@@ -1937,19 +1946,19 @@
    "us_ok": true
   },
   {
-   "id": "K5In_a9Jq0Q",
-   "title": "2\ufe0f\u20e3 clutch // Vote Shai for All-Star \ud83d\uddf3\ufe0f #okcthunder #nba",
-   "league": "nba",
-   "channel": "Oklahoma City Thunder",
+   "id": "EUHAf7U6mwM",
+   "title": "what a moment for these vets \ud83e\udef6",
+   "league": "nfl",
+   "channel": "NFL",
    "published": "2027-01-01T16:00:10+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "EUHAf7U6mwM",
-   "title": "what a moment for these vets \ud83e\udef6",
-   "league": "nfl",
-   "channel": "NFL",
+   "id": "K5In_a9Jq0Q",
+   "title": "2\ufe0f\u20e3 clutch // Vote Shai for All-Star \ud83d\uddf3\ufe0f #okcthunder #nba",
+   "league": "nba",
+   "channel": "Oklahoma City Thunder",
    "published": "2027-01-01T16:00:10+00:00",
    "short": true,
    "us_ok": true
@@ -10791,19 +10800,9 @@
    "published": "2026-12-29T05:17:21+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "bqN4J4Sj72E",
-   "title": "US Olympians light the Olympic Torch at Rice-Eccles Stadium",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-29T05:14:05+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "h8LGWqFpbXE",
   "h8pbJzYPQus",
   "h9L4D-0n46Y",
   "h9VzhYYIkwU",
@@ -12743,6 +12742,7 @@
   "zNi0AObTvZk",
   "zOBh6luis5c",
   "zOS9nu6Cg-E",
+  "zPBctqtdcpU",
   "zQ27Bcza__c",
   "zRgry0frimY",
   "zRp3UfEKk-E",
