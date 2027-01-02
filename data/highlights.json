@@ -1,6 +1,60 @@
 {
- "updated": "2027-01-02T02:03:28+00:00",
+ "updated": "2027-01-02T02:44:13+00:00",
  "items": [
+  {
+   "id": "yPkYdgMhTIM",
+   "title": "Gunther goes for the mask",
+   "league": "wwe",
+   "channel": "WWE",
+   "published": "2027-01-02T02:29:12+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "k4ZOCB1aNAc",
+   "title": "Pat McAfee gives Gunner Stockton & Georgia their flowers after their CFP quarterfinal win over BYU \ud83e\udd1d",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2027-01-02T02:08:06+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "KxooN3OJwxA",
+   "title": "Shiloh Hill is name to watch in 2027",
+   "league": "wwe",
+   "channel": "WWE",
+   "published": "2027-01-02T02:07:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "BltIvNdC_J4",
+   "title": "\"I would have to retaliate\" | DeAndre Yedlin mic'd up rinkside at Winter Classic",
+   "league": "nhl",
+   "channel": "NHL",
+   "published": "2027-01-02T02:00:15+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "wv1DsfF4rh4",
+   "title": "Pat knew \ud83d\ude42\u200d\u2195\ufe0f",
+   "league": "nfl",
+   "channel": "Kansas City Chiefs",
+   "published": "2027-01-02T02:00:08+00:00",
+   "short": true,
+   "us_ok": true
+  },
+  {
+   "id": "PXfS8VNxwEE",
+   "title": "Wake Forest staying busy while the Rose Bowl is postponed \ud83c\udf7f",
+   "league": "ncaaf",
+   "channel": "ESPN College Football",
+   "published": "2027-01-02T01:57:50+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "QuGjaeQ16lA",
    "title": "BUZZER BEATER BRON \ud83d\udde3\ufe0f #shorts",
@@ -2846,19 +2900,19 @@
    "us_ok": true
   },
   {
-   "id": "O5ij4FigCFk",
-   "title": "Rudy went for it \ud83d\ude02",
-   "league": "nba",
-   "channel": "NBA on ESPN",
+   "id": "O2Zbrh9uHRA",
+   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
+   "league": "nfl",
+   "channel": "New York Giants",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "O2Zbrh9uHRA",
-   "title": "\"Every play matters\" -OC Matt Nagy on big games upcoming #giants #nfl #shorts #football",
-   "league": "nfl",
-   "channel": "New York Giants",
+   "id": "O5ij4FigCFk",
+   "title": "Rudy went for it \ud83d\ude02",
+   "league": "nba",
+   "channel": "NBA on ESPN",
    "published": "2027-01-01T00:10:11+00:00",
    "short": true,
    "us_ok": true
@@ -10746,71 +10800,13 @@
    "published": "2026-12-29T03:27:14+00:00",
    "short": true,
    "us_ok": true
-  },
-  {
-   "id": "jSnKY0FLIdQ",
-   "title": "1700 Points for Ovi",
-   "league": "nhl",
-   "channel": "NHL",
-   "published": "2026-12-29T03:21:59+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "yJSWtByOwvQ",
-   "title": "Arvell brings him down \ud83d\udca5 #giants #highlights #nfl #arvellreese #newyorkgiants #football",
-   "league": "nfl",
-   "channel": "New York Giants",
-   "published": "2026-12-29T03:18:52+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "2U5HJrR4SFg",
-   "title": "Making it look easy out there \ud83d\ude0e",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-29T03:11:56+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "6EGHdDbMiAk",
-   "title": "Skattebo had something to say to Coach Harbaugh...",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-29T03:08:37+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "k_-DGYU6dLY",
-   "title": "Ridiculous contested catch \ud83d\ude33",
-   "league": "nfl",
-   "channel": "NFL",
-   "published": "2026-12-29T03:08:35+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "PRdR5Uejvvs",
-   "title": "Fullback problems.",
-   "league": "nfl",
-   "channel": "NFL on CBS",
-   "published": "2026-12-29T03:07:02+00:00",
-   "short": true,
-   "us_ok": true
   }
  ],
  "skipped": [
-  "h1GL-UgwUps",
-  "h1WkRr_X5VM",
-  "h3-QwKle7Jc",
-  "h39of3DSW54",
-  "h4nAV0x6n_c",
   "h4qe5DQTQmQ",
   "h4qpge2dntQ",
   "h5X6o6U3kjg",
+  "h6nFMCZCa00",
   "h6sebwHMImc",
   "h7Jd-Kkk2gU",
   "h7msO6jiWM4",
@@ -11155,6 +11151,7 @@
   "kBCj3VpyUMo",
   "kBX2GHwIBg0",
   "kBzVd7HYp9s",
+  "kC5vgO3Nzcg",
   "kC6eMiSSi9E",
   "kCHx8FXhK70",
   "kDW_ULuAQUI",
@@ -11277,6 +11274,7 @@
   "lQ-_bLszzxU",
   "lR_Gbqvof-0",
   "lSvrFxdbqX0",
+  "lThK51zRJNM",
   "lTyVYCP0qbo",
   "lVl0lThWgiI",
   "lW5Ml-htFDw",
@@ -12039,6 +12037,7 @@
   "sun3Gp9f9t0",
   "sv_YaAAkaTc",
   "svzr4zzjCcI",
+  "swJS6qPvHdc",
   "swTHx5PFAdc",
   "swuqokC3rlc",
   "sxyB30FWvt0",
@@ -12475,6 +12474,7 @@
   "x-60PtVXA_U",
   "x04fS3ZNvs0",
   "x159C4dmLrA",
+  "x18oL6i0LIU",
   "x2KdsuCxykU",
   "x4kgOXA8PN4",
   "x5Bp4NoFm4o",
