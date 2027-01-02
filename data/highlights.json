@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-02T04:57:23+00:00",
+ "updated": "2027-01-02T05:34:06+00:00",
  "items": [
+  {
+   "id": "G4ss5YDJsZ8",
+   "title": "made their whole year! \ud83e\udd23 #sixers #76ers #NBA",
+   "league": "nba",
+   "channel": "Philadelphia 76ers",
+   "published": "2027-01-02T04:24:13+00:00",
+   "short": true,
+   "us_ok": true
+  },
   {
    "id": "yEnH9S6JzS4",
    "title": "Paul George dropped 25 in the first half \ud83d\udc40",
@@ -218,19 +227,19 @@
    "us_ok": true
   },
   {
-   "id": "dkM7aLdzBTs",
-   "title": "LeBron almost hit the full-court buzzer beater \ud83d\ude33",
+   "id": "1btTvZ2082M",
+   "title": "KPJ AT THE BUZZER \ud83d\udea8",
    "league": "nba",
-   "channel": "NBA",
+   "channel": "Orlando Magic",
    "published": "2027-01-02T02:32:19+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "1btTvZ2082M",
-   "title": "KPJ AT THE BUZZER \ud83d\udea8",
+   "id": "dkM7aLdzBTs",
+   "title": "LeBron almost hit the full-court buzzer beater \ud83d\ude33",
    "league": "nba",
-   "channel": "Orlando Magic",
+   "channel": "NBA",
    "published": "2027-01-02T02:32:19+00:00",
    "short": true,
    "us_ok": true
@@ -7328,19 +7337,19 @@
    "us_ok": true
   },
   {
-   "id": "DxgwcBHry1g",
-   "title": "You could feel Ashton's aura 5 scrolls away \ud83d\ude02",
-   "league": "nfl",
-   "channel": "Kansas City Chiefs",
+   "id": "ildb6Auwqa4",
+   "title": "bro forgot to put it in park",
+   "league": "nascar",
+   "channel": "NASCAR",
    "published": "2026-12-30T17:00:24+00:00",
    "short": true,
    "us_ok": true
   },
   {
-   "id": "ildb6Auwqa4",
-   "title": "bro forgot to put it in park",
-   "league": "nascar",
-   "channel": "NASCAR",
+   "id": "DxgwcBHry1g",
+   "title": "You could feel Ashton's aura 5 scrolls away \ud83d\ude02",
+   "league": "nfl",
+   "channel": "Kansas City Chiefs",
    "published": "2026-12-30T17:00:24+00:00",
    "short": true,
    "us_ok": true
@@ -10789,15 +10798,6 @@
    "league": "nhl",
    "channel": "NHL",
    "published": "2026-12-29T05:14:05+00:00",
-   "short": true,
-   "us_ok": true
-  },
-  {
-   "id": "kMqwd4DXlg0",
-   "title": "Warriors fall to Suns, 110-107",
-   "league": "nba",
-   "channel": "NBA on ESPN",
-   "published": "2026-12-29T05:10:57+00:00",
    "short": true,
    "us_ok": true
   }
